@@ -5,7 +5,8 @@ project:
   resources:
     - index.html            
     - cv/Ella-Capellini-CV.pdf   
-    - resources/assets/topics/*    
+    - resources/assets/topics/*  
+    - books/**  
 
 website:
   title: "Ella Capellini"
@@ -30,6 +31,8 @@ website:
         href: https://github.com/ellacapellini
       - text: CV
         href: cv/index.qmd
+      - text: Books
+        href: books/index.html
 
   page-footer:
     left: "Ella Capellini"
