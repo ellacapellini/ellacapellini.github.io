@@ -7,6 +7,7 @@ project:
     - cv/Ella-Capellini-CV.pdf   
     - resources/assets/topics/*  
     - books/**  
+    - movies/**
 
 website:
   title: "Ella Capellini"
@@ -33,6 +34,8 @@ website:
         href: cv/index.qmd
       - text: Books
         href: books/index.html
+      - text: Films
+        href: movies/index.html
 
   page-footer:
     left: "Ella Capellini"

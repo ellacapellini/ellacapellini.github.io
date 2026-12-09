@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Films · Ella Capellini</title>
+<script>
+(function () {
+  var d = document.documentElement, s = null;
+  try { s = localStorage.getItem('quarto-color-scheme'); } catch (e) {}
+  var dark = s ? s === 'alternate' : matchMedia('(prefers-color-scheme: dark)').matches;
+  d.dataset.theme = dark ? 'dark' : 'light';
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--sky-top:#C3D1D0;--sky-bot:#E9EDE3;--fg:#2A2B22;--muted:#59604F;--line:rgba(42,43,34,.16);--card:#DCE3D6;--clay:#D9C8A5;--ink:#2C2920;--accent:#3F5F46;--font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color-scheme:light}
+:root[data-theme="dark"]{--sky-top:#0C171B;--sky-bot:#1C2D2A;--fg:#DCE6DA;--muted:#9DB2A4;--line:rgba(220,230,218,.16);--card:#16231F;--clay:#C9B891;--ink:#1F1B13;--accent:#8FBFA0;color-scheme:dark}
+*{box-sizing:border-box}
+html{background:var(--sky-bot)}body{margin:0;min-height:100vh;color:var(--fg);font:16px/1.55 var(--font);background:linear-gradient(to bottom,var(--sky-top),var(--sky-bot) 70%) fixed}
+main{max-width:1100px;margin:0 auto;padding:2.5rem 1.25rem 5rem}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:clamp(2rem,4vw,2.8rem);font-weight:600;letter-spacing:-.025em;line-height:1.1;margin:.4rem 0 .5rem}
+.lead{color:var(--muted);max-width:60ch;margin:0}
+.top{font-size:.9rem}
+.bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1.8rem 0 1.4rem}
+.bar input,.bar select{font:inherit;font-size:.9rem;color:var(--fg);background:color-mix(in srgb,var(--sky-bot) 75%,transparent);border:1px solid var(--line);border-radius:8px;padding:.45rem .7rem}
+.bar input{flex:1 1 220px}
+.count{font-size:.85rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:1.3rem 1rem}
+.film{all:unset;cursor:pointer;display:block;font-size:.8rem;line-height:1.3}
+.film:focus-visible .pos{outline:2px solid var(--accent);outline-offset:3px}
+.pos{aspect-ratio:2/3;border-radius:5px;overflow:hidden;display:flex;align-items:flex-end;padding:.55rem;color:#fff;font-weight:600;font-size:.85rem;line-height:1.2;text-shadow:0 1px 4px rgba(0,0,0,.45);box-shadow:0 2px 8px rgba(0,0,0,.22);transition:transform .2s,box-shadow .2s}
+.film:hover .pos{transform:translateY(-3px);box-shadow:0 6px 16px rgba(0,0,0,.28)}
+.pos.has{padding:0}
+.pos img{width:100%;height:100%;object-fit:cover;display:block}
+.ft{margin-top:.45rem;font-weight:600}
+.fy{color:var(--muted)}
+dialog{border:0;padding:0;border-radius:14px;max-width:min(720px,92vw);width:100%;color:var(--fg);background:var(--sky-bot);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(10,15,14,.55);backdrop-filter:blur(3px)}
+.dlg{display:grid;grid-template-columns:200px 1fr;gap:1.5rem;padding:1.5rem}
+.dlg .pos{box-shadow:0 4px 14px rgba(0,0,0,.3);font-size:1rem}
+.dlg h2{margin:.1rem 0 .2rem;font-size:1.6rem;line-height:1.15;letter-spacing:-.02em}
+.dlg .yr{color:var(--muted);margin-bottom:.9rem}
+.dlg p{margin:0 0 1rem}
+.dlg .n{font-size:.8rem;color:var(--muted)}
+.close{position:absolute;top:.6rem;right:.8rem;font:inherit;font-size:1.4rem;line-height:1;border:0;background:none;color:var(--muted);cursor:pointer}
+.theme{position:fixed;top:14px;right:14px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--fg);border:1px solid var(--line);background:color-mix(in srgb,var(--sky-bot) 70%,transparent);backdrop-filter:blur(6px);z-index:2}.theme svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.theme .sun{display:none}:root[data-theme="dark"] .theme .sun{display:block}:root[data-theme="dark"] .theme .moon{display:none}
+@media(max-width:560px){.dlg{grid-template-columns:1fr}.dlg .pos{max-width:200px}.grid{grid-template-columns:repeat(auto-fill,minmax(105px,1fr))}}
+</style>
+</head>
+<body>
+<button type="button" class="theme" id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">
+<svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+</button>
+<main>
+  <a class="top" href="../">← Ella Capellini</a>
+  <h1>Films</h1>
+  <p class="lead" id="lead">Everything I've watched, in the order I keep it on Letterboxd, with a few lines on each.</p>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Search a title, a director, a word…" aria-label="Search films">
+    <select id="sort" aria-label="Sort">
+      <option value="pos">My order</option>
+      <option value="new">Newest first</option>
+      <option value="old">Oldest first</option>
+      <option value="az">A to Z</option>
+    </select>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+<dialog id="dlg"><button class="close" id="close" aria-label="Close">×</button><div class="dlg" id="dbody"></div></dialog>
+<script>
+document.getElementById("theme").addEventListener("click", () => {
+  const dark = document.documentElement.dataset.theme !== "dark";
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  try { localStorage.setItem("quarto-color-scheme", dark ? "alternate" : "default"); } catch (e) {}
+});
+
+// Posters: posters.json (made by fetch_posters.py) is used first. Anything missing is looked up
+// on Wikipedia in the visitor's browser and remembered there, so each poster is fetched once.
+const KEY = "ella-posters-v1";
+let FILMS = [], PREBUILT = {}, cache = {};
+try { cache = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cache)); } catch (e) {} };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+const grad = n => { const h = 60 + (n * 37) % 140; return `linear-gradient(160deg,hsl(${h} 24% 38%),hsl(${(h + 30) % 360} 30% 22%))`; };
+const fkey = f => f.title + " (" + f.year + ")";
+
+async function wiki(q) {
+  const u = "https://en.wikipedia.org/w/api.php?" + new URLSearchParams({
+    action: "query", format: "json", origin: "*", generator: "search", gsrsearch: q, gsrlimit: 5,
+    prop: "pageimages", piprop: "thumbnail", pithumbsize: 400, pilicense: "any"
+  });
+  const r = await fetch(u);
+  if (!r.ok) throw new Error("wikipedia " + r.status);
+  const pages = Object.values((await r.json()).query?.pages || {}).sort((a, b) => a.index - b.index);
+  return pages;
+}
+async function findPoster(f) {
+  const want = norm(f.title.replace(/[:.].*$/, "")).split(" ").filter(w => w.length > 2);
+  for (const q of [`${f.title} ${f.year} film`, `${f.title} film`]) {
+    const pages = await wiki(q);
+    // film articles first, so the novel or the play of the same name doesn't win
+    pages.sort((a, b) => /film|movie/i.test(b.title) - /film|movie/i.test(a.title));
+    for (const p of pages) {
+      if (!p.thumbnail) continue;
+      const t = norm(p.title);
+      const words = want.length ? want.filter(w => t.includes(w)).length / want.length : 1;
+      const yearOk = !/\(\d{4}/.test(p.title) || p.title.includes(String(f.year));
+      if (words >= 0.6 && yearOk) return p.thumbnail.source;
+    }
+  }
+  return null;
+}
+
+const queue = []; let running = 0;
+function enqueue(fn) { queue.push(fn); pump(); }
+function pump() {
+  while (running < 3 && queue.length) {
+    const fn = queue.shift(); running++;
+    fn().catch(() => {}).finally(() => { running--; pump(); });
+  }
+}
+function poster(f) { return PREBUILT[fkey(f)] ?? cache[fkey(f)]; }
+function paint(el, url) {
+  if (!url) return;
+  const im = new Image();
+  im.onload = () => { el.classList.add("has"); el.style.background = ""; el.innerHTML = ""; el.appendChild(im); };
+  im.alt = ""; im.decoding = "async"; im.src = url;
+}
+function load(el, f) {
+  const known = poster(f);
+  if (known) return paint(el, known);
+  if (known === "") return;
+  enqueue(async () => {
+    const url = await findPoster(f);
+    cache[fkey(f)] = url || ""; save();
+    document.querySelectorAll(`[data-k="${CSS.escape(fkey(f))}"]`).forEach(e => paint(e, url));
+  });
+}
+const io = new IntersectionObserver(es => {
+  for (const e of es) if (e.isIntersecting) { io.unobserve(e.target); load(e.target, FILMS[+e.target.dataset.i]); }
+}, { rootMargin: "400px" });
+
+const grid = document.getElementById("grid"), q = document.getElementById("q"), sort = document.getElementById("sort");
+function render() {
+  const s = norm(q.value);
+  let list = FILMS.map((f, i) => ({ f, i })).filter(({ f }) => !s || norm(f.title + " " + f.year + " " + f.description).includes(s));
+  const by = { pos: (a, b) => a.f.position - b.f.position, new: (a, b) => b.f.year - a.f.year, old: (a, b) => a.f.year - b.f.year, az: (a, b) => a.f.title.localeCompare(b.f.title) }[sort.value];
+  list.sort(by);
+  document.getElementById("count").textContent = list.length === FILMS.length ? `${FILMS.length} films` : `${list.length} of ${FILMS.length}`;
+  grid.innerHTML = list.map(({ f, i }) => `<button class="film" data-i="${i}" aria-label="${esc(f.title)} (${f.year})">
+      <div class="pos" data-i="${i}" data-k="${esc(fkey(f))}" style="background:${grad(f.position)}">${esc(f.title)}</div>
+      <div class="ft">${esc(f.title)}</div><div class="fy">${f.year}</div></button>`).join("");
+  grid.querySelectorAll(".pos").forEach(el => io.observe(el));
+}
+q.addEventListener("input", render);
+sort.addEventListener("change", render);
+
+const dlg = document.getElementById("dlg"), dbody = document.getElementById("dbody");
+grid.addEventListener("click", e => {
+  const b = e.target.closest(".film"); if (!b) return;
+  const f = FILMS[+b.dataset.i];
+  dbody.innerHTML = `<div class="pos" data-k="${esc(fkey(f))}" style="background:${grad(f.position)}">${esc(f.title)}</div>
+    <div><h2>${esc(f.title)}</h2><div class="yr">${f.year}</div>
+    <p>${f.description ? esc(f.description) : "<em>No notes yet.</em>"}</p>
+    <div class="n">No. ${f.position} on my list · <a href="${esc(f.url)}" target="_blank" rel="noopener">Letterboxd ↗</a></div></div>`;
+  load(dbody.querySelector(".pos"), f);
+  dlg.showModal();
+});
+document.getElementById("close").addEventListener("click", () => dlg.close());
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+
+(async () => {
+  try { FILMS = await (await fetch("movies.json", { cache: "no-cache" })).json(); }
+  catch (e) { grid.textContent = "Could not load movies.json"; return; }
+  try { PREBUILT = await (await fetch("posters.json", { cache: "no-cache" })).json(); } catch (e) {}
+  render();
+})();
+</script>
+</body>
+</html>
