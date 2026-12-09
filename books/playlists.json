@@ -48,23 +48,23 @@
    },
    {
     "title": "The Hero with a Thousand Faces",
-    "author": "Campbell"
+    "author": "Joseph Campbell"
    },
    {
     "title": "The Myth of the Eternal Return",
-    "author": "Eliade"
+    "author": "Mircea Eliade"
    },
    {
     "title": "Demoni, mostri e prodigi",
-    "author": "Ieranò"
+    "author": "Giorgio Ieranò"
    },
    {
     "title": "Tracking Classical Monsters in Popular Culture",
-    "author": "Romm"
+    "author": " Liz Gloyn"
    },
    {
     "title": "The Edges of the Earth in Ancient Thought",
-    "author": "Romm"
+    "author": " Liz Gloyn"
    }
   ]
  },
@@ -81,43 +81,43 @@
    },
    {
     "title": "The Library of Ancient Wisdom",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "Assyria: The Rise and Fall of the World's First Empire",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "Babylon: The Mother of All Cities",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "Babylonian Chronographic Texts from the Hellenistic Period",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "The Ark Before Noah",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "The First Ghosts",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "Cuneiform",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "The Writing in the Stone",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "La Tavoletta dei Destini",
-    "author": "Calasso"
+    "author": "Roberto Calasso"
    },
    {
     "title": "Gods and Mortals in Early Greek and Near Eastern Mythology",
-    "author": "Kelly"
+    "author": "Adrian Kelly"
    },
    {
     "title": "The East Face of Helicon",
@@ -133,51 +133,51 @@
    },
    {
     "title": "The Greeks and the Persians",
-    "author": "Bengtson"
+    "author": "Hermann Bengtson"
    },
    {
     "title": "The First Clash",
-    "author": "Lacey"
+    "author": "James Lacey"
    },
    {
     "title": "The Rise and Fall of Ancient Egypt",
-    "author": "Schofield"
+    "author": "Toby Wilkinson"
    },
    {
     "title": "1177 B.C.",
-    "author": "Schofield"
+    "author": "Eric H. Cline"
    },
    {
     "title": "The Mycenaeans",
-    "author": "Schofield"
+    "author": "Rodney Castleden"
    },
    {
     "title": "The Mycenaean World",
-    "author": "Chadwick"
+    "author": "John Chadwick"
    },
    {
     "title": "The Bull of Minos",
-    "author": "Cottrell"
+    "author": "Leonard Cottrell"
    },
    {
     "title": "A Short History of the Phoenicians",
-    "author": "Miles"
+    "author": "Mark Woolmer"
    },
    {
     "title": "Carthage",
-    "author": "Miles"
+    "author": "Eve MacDonald"
    },
    {
-    "title": "Carthage Must Be Destroyed",
-    "author": "Miles"
+    "title": "Carthage Must Be Destroyed: The Rise and Fall of an Ancient Civilisation",
+    "author": "Richard Miles"
    },
    {
     "title": "The Making of the Middle Sea",
-    "author": "Broodbank"
+    "author": "Cyprian Broodbank"
    },
    {
     "title": "Memory and the Mediterranean",
-    "author": "Braudel"
+    "author": "FernandBraudel"
    }
   ]
  },
@@ -190,11 +190,11 @@
   "books": [
    {
     "title": "The Horse, the Wheel, and Language",
-    "author": "Anthony"
+    "author": "David W. Anthony"
    },
    {
-    "title": "Proto",
-    "author": "Spinney"
+    "title": "Proto: How One Ancient Language Went Global",
+    "author": "Laura Spinney"
    },
    {
     "title": "Indo-European Poetry and Myth",
@@ -202,35 +202,35 @@
    },
    {
     "title": "The Scythian Empire",
-    "author": "Haarmann"
+    "author": "Christopher I. Beckwith"
    },
    {
-    "title": "Culture dimenticate",
-    "author": "Haarmann"
+    "title": "Culture dimenticate: Venticinque sentieri smarriti dell'umanità",
+    "author": "Harald Haarmann"
    },
    {
     "title": "The Book of Lost Languages",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "The Hymns of Zoroaster",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "The Poetic Edda",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "The Lewis Chessmen",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "Blood of the Isles",
-    "author": "Sykes"
+    "author": "Bryan Sykes"
    },
    {
     "title": "History in English Words",
-    "author": "Barfield"
+    "author": "Owen Barfield"
    }
   ]
  },
@@ -243,35 +243,35 @@
   "books": [
    {
     "title": "The Making of Homeric Verse",
-    "author": "Parry"
+    "author": "Milman Parry"
    },
    {
     "title": "Hearing Homer's Song",
-    "author": "Kanigel"
+    "author": "Robert Kanigel"
    },
    {
     "title": "The Best of the Achaeans",
-    "author": "Nagy"
+    "author": "Gregory Nagy"
    },
    {
     "title": "Homeric Questions",
-    "author": "Nagy"
+    "author": "Gregory Nagy"
    },
    {
     "title": "Pindar's Homer",
-    "author": "Nagy"
+    "author": "Gregory Nagy"
    },
    {
     "title": "Poetry as Performance",
-    "author": "Nagy"
+    "author": "Gregory Nagy"
    },
    {
     "title": "The Ancient Greek Hero in 24 Hours",
-    "author": "Nagy"
+    "author": "Gregory Nagy"
    },
    {
     "title": "Greek Mythology and Poetics",
-    "author": "Nagy"
+    "author": "Gregory Nagy"
    },
    {
     "title": "The Making of the Odyssey",
@@ -283,27 +283,27 @@
    },
    {
     "title": "Homer on Life and Death",
-    "author": "Griffin"
+    "author": "Jasper Griffin"
    },
    {
     "title": "Homer",
-    "author": "Griffin"
+    "author": "Jasper Griffin"
    },
    {
     "title": "Homero",
-    "author": "Griffin"
+    "author": "Jasper Griffin"
    },
    {
     "title": "Homeric Soundings",
-    "author": "Taplin"
+    "author": "Oliver Taplin"
    },
    {
     "title": "Homer: Critical Essays",
-    "author": "Steiner"
+    "author": "Robert Steiner"
    },
    {
     "title": "Homer",
-    "author": "Rutherford"
+    "author": "Richard Rutherford"
    },
    {
     "title": "The Cambridge Companion to Homer",
@@ -315,27 +315,27 @@
    },
    {
     "title": "Markers of Allusion in Archaic Greek Poetry",
-    "author": "Nelson"
+    "author": "Thomas Nelson"
    },
    {
     "title": "A Homeric Dictionary",
-    "author": "Autenrieth"
+    "author": "Georg Autenrieth"
    },
    {
     "title": "Sailing the Wine-Dark Sea",
-    "author": "Cahill"
+    "author": "Thomas Cahill"
    },
    {
     "title": "War and the Iliad",
-    "author": "Weil"
+    "author": "Simone Weil"
    },
    {
     "title": "The War That Killed Achilles",
-    "author": "Alexander"
+    "author": "Caroline Alexander"
    },
    {
     "title": "Achilles in Vietnam",
-    "author": "Shay"
+    "author": "Jonathan Shay"
    }
   ]
  },
@@ -372,43 +372,43 @@
    },
    {
     "title": "Greek Tragedy",
-    "author": "Lesky"
+    "author": "Albin Lesky"
    },
    {
     "title": "Greek Tragedy: Themes and Contexts",
-    "author": "Swift"
+    "author": "Laura Swift"
    },
    {
     "title": "Greek Tragedy: Suffering Under the Sun",
-    "author": "Hall"
+    "author": "Edith Hall"
    },
    {
     "title": "Inventing the Barbarian",
-    "author": "Hall"
+    "author": "Edith Hall"
    },
    {
     "title": "Greek Drama for Everyman",
-    "author": "Lucas"
+    "author": "F. L. Lucas"
    },
    {
     "title": "Antigones",
-    "author": "Steiner"
+    "author": "Robert Steiner"
    },
    {
     "title": "The Death of Tragedy",
-    "author": "Steiner"
+    "author": "Robert Steiner"
    },
    {
     "title": "Tragedy, the Greeks, and Us",
-    "author": "Critchley"
+    "author": "Simon Critchley"
    },
    {
     "title": "The Fragility of Goodness",
-    "author": "Nussbaum"
+    "author": "Martha Nussbaum"
    },
    {
     "title": "The Birth of Tragedy",
-    "author": "Nietzsche"
+    "author": "Friedrich Nietzsche"
    },
    {
     "title": "Hamlet and Orestes",
@@ -416,7 +416,7 @@
    },
    {
     "title": "The Birth of Comedy",
-    "author": "Rusten"
+    "author": "Jeffrey Rusten"
    },
    {
     "title": "Clouds",
@@ -473,27 +473,27 @@
    },
    {
     "title": "Problems in Ancient History",
-    "author": "Kagan"
+    "author": "Donald Kagan"
    },
    {
     "title": "Lords of the Sea",
-    "author": "Hale"
+    "author": "John R. Hale"
    },
    {
     "title": "La Storia: L'età di Pericle",
-    "author": "Barbero"
+    "author": "Alessandro Barbero"
    },
    {
     "title": "Le Ateniesi",
-    "author": "Barbero"
+    "author": "Alessandro Barbero"
    },
    {
     "title": "The Sacred Band",
-    "author": "Romm"
+    "author": "James Romm"
    },
    {
     "title": "Democracy and Classical Greece",
-    "author": "Davies"
+    "author": "J. K. Davies"
    },
    {
     "title": "Early Greece",
@@ -505,39 +505,39 @@
    },
    {
     "title": "I mercenari nel mondo greco",
-    "author": "Bettalli"
+    "author": "Marco Bettalli"
    },
    {
     "title": "Un mondo di ferro",
-    "author": "Bettalli"
+    "author": "Marco Bettalli"
    },
    {
     "title": "Pericles and Aspasia",
-    "author": "Korshak"
+    "author": "Yvonne Korshak"
    },
    {
     "title": "Philip & Alexander",
-    "author": "Renault"
+    "author": "Adrian Goldsworthy"
    },
    {
     "title": "Alexander: God, King, Man",
-    "author": "Renault"
+    "author": "Edmund Richardson"
    },
    {
     "title": "Fire from Heaven",
-    "author": "Renault"
+    "author": "Mary Renault"
    },
    {
     "title": "The Persian Boy",
-    "author": "Renault"
+    "author": "Mary Renault"
    },
    {
     "title": "The Nature of Alexander",
-    "author": "Renault"
+    "author": "Mary Renault"
    },
    {
-    "title": "Alexander: Child of a Dream",
-    "author": "Manfredi"
+    "title": "Aléxandros: Il filgio del sogno",
+    "author": "Valerio Massimo Manfredi"
    },
    {
     "title": "The Campaigns of Alexander",
@@ -549,11 +549,11 @@
    },
    {
     "title": "Ghost on the Throne",
-    "author": "Romm"
+    "author": "James Romm"
    },
    {
     "title": "Demetrius",
-    "author": "Romm"
+    "author": "James Romm"
    },
    {
     "title": "Alexander the Great",
@@ -565,23 +565,23 @@
    },
    {
     "title": "Alexander, Vols. I and II",
-    "author": "Dodge"
+    "author": "Theodore Ayrault Dodge"
    },
    {
     "title": "Alexander the Great and the Logistics of the Macedonian Army",
-    "author": "Engels"
+    "author": "Donald W. Engels"
    },
    {
     "title": "The Historian's Craft",
-    "author": "Bloch"
+    "author": "Marc Bloch"
    },
    {
     "title": "Writing Ancient History",
-    "author": "Morley"
+    "author": "NevilleMorley"
    },
    {
     "title": "On Writing History from Herodotus to Herodian",
-    "author": "Marincola"
+    "author": "John M. Marincola"
    },
    {
     "title": "The Muse of History",
@@ -634,31 +634,31 @@
    },
    {
     "title": "Agrippa",
-    "author": "Millar"
+    "author": " Robert Harris"
    },
    {
     "title": "The Emperor in the Roman World",
-    "author": "Millar"
+    "author": "Fergus Millar"
    },
    {
     "title": "The Romans",
-    "author": "Kamm"
+    "author": "Antony Kamm"
    },
    {
     "title": "From the Gracchi to Nero",
-    "author": "Scullard"
+    "author": "H. H. Scullard"
    },
    {
     "title": "Dying Every Day",
-    "author": "Romm"
+    "author": "James Romm"
    },
    {
     "title": "I, Claudius",
-    "author": "Graves"
+    "author": "Robert Graves"
    },
    {
     "title": "My Roman History",
-    "author": "Holstein"
+    "author": "Alizah Holstein"
    },
    {
     "title": "Le Georgiche",
@@ -666,19 +666,19 @@
    },
    {
     "title": "Virgil",
-    "author": "Hardie"
+    "author": "Philip Hardie"
    },
    {
     "title": "The Last Trojan Hero",
-    "author": "Hardie"
+    "author": "Philip Hardie"
    },
    {
     "title": "An Introduction to Virgil's Aeneid",
-    "author": "Camps"
+    "author": " W. A. Camps"
    },
    {
     "title": "Homeric Effects in Vergil's Narrative",
-    "author": "Barchiesi"
+    "author": "AlessandroBarchiesi"
    },
    {
     "title": "L'arte di amare",
@@ -706,31 +706,27 @@
    },
    {
     "title": "Latin Poets and Roman Life",
-    "author": "Griffin"
+    "author": "Jasper Griffin"
    },
    {
     "title": "Beyond Greek: The Beginnings of Latin Literature",
-    "author": "Greenblatt"
+    "author": "Denis Feeney"
    },
    {
     "title": "The Swerve",
-    "author": "Greenblatt"
+    "author": "Stephen Greenblatt"
    },
    {
     "title": "The Cambridge Companion to Lucretius",
-    "author": "Odifreddi"
+    "author": "Stuart Gillespie"
    },
    {
     "title": "Lucretian Receptions",
-    "author": "Odifreddi"
+    "author": "Philip Hardie"
    },
    {
-    "title": "Lucretius and the Early Modern",
-    "author": "Odifreddi"
-   },
-   {
-    "title": "Come stanno le cose",
-    "author": "Odifreddi"
+    "title": "Come stanno le cose: Il mio Lucrezio, la mia Venere",
+    "author": "Piergiorgio Odifreddi"
    }
   ]
  },
@@ -743,59 +739,59 @@
   "books": [
    {
     "title": "Greek Religion",
-    "author": "Burkert"
+    "author": "Walter Burkert"
    },
    {
     "title": "Ancient Mystery Cults",
-    "author": "Burkert"
+    "author": "Walter Burkert"
    },
    {
     "title": "Homo Necans",
-    "author": "Burkert"
+    "author": "Walter Burkert"
    },
    {
     "title": "Creation of the Sacred",
-    "author": "Burkert"
+    "author": "Walter Burkert"
    },
    {
     "title": "Savage Energies",
-    "author": "Burkert"
+    "author": "Walter Burkert"
    },
    {
     "title": "The Greeks and the Irrational",
-    "author": "Dodds"
+    "author": "E.R. Dodds"
    },
    {
     "title": "Il poeta e gli antichi dei",
-    "author": "Otto"
+    "author": "Walter Friedrich Otto"
    },
    {
     "title": "Il mito",
-    "author": "Otto"
+    "author": "Walter Friedrich Otto"
    },
    {
     "title": "Il volto degli dèi",
-    "author": "Otto"
+    "author": "Walter Friedrich Otto"
    },
    {
-    "title": "The Marriage of Cadmus and Harmony",
-    "author": "Calasso"
+    "title": "Le nozze di Cadmo e Armonia",
+    "author": "Roberto Calasso"
    },
    {
     "title": "La follia che viene dalle Ninfe",
-    "author": "Calasso"
+    "author": "Roberto Calasso"
    },
    {
     "title": "Apollineo e dionisiaco",
-    "author": "Colli"
+    "author": "Giancarlo Colli"
    },
    {
     "title": "La sapienza greca",
-    "author": "Colli"
+    "author": "Giancarlo Colli"
    },
    {
     "title": "Portrait of a Priestess",
-    "author": "Connelly"
+    "author": "Joan Breton Connelly"
    },
    {
     "title": "Five Stages of Greek Religion",
@@ -803,35 +799,31 @@
    },
    {
     "title": "Lost Goddesses of Early Greece",
-    "author": "Spretnak"
+    "author": "Charlene Spretnak"
    },
    {
     "title": "The Eternal Drama",
-    "author": "Edinger"
+    "author": "Edward F. Edinger"
    },
    {
     "title": "Elogio del politeismo",
-    "author": "Bettini"
+    "author": "Maurizio Bettini"
    },
    {
     "title": "Ancient Greek Holidays",
-    "author": "Borden"
+    "author": "Mab Borden"
    },
    {
     "title": "Saving the Appearances",
-    "author": "Barfield"
+    "author": "Owen Barfield"
    },
    {
     "title": "The Origin of Consciousness in the Breakdown of the Bicameral Mind",
-    "author": "Jaynes"
-   },
-   {
-    "title": "Le voci perdute degli dèi",
-    "author": "Jaynes"
+    "author": "Julian Jaynes"
    },
    {
     "title": "Pagan and Christian in an Age of Anxiety",
-    "author": "Dodds"
+    "author": "E.R. Dodds"
    },
    {
     "title": "Pagans and Christians",
@@ -859,27 +851,27 @@
    },
    {
     "title": "The History of the Decline and Fall of the Roman Empire",
-    "author": "Gibbon"
+    "author": "Edward Gibbon"
    },
    {
     "title": "The Rise and Fall of Adam and Eve",
-    "author": "Greenblatt"
+    "author": "Stephen Greenblatt"
    },
    {
     "title": "Lower Than the Angels",
-    "author": "MacCulloch"
+    "author": "Diarmaid MacCulloch"
    },
    {
     "title": "The Consolation of Philosophy",
     "author": "Boethius"
    },
    {
-    "title": "Sailing from Byzantium",
-    "author": "Wells"
+    "title": "Sailing from Byzantium: How a Lost Empire Shaped the World",
+    "author": "John R. Wells"
    },
    {
     "title": "The House of Wisdom",
-    "author": "Al-Khalili"
+    "author": "Jameel S. Al-Khalili"
    }
   ]
  },
@@ -896,7 +888,7 @@
    },
    {
     "title": "Classics: Why It Matters",
-    "author": "Morley"
+    "author": "Neville Morley"
    },
    {
     "title": "Classics: A Very Short Introduction",
@@ -916,35 +908,35 @@
    },
    {
     "title": "Classical Literature",
-    "author": "Allan"
+    "author": "William Allan"
    },
    {
     "title": "The Greek Way",
     "author": "Edith Hamilton"
    },
    {
-    "title": "The Ingenious Language",
-    "author": "Marcolongo"
+    "title": "La Lingua Geniale",
+    "author": "Andrea Marcolongo"
    },
    {
     "title": "The Map of Knowledge",
-    "author": "Moller"
+    "author": "Violet Moller"
    },
    {
-    "title": "The Vanished Library",
-    "author": "Canfora"
+    "title": "La Biblioteca Scomparsa",
+    "author": "Luciano Canfora"
    },
    {
     "title": "A che servono i Greci e i Romani?",
-    "author": "Bettini"
+    "author": "Maurizio Bettini"
    },
    {
     "title": "Chi ha paura dei Greci e dei Romani?",
-    "author": "Bettini"
+    "author": "Maurizio Bettini"
    },
    {
     "title": "Homo sum",
-    "author": "Bettini"
+    "author": "Maurizio Bettini"
    },
    {
     "title": "Hellenism and the Modern World",
@@ -956,27 +948,27 @@
    },
    {
     "title": "The Children of Athena",
-    "author": "Freeman"
+    "author": "Cahrles Freeman"
    },
    {
     "title": "The Greeks and the New",
-    "author": "D'Angour"
+    "author": "Armand D'Angour"
    },
    {
     "title": "Facing Down the Furies",
-    "author": "Hall"
+    "author": "Edith Hall"
    },
    {
     "title": "Thinking with Classical Matter",
-    "author": "Leonard"
+    "author": "Miriam Leonard"
    },
    {
     "title": "The Edinburgh Companion to Ancient Greece and Rome",
-    "author": "Hopkinson"
+    "author": "Edward Bispham, Thomas Harrison, and Brian Sparkes"
    },
    {
     "title": "A Hellenistic Anthology",
-    "author": "Hopkinson"
+    "author": "Neil Hopkinson"
    },
    {
     "title": "Travelling Heroes",
@@ -987,24 +979,24 @@
     "author": "Henry Miller"
    },
    {
-    "title": "Hölderlin: Hyperion",
-    "author": "Fowles"
+    "title": "Hyperion",
+    "author": "Friedrich Hölderlin"
    },
    {
     "title": "The Magus",
-    "author": "Fowles"
+    "author": "John Fowles"
    },
    {
     "title": "A History of Greek Literature",
-    "author": "Lesky"
+    "author": "Albin Lesky"
    },
    {
     "title": "Ancient Greek Literature",
-    "author": "Dover"
+    "author": "K. J. Dover"
    },
    {
     "title": "Time, Tense, and Genre in Ancient Greek Literature",
-    "author": ""
+    "author": "Connie Bloomfield-Gadêlha and Edith Hall"
    }
   ]
  },
@@ -1073,19 +1065,19 @@
    },
    {
     "title": "Plato",
-    "author": "Friedländer"
+    "author": "Paul Friedländer"
    },
    {
     "title": "Socrate innamorato",
-    "author": "D'Angour"
+    "author": "Armand D'Angour"
    },
    {
     "title": "Plato and the Tyrant",
-    "author": "Romm"
+    "author": "James Romm"
    },
    {
     "title": "The Art of Living",
-    "author": "Nehamas"
+    "author": "Alexander Nehamas"
    },
    {
     "title": "Early Greek Philosophy and the Orient",
@@ -1093,15 +1085,15 @@
    },
    {
     "title": "La nascita della filosofia",
-    "author": "Colli"
+    "author": "Giorgio Colli"
    },
    {
     "title": "Empedocle",
-    "author": "Colli"
+    "author": "Giorgio Colli"
    },
    {
     "title": "Platone politico",
-    "author": "Colli"
+    "author": "Giorgio Colli"
    },
    {
     "title": "The Enchiridion",
@@ -1109,15 +1101,15 @@
    },
    {
     "title": "Ancient Philosophies: Epicureanism",
-    "author": "O'Keefe"
+    "author": "Tim O'Keefe"
    },
    {
     "title": "Aristotle",
-    "author": "Barnes"
+    "author": "Jonathan Barnes"
    },
    {
     "title": "Classical Thought",
-    "author": "Irwin"
+    "author": "Terence Irwin"
    },
    {
     "title": "Stoic, Christian and Humanist",
@@ -1125,39 +1117,43 @@
    },
    {
     "title": "The Laws of Thought",
-    "author": "Hodges"
+    "author": "Griffiths Hodges"
    },
    {
     "title": "Logic",
-    "author": "Hodges"
+    "author": "Griffiths Hodges"
    },
    {
     "title": "The Logic Manual",
-    "author": "Halbach"
+    "author": "Volker Halbach"
    },
    {
     "title": "Rationality",
-    "author": "Pinker"
+    "author": "Steven Pinker"
    },
    {
     "title": "Think",
-    "author": "Blackburn"
+    "author": "Simon Blackburn"
    },
    {
-    "title": "Riddles of Existence",
-    "author": "Baggini"
+    "title": "Riddles of Existence: A Guided Tour of Metaphysics",
+    "author": "Earl Conee and Theodore Sider"
    },
    {
     "title": "The Pig That Wants to Be Eaten",
-    "author": "Baggini"
+    "author": "Julian Baggini"
    },
    {
     "title": "Philosophy through Its Past",
-    "author": "Ferry"
+    "author": "Luc Ferry"
    },
    {
     "title": "A Brief History of Thought",
-    "author": "Ferry"
+    "author": "Luc Ferry"
+   },
+   {
+    "title": "The Wisdom of the Myths",
+    "author": "Luc Ferry"
    }
   ]
  },
@@ -1170,79 +1166,79 @@
   "books": [
    {
     "title": "Thus Spoke Zarathustra",
-    "author": "Nietzsche"
+    "author": "Friedrich Nietzsche"
    },
    {
     "title": "Beyond Good and Evil",
-    "author": "Nietzsche"
+    "author": "Friedrich Nietzsche"
    },
    {
     "title": "The Gay Science",
-    "author": "Nietzsche"
+    "author": "Friedrich Nietzsche"
    },
    {
     "title": "The Birth of Tragedy",
-    "author": "Nietzsche"
+    "author": "Friedrich Nietzsche"
    },
    {
     "title": "On the Genealogy of Morals",
-    "author": "Nietzsche"
+    "author": "Friedrich Nietzsche"
    },
    {
     "title": "Human, All Too Human",
-    "author": "Nietzsche"
+    "author": "Friedrich Nietzsche"
    },
    {
     "title": "The Anti-Christ",
-    "author": "Nietzsche"
+    "author": "Friedrich Nietzsche"
    },
    {
     "title": "Ecce Homo",
-    "author": "Nietzsche"
+    "author": "Friedrich Nietzsche"
    },
    {
     "title": "The Will to Power",
-    "author": "Nietzsche"
+    "author": "Friedrich Nietzsche"
    },
    {
     "title": "Scritti su Nietzsche",
-    "author": "Colli"
+    "author": "Giorgio Colli"
    },
    {
     "title": "Dopo Nietzsche",
-    "author": "Colli"
+    "author": "Giorgio Colli"
    },
    {
     "title": "Filosofi sovrumani",
-    "author": "Colli"
+    "author": "Giorgio Colli"
    },
    {
     "title": "Nietzsche, Vols. One and Two",
-    "author": "Heidegger"
+    "author": "Martin Heidegger"
    },
    {
     "title": "Being and Time",
-    "author": "Heidegger"
+    "author": "Martin Heidegger"
    },
    {
     "title": "Letter on Humanism",
-    "author": "Heidegger"
+    "author": "Martin Heidegger"
    },
    {
     "title": "On the Way to Language",
-    "author": "Heidegger"
+    "author": "Martin Heidegger"
    },
    {
     "title": "Poetry, Language, Thought",
-    "author": "Heidegger"
+    "author": "Martin Heidegger"
    },
    {
     "title": "Nietzsche: Life as Literature",
-    "author": "Nehamas"
+    "author": "A. Nehamas"
    },
    {
     "title": "Nietzsche on the Decadence and Flourishing of Culture",
-    "author": "Huddleston"
+    "author": "Andrew Huddleston"
    },
    {
     "title": "The Kantian Religion",
@@ -1250,19 +1246,19 @@
    },
    {
     "title": "The Trouble With Being Born",
-    "author": "Cioran"
+    "author": "E. M. Cioran"
    },
    {
     "title": "The Temptation to Exist",
-    "author": "Cioran"
+    "author": "E. M. Cioran"
    },
    {
     "title": "On the Heights of Despair",
-    "author": "Cioran"
+    "author": "E. M. Cioran"
    },
    {
     "title": "Senza eredi",
-    "author": "Veneziani"
+    "author": "Marcello Veneziani"
    },
    {
     "title": "Imperdonabili",
@@ -1279,99 +1275,99 @@
   "books": [
    {
     "title": "Real Presences",
-    "author": "Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "After Babel",
-    "author": "Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "Language and Silence",
-    "author": "Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "The Death of Tragedy",
-    "author": "Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "Grammars of Creation",
-    "author": "Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "Lessons of the Masters",
-    "author": "Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "Nostalgia for the Absolute",
-    "author": "Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "In Bluebeard's Castle",
-    "author": "Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "The Idea of Europe",
-    "author": "Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "Poem into Poem",
-    "author": "Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "The Poetry of Thought",
-    "author": "Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "I libri hanno bisogno di noi",
-    "author": "Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "George Steiner: A Reader",
-    "author": "Steiner"
+    "author": "George Steiner"
    },
    {
-    "title": "The Ruin of Kasch",
-    "author": "Calasso"
+    "title": "La rovina di Kasch",
+    "author": "Roberto Calasso"
    },
    {
-    "title": "Literature and the Gods",
-    "author": "Calasso"
+    "title": "La Letteratura e gli Dei",
+    "author": "Roberto Calasso"
    },
    {
     "title": "L'innominabile attuale",
-    "author": "Calasso"
+    "author": "Roberto Calasso"
    },
    {
-    "title": "The Book of All Books",
-    "author": "Calasso"
+    "title": "Il libro di tutti i libri",
+    "author": "Roberto Calasso"
    },
    {
     "title": "Come ordinare una biblioteca",
-    "author": "Calasso"
+    "author": "Roberto Calasso"
    },
    {
     "title": "Labirinto filosofico",
-    "author": "Cacciari"
+    "author": "Massimo Cacciari"
    },
    {
     "title": "Metafisica concreta",
-    "author": "Cacciari"
+    "author": "Massimo Cacciari"
    },
    {
     "title": "Animalia",
-    "author": "Cacciari"
+    "author": "Massimo Cacciari"
    },
    {
     "title": "Arte, tragedia, tecnica",
-    "author": "Cacciari"
+    "author": "Massimo Cacciari"
    },
    {
     "title": "Per una enciclopedia di autori classici",
-    "author": "Colli"
+    "author": "Giorgio Colli"
    },
    {
     "title": "Parlo dunque sono",
-    "author": "Moro"
+    "author": "Andrea Moro"
    }
   ]
  },
@@ -1384,99 +1380,103 @@
   "books": [
    {
     "title": "Staring at the Sun",
-    "author": "Yalom"
+    "author": "Irvin D. Yalom"
    },
    {
     "title": "How We Die",
-    "author": "Nuland"
+    "author": "Shwerwin B. Nuland"
    },
    {
     "title": "Being Mortal",
-    "author": "Gawande"
+    "author": "Atul Gawande"
    },
    {
     "title": "When Breath Becomes Air",
-    "author": "Kalanithi"
+    "author": "Paul Kalanithi"
    },
    {
     "title": "The Emperor of All Maladies",
-    "author": "Mukherjee"
+    "author": "SiddharthaMukherjee"
    },
    {
     "title": "The Butchering Art",
-    "author": "Fitzharris"
+    "author": "Lindsey Fitzharris"
    },
    {
     "title": "The Anatomy Murders",
-    "author": "Rosner"
+    "author": "Lisa Rosner"
    },
    {
     "title": "The Normal and the Pathological",
-    "author": "Canguilhem"
+    "author": "Carolyn R. Canguilhem"
    },
    {
     "title": "The Death of Ivan Ilych",
-    "author": "Tolstoy"
+    "author": "Leo Tolstoy"
    },
    {
     "title": "A Very Easy Death",
-    "author": "Beauvoir"
+    "author": "Simone de Beauvoir"
    },
    {
     "title": "Notes on Grief",
-    "author": "Adichie"
+    "author": "Chimamanda Ngozi Adichie"
    },
    {
     "title": "Very Little… Almost Nothing",
-    "author": "Critchley"
+    "author": "Simon Critchley"
    },
    {
     "title": "The Book of Dead Philosophers",
-    "author": "Critchley"
+    "author": "Simon Critchley"
    },
    {
     "title": "Notes on Suicide",
-    "author": "Critchley"
+    "author": "Simon Critchley"
    },
    {
     "title": "Death with Interruptions",
-    "author": "Saramago"
+    "author": "José Saramago"
    },
    {
     "title": "A Dialogue on Personal Identity and Immortality",
-    "author": "Perry"
+    "author": "John Perry"
    },
    {
     "title": "Tuesdays with Morrie",
-    "author": "Albom"
+    "author": "Mitch Albom"
    },
    {
     "title": "The Last Lecture",
-    "author": "Pausch"
+    "author": "Randy Pausch"
    },
    {
     "title": "Man's Search for Meaning",
-    "author": "Frankl"
+    "author": "Viktor Frankl"
    },
    {
     "title": "La fine è il mio inizio",
-    "author": "Terzani"
+    "author": "Tiziano Terzani"
+   },
+   {
+    "title": "L'ultimo giro di giostra",
+    "author": "Tiziano Terzani"
    },
    {
     "title": "Everything in Its Place",
-    "author": "Sacks"
+    "author": "Oliver Sacks"
    },
    {
     "title": "When We Are No More",
-    "author": "Rumsey"
+    "author": "Smith Rumsey"
    },
    {
     "title": "Spoon River Anthology",
-    "author": "Masters"
+    "author": "Edgar Lee Masters"
    },
    {
     "title": "Sepolcri",
-    "author": "Foscolo"
+    "author": "Ugo Foscolo"
    }
   ]
  },
@@ -1489,103 +1489,111 @@
   "books": [
    {
     "title": "On Anarchism",
-    "author": "Chomsky"
+    "author": "Noah Chomsky"
    },
    {
     "title": "What Uncle Sam Really Wants",
-    "author": "Chomsky"
+    "author": "Noah Chomsky"
    },
    {
     "title": "Because We Say So",
-    "author": "Chomsky"
+    "author": "Noah Chomsky"
    },
    {
     "title": "Global Discontents",
-    "author": "Chomsky"
+    "author": "Noah Chomsky"
    },
    {
     "title": "Consequences of Capitalism",
-    "author": "Chomsky"
+    "author": "Noah Chomsky"
    },
    {
     "title": "The Responsibility of Intellectuals",
-    "author": "Chomsky"
+    "author": "Noah Chomsky"
    },
    {
     "title": "The Chomsky–Foucault Debate",
-    "author": "Chomsky"
+    "author": "Noah Chomsky"
    },
    {
     "title": "No Logo",
-    "author": "Klein"
+    "author": "Naomi Klein"
+   },
+   {
+    "title": "Incontri ravvicinati tra le due culture",
+    "author": "Piergiorgio Odifreddi"
+   },
+   {
+    "title": "C'è del marcio in Occidente",
+    "author": "Piergiorgio Odifreddi"
    },
    {
     "title": "The Shock Doctrine",
-    "author": "Klein"
+    "author": "Naomi Klein"
    },
    {
     "title": "No Is Not Enough",
-    "author": "Klein"
+    "author": "Naomi Klein"
    },
    {
     "title": "Indignez- vous !",
-    "author": "Hessel"
+    "author": "Stéphane Hessel"
    },
    {
     "title": "Anarchism",
-    "author": "Kinna"
+    "author": "Ruth Ellen Kinna"
    },
    {
     "title": "The Government of No One",
-    "author": "Kinna"
+    "author": "Ruth Ellen Kinna"
    },
    {
     "title": "The Politics of Obedience",
-    "author": "La Boétie"
+    "author": "Étienne de La Boétie"
    },
    {
     "title": "Common Sense",
-    "author": "Paine"
+    "author": "Thomas Paine"
    },
    {
     "title": "The Social Contract",
-    "author": "Rousseau"
+    "author": "Jean-Jacques Rousseau"
    },
    {
     "title": "Discourse on the Origin of Inequality",
-    "author": "Rousseau"
+    "author": "Jean-Jacques Rousseau"
    },
    {
     "title": "Walden & Civil Disobedience",
-    "author": "Thoreau"
+    "author": "Henry David Thoreau"
    },
    {
     "title": "The True Believer",
-    "author": "Hoffer"
+    "author": "Eric Hoffer"
    },
    {
     "title": "The Souls of Black Folk",
-    "author": "Du Bois"
+    "author": "W. E. B. Du Bois"
    },
    {
     "title": "My Seditious Heart",
-    "author": "Roy"
+    "author": "Arundhati Roy"
    },
    {
     "title": "Identity",
-    "author": "Fukuyama"
+    "author": "Francis Fukuyama"
    },
    {
     "title": "War: How Conflict Shaped Us",
-    "author": "MacMillan"
+    "author": "Margaret MacMillan"
    },
    {
     "title": "War, Peace, and Human Nature",
-    "author": "Barbero"
+    "author": "Douglas P. Fry"
    },
    {
     "title": "Lepanto",
-    "author": "Barbero"
+    "author": "Alessandro Barbero"
    },
    {
     "title": "Profits, Prophets, Coaches and Kings",
@@ -1602,7 +1610,7 @@
   "books": [
    {
     "title": "Ways of Seeing",
-    "author": "Berger"
+    "author": "John Berger"
    },
    {
     "title": "The Sight of Death",
@@ -1610,59 +1618,59 @@
    },
    {
     "title": "The World According to Colour",
-    "author": "Daverio"
+    "author": "Phillipe Daverio"
    },
    {
     "title": "Il vizio della curiosità",
-    "author": "Daverio"
+    "author": "Phillipe Daverio"
    },
    {
     "title": "Il museo immaginato",
-    "author": "Daverio"
+    "author": "Phillipe Daverio"
    },
    {
     "title": "Guardar lontano veder vicino",
-    "author": "Daverio"
+    "author": "Phillipe Daverio"
    },
    {
     "title": "Il secolo spezzato delle avanguardie",
-    "author": "Daverio"
+    "author": "Phillipe Daverio"
    },
    {
     "title": "Pensare l'arte",
-    "author": "Daverio"
+    "author": "Phillipe Daverio"
    },
    {
     "title": "Il gioco della pittura",
-    "author": "Daverio"
+    "author": "Phillipe Daverio"
    },
    {
     "title": "Le stanze dell'armonia",
-    "author": "Daverio"
+    "author": "Phillipe Daverio"
    },
    {
     "title": "La mia Europa a piccoli passi",
-    "author": "Daverio"
+    "author": "Phillipe Daverio"
    },
    {
     "title": "Quattro conversazioni sull'Europa",
-    "author": "Daverio"
+    "author": "Phillipe Daverio"
    },
    {
     "title": "Elogio delle donne",
-    "author": "Daverio"
+    "author": "Phillipe Daverio"
    },
    {
     "title": "Che cos'è la bellezza",
-    "author": "Daverio"
+    "author": "Phillipe Daverio"
    },
    {
     "title": "The Garden of Earthly Delights",
-    "author": "Dodds"
+    "author": "Robert Dodds"
    },
    {
     "title": "The Subject in Art",
-    "author": "Soussloff"
+    "author": "Catherine M. Soussloff"
    },
    {
     "title": "The Parthenon",
@@ -1670,7 +1678,7 @@
    },
    {
     "title": "The Parthenon Enigma",
-    "author": "Connelly"
+    "author": "Joan Connelly"
    }
   ]
  },
@@ -1683,143 +1691,131 @@
   "books": [
    {
     "title": "The Man Who Mistook His Wife for a Hat",
-    "author": "Sacks"
+    "author": "Oliver Sacks"
    },
    {
     "title": "Awakenings",
-    "author": "Sacks"
+    "author": "Oliver Sacks"
    },
    {
     "title": "An Anthropologist on Mars",
-    "author": "Sacks"
+    "author": "Oliver Sacks"
    },
    {
     "title": "The Island of the Colorblind",
-    "author": "Sacks"
+    "author": "Oliver Sacks"
    },
    {
     "title": "Seeing Voices",
-    "author": "Sacks"
+    "author": "Oliver Sacks"
    },
    {
     "title": "Migraine",
-    "author": "Sacks"
+    "author": "Oliver Sacks"
    },
    {
     "title": "The Mind's Eye",
-    "author": "Sacks"
+    "author": "Oliver Sacks"
    },
    {
     "title": "Hallucinations",
-    "author": "Sacks"
+    "author": "Oliver Sacks"
    },
    {
     "title": "The River of Consciousness",
-    "author": "Sacks"
+    "author": "Oliver Sacks"
    },
    {
     "title": "Musicophilia",
-    "author": "Sacks"
+    "author": "Oliver Sacks"
    },
    {
     "title": "Gödel, Escher, Bach",
-    "author": "Hofstadter"
+    "author": "Douglas Hofstadter"
    },
    {
     "title": "The Mind's I",
-    "author": "Hofstadter"
+    "author": "Douglas Hofstadter"
    },
    {
     "title": "I Am a Strange Loop",
-    "author": "Hofstadter"
-   },
-   {
-    "title": "La natura diacronica della coscienza",
-    "author": "Jaynes"
+    "author": "Douglas Hofstadter"
    },
    {
     "title": "A Universe of Consciousness",
-    "author": "Edelman"
+    "author": "Giulio T. Edelman"
    },
    {
     "title": "Neural Darwinism",
-    "author": "Edelman"
+    "author": "Giulio T. Edelman"
    },
    {
     "title": "Second Nature",
-    "author": "Edelman"
+    "author": "Giulio T. Edelman"
    },
    {
     "title": "The Number Sense",
-    "author": "Dehaene"
+    "author": "Stanislas Dehaene"
    },
    {
     "title": "Reading in the Brain",
-    "author": "Dehaene"
+    "author": "Stanislas Dehaene"
    },
    {
     "title": "Space, Time and Number in the Brain",
-    "author": "Dehaene"
+    "author": "Stanislas Dehaene"
    },
    {
     "title": "The Brain in Theory",
-    "author": "Brette"
-   },
-   {
-    "title": "Neurodivergent by Nature",
-    "author": "Draaisma"
-   },
-   {
-    "title": "Disturbances of the Mind",
-    "author": "Draaisma"
+    "author": "Romain Brette"
    },
    {
     "title": "The Master and His Emissary",
-    "author": "McGilchrist"
+    "author": "Iain McGilchrist"
    },
    {
     "title": "Neuroscience and Philosophy",
-    "author": "De Brigard"
+    "author": "F. De Brigard"
    },
    {
     "title": "Mindsight",
-    "author": "McGinn"
+    "author": "Colin McGinn"
    },
    {
     "title": "The Genealogy of Psychoanalysis",
-    "author": "Henry"
+    "author": "Michel Henry"
    },
    {
     "title": "Memories, Dreams, Reflections",
-    "author": "Jung"
+    "author": "Karl Jung"
    },
    {
     "title": "This Is Your Brain on Music",
-    "author": "Levitin"
+    "author": " Daniel J. Levitin"
    },
    {
     "title": "The Science of Musical Sound",
-    "author": "Bennett"
+    "author": "William R. Bennett"
    },
    {
     "title": "Music That Works",
-    "author": "Haas"
+    "author": "Jeffrey Haas"
    },
    {
     "title": "Music in Everyday Life",
-    "author": "DeNora"
+    "author": "Tia DeNora"
    },
    {
     "title": "The Story of Music",
-    "author": "Goodall"
+    "author": "Howard Goodall"
    },
    {
     "title": "Eternal Light",
-    "author": "Goodall"
+    "author": "Howard Goodall"
    },
    {
     "title": "Lev's Violin",
-    "author": "Attlee"
+    "author": "Helena Attlee"
    },
    {
     "title": "Ancient Greek Music",
@@ -1827,7 +1823,7 @@
    },
    {
     "title": "Music, Text, and Culture in Ancient Greece",
-    "author": "Phillips"
+    "author": "Tom Phillips and Armand D'Angour"
    }
   ]
  },
@@ -1840,79 +1836,79 @@
   "books": [
    {
     "title": "The Origins of Meaning",
-    "author": "Hurford"
+    "author": "James R. Hurford"
    },
    {
     "title": "The Language Instinct",
-    "author": "Pinker"
+    "author": "Steven Pinker"
    },
    {
     "title": "Language Unlimited",
-    "author": "Adger"
+    "author": "David Adger"
    },
    {
     "title": "I Saw the Dog",
-    "author": "Aikhenvald"
+    "author": "Alexandra Aikhenvald"
    },
    {
     "title": "On Language",
-    "author": "Chomsky"
+    "author": "Noah Chomsky"
    },
    {
     "title": "On Nature and Language",
-    "author": "Chomsky"
+    "author": "Noah Chomsky"
    },
    {
     "title": "The Science of Language",
-    "author": "Chomsky"
+    "author": "Noah Chomsky"
    },
    {
     "title": "Language, Thought, and Reality",
-    "author": "Whorf"
+    "author": "Benjamin Lee Whorf"
    },
    {
     "title": "Treatise on the Origin of Language",
-    "author": "Herder"
+    "author": "Johann G. Herder"
    },
    {
     "title": "Metaphors We Live By",
-    "author": "Lakoff"
+    "author": "George Lakoff"
    },
    {
     "title": "The Talking Ape",
-    "author": "Burling"
+    "author": "Robbins Burling"
    },
    {
     "title": "How the Brain Got Language",
-    "author": "Arbib"
+    "author": "Michael A.Arbib"
    },
    {
     "title": "On the Genesis of Thought and Language",
-    "author": "Koshelev"
+    "author": "Alexey N. Koshelev"
    },
    {
     "title": "The Atoms of Language",
-    "author": "Baker"
+    "author": "Mark C. Baker"
    },
    {
     "title": "The Wonders of Language",
-    "author": "Roberts"
+    "author": "Ian Roberts"
    },
    {
     "title": "Language Change",
-    "author": "Aitchison"
+    "author": "Jean Aitchison"
    },
    {
     "title": "Making Sense",
-    "author": "Sampson"
+    "author": "Geoffrey Sampson"
    },
    {
     "title": "Writing Systems",
-    "author": "Sampson"
+    "author": "Geoffrey Sampson"
    },
    {
     "title": "Space, Time, and the Use of Language",
-    "author": "Tenbrink"
+    "author": "Thora Tenbrink"
    },
    {
     "title": "Speech and Language Processing",
@@ -1920,7 +1916,7 @@
    },
    {
     "title": "Natural Language Understanding",
-    "author": "Allen"
+    "author": "James Allen"
    },
    {
     "title": "When Languages Die",
@@ -2078,6 +2074,42 @@
    {
     "title": "When We Cease to Understand the World",
     "author": "Labatut"
+   },
+   {
+    "title": "L'ordine del tempo",
+    "author": "Carlo Rovelli"
+   },
+   {
+    "title": "Sette brevi lezioni di fisica",
+    "author": "Carlo Rovelli"
+   },
+   {
+    "title": "Che cos'è la scienza: La rivoluzione di Anassimandro",
+    "author": "Carlo Rovelli"
+   },
+   {
+    "title": "Sull'egualianza di tutte le cose",
+    "author": "Carlo Rovelli"
+   },
+   {
+    "title": "La cattiva coscienza dei fisici",
+    "author": "Carlo Rovelli"
+   },
+   {
+    "title": "Buchi bianchi",
+    "author": "Carlo Rovelli"
+   },
+   {
+    "title": "A piccole dosi: Control a crisi di astinenza dalla matematica",
+    "author": "Piergiorgio Odifreddi"
+   },
+   {
+    "title": "Il computer di Dio",
+    "author": "Piergiorgio Odifreddi"
+   },
+   {
+    "title": "Il museo dei numeri",
+    "author": "Piergiorgio Odifreddi"
    },
    {
     "title": "The Maniac",
@@ -2850,8 +2882,8 @@
     "author": "Calvino"
    },
    {
-    "title": "A Man",
-    "author": "Fallaci"
+    "title": "Un uomo",
+    "author": "Oriana Fallaci"
    },
    {
     "title": "Un altro giro di giostra",
@@ -3094,39 +3126,39 @@
   "books": [
    {
     "title": "Hamlet",
-    "author": "Shakespeare"
+    "author": "William Shakespeare"
    },
    {
     "title": "King Lear",
-    "author": "Shakespeare"
+    "author": "William Shakespeare"
    },
    {
     "title": "Othello",
-    "author": "Shakespeare"
+    "author": "William Shakespeare"
    },
    {
     "title": "A Midsummer Night's Dream",
-    "author": "Shakespeare"
+    "author": "William Shakespeare"
    },
    {
     "title": "The Tempest",
-    "author": "Shakespeare"
+    "author": "William Shakespeare"
    },
    {
     "title": "Julius Caesar",
-    "author": "Shakespeare"
+    "author": "William Shakespeare"
    },
    {
     "title": "Coriolanus",
-    "author": "Shakespeare"
+    "author": "William Shakespeare"
    },
    {
     "title": "The Merchant of Venice",
-    "author": "Shakespeare"
+    "author": "William Shakespeare"
    },
    {
     "title": "Thinking Through Shakespeare",
-    "author": "Auden"
+    "author": "William Auden"
    },
    {
     "title": "Lectures on Shakespeare",
@@ -3138,7 +3170,7 @@
    },
    {
     "title": "Hamletica",
-    "author": "Cacciari"
+    "author": "Massimo Cacciari"
    },
    {
     "title": "La vocazione teatrale di Wilhelm Meister",
@@ -3150,11 +3182,11 @@
    },
    {
     "title": "Sir Philip Sidney: The Major Works",
-    "author": "Wilde"
+    "author": "Oscar Wilde"
    },
    {
     "title": "The Importance of Being Earnest",
-    "author": "Wilde"
+    "author": "Oscar Wilde"
    },
    {
     "title": "The Crucible",
@@ -3179,43 +3211,43 @@
    },
    {
     "title": "I Am Ashurbanipal",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "The Library of Ancient Wisdom",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "Assyria: The Rise and Fall of the World's First Empire",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "Babylon: The Mother of All Cities",
-    "author": "Finkel"
+    "author": "Lloyd Llewellyn-Jones"
    },
    {
     "title": "Babylonian Chronographic Texts from the Hellenistic Period",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "The Ark Before Noah",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "The First Ghosts",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "Cuneiform",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "The Writing in the Stone",
-    "author": "Finkel"
+    "author": "Irving Finkel"
    },
    {
     "title": "La Tavoletta dei Destini",
-    "author": "Calasso"
+    "author": "Roberto Calasso"
    },
    {
     "title": "Gods and Mortals in Early Greek and Near Eastern Mythology",
@@ -3476,8 +3508,8 @@
     "author": "Peter Green"
    },
    {
-    "title": "Gli ultimi faraoni: l'antico Egitto da Alessandro Magno a Cleopatra",
-    "author": ""
+    "title": "The Last Dynasty: Ancient Egypt from Alexander the Great to Cleopatra",
+    "author": "Toby Wilkinson"
    }
   ]
  }
