@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Books · Ella Capellini</title>
+<script>
+(function () {
+  var d = document.documentElement, s = null;
+  try { s = localStorage.getItem('quarto-color-scheme'); } catch (e) {}
+  var dark = s ? s === 'alternate' : matchMedia('(prefers-color-scheme: dark)').matches;
+  d.dataset.theme = dark ? 'dark' : 'light';
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--sky-top:#C3D1D0;--sky-bot:#E9EDE3;--bg:#E9EDE3;--fg:#2A2B22;--muted:#59604F;--line:rgba(42,43,34,.16);--card:#DCE3D6;--clay:#D9C8A5;--ink:#2C2920;--accent:#3F5F46;--leaf:#6E8F6B;--font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color-scheme:light}
+:root[data-theme="dark"]{--sky-top:#0C171B;--sky-bot:#1C2D2A;--bg:#1C2D2A;--fg:#DCE6DA;--muted:#9DB2A4;--line:rgba(220,230,218,.16);--card:#16231F;--clay:#C9B891;--ink:#1F1B13;--accent:#8FBFA0;--leaf:#7BA88E;color-scheme:dark}
+*{box-sizing:border-box}
+html{background:var(--sky-bot)}body{margin:0;min-height:100vh;color:var(--fg);font:16px/1.55 var(--font);background:linear-gradient(to bottom,var(--sky-top),var(--sky-bot) 70%) fixed}
+main{max-width:1000px;margin:0 auto;padding:2.5rem 1.25rem 5rem}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:clamp(2rem,4vw,2.8rem);font-weight:600;letter-spacing:-.025em;line-height:1.1;margin:.4rem 0 .5rem}
+h2.sec{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:2.5rem 0 1rem;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+.lead{color:var(--muted);max-width:60ch;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.1rem}
+.pl{display:block;color:var(--ink);border:0;border-radius:10px;overflow:hidden;background:repeating-linear-gradient(to bottom,transparent 0 1.35em,rgba(70,50,20,.12) 1.35em calc(1.35em + 1px)),var(--clay);box-shadow:0 2px 6px rgba(0,0,0,.15);transition:transform .2s}
+.pl:hover{text-decoration:none;transform:translateY(-3px)}
+.pl .img{aspect-ratio:4/3;background-size:cover;background-position:center;display:flex;align-items:flex-end;padding:.5rem;color:#fff;font-weight:700;font-size:1.6rem;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.pl .meta{padding:.6rem .8rem .8rem}
+.pl .t{font-weight:600;line-height:1.25}
+.pl .c{font-size:.8rem;opacity:.7}
+.hero{display:grid;grid-template-columns:200px 1fr;gap:1.5rem;align-items:end;margin:1rem 0 2rem}
+.hero .img{aspect-ratio:4/3;border-radius:10px;background-size:cover;background-position:center}
+.hero p{color:var(--muted);margin:.4rem 0 0}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:1.2rem 1rem}
+.bk{font-size:.78rem;line-height:1.3}
+.cov{aspect-ratio:2/3;border-radius:4px;background:var(--card);border:1px solid var(--line);overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:.5rem;font-weight:600;font-size:.8rem;color:#fff}
+.cov img{width:100%;height:100%;object-fit:cover;display:block;margin:-.5rem;padding:0}
+.cov.has{padding:0;border:0;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.cov.has img{margin:0}
+.bk .bt{margin-top:.4rem;font-weight:600}
+.bk .ba{color:var(--muted)}
+.top{font-size:.9rem}.theme{position:fixed;top:14px;right:14px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--fg);border:1px solid var(--line);background:color-mix(in srgb,var(--sky-bot) 70%,transparent);backdrop-filter:blur(6px)}.theme svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.theme .sun{display:none}:root[data-theme="dark"] .theme .sun{display:block}:root[data-theme="dark"] .theme .moon{display:none}
+@media(max-width:560px){.hero{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<button type="button" class="theme" id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">
+<svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+</button>
+<main id="app"></main>
+<script>
+document.getElementById("theme").addEventListener("click", () => {
+  const dark = document.documentElement.dataset.theme !== "dark";
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  try { localStorage.setItem("quarto-color-scheme", dark ? "alternate" : "default"); } catch (e) {}
+});
+// true: playlists grouped under headings (The ancient world, ...). false: one plain grid.
+const SHOW_SECTIONS = true;
+const OL = "https://openlibrary.org/search.json";
+let DATA = [], PREBUILT = {};
+const KEY = "ella-covers-v2";
+let cache = {};
+try { cache = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cache)); } catch (e) {} };
+const hue = n => 70 + (n * 23) % 100;
+const grad = n => `linear-gradient(135deg,hsl(${hue(n)} 28% 36%),hsl(${(hue(n)+25)%360} 32% 26%))`;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const bkey = (id, b) => id + "|" + b.title;
+
+function setImg(el, url, fallback) {
+  el.style.background = fallback;
+  const im = new Image();
+  im.onload = () => { el.style.background = `center/cover url("${url}")`; };
+  im.src = url;
+}
+
+async function ol(params) {
+  const r = await fetch(OL + "?" + new URLSearchParams({ ...params, limit: 5, fields: "cover_i" }));
+  if (!r.ok) throw new Error("openlibrary " + r.status);
+  const d = await r.json();
+  const hit = (d.docs || []).find(x => x.cover_i);
+  return hit ? `https://covers.openlibrary.org/b/id/${hit.cover_i}-M.jpg` : null;
+}
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ");
+async function gb(title, author) {
+  const q = `intitle:"${title}"` + (author ? ` inauthor:"${author}"` : "");
+  const r = await fetch("https://www.googleapis.com/books/v1/volumes?" + new URLSearchParams({ q, maxResults: 6, printType: "books", fields: "items(volumeInfo(title,imageLinks))" }));
+  if (!r.ok) throw new Error("googlebooks " + r.status);
+  const words = norm(title).split(/\s+/).filter(w => w.length > 3);
+  for (const it of (await r.json()).items || []) {
+    const v = it.volumeInfo || {}, img = v.imageLinks && (v.imageLinks.thumbnail || v.imageLinks.smallThumbnail);
+    if (!img) continue;
+    const got = norm(v.title || "");
+    if (words.length && words.filter(w => got.includes(w)).length < Math.ceil(words.length * .6)) continue;
+    return img.replace("http://", "https://").replace("&edge=curl", "");
+  }
+  return null;
+}
+async function findCover(b) {
+  const t = b.title.split(" / ")[0].replace(/\s*\(.*\)$/, "");
+  const tries = [() => gb(t, b.author), () => gb(t, ""), () => ol(b.author ? { title: t, author: b.author } : { title: t }), () => ol({ title: t })];
+  let failed = 0;
+  for (const f of tries) {
+    try { const u = await f(); if (u) return u; }
+    catch (e) { failed++; console.warn("cover lookup failed:", t, e.message); }
+  }
+  if (failed === tries.length) throw new Error("all lookups failed");   // don't cache a miss caused by the network
+  return null;
+}
+
+// small queue so we don't hammer Open Library
+const queue = []; let running = 0;
+function enqueue(fn) { queue.push(fn); pump(); }
+function pump() {
+  while (running < 3 && queue.length) {
+    const fn = queue.shift(); running++;
+    fn().catch(() => {}).finally(() => { running--; pump(); });
+  }
+}
+
+const io = new IntersectionObserver(entries => {
+  for (const e of entries) {
+    if (!e.isIntersecting) continue;
+    io.unobserve(e.target);
+    const el = e.target, k = el.dataset.k, b = JSON.parse(el.dataset.b);
+    const known = PREBUILT[k] ?? cache[k];
+    if (known) { show(el, known); continue; }
+    if (known === "") continue;
+    enqueue(async () => {
+      const url = await findCover(b);
+      cache[k] = url || ""; save();
+      if (url) show(el, url);
+    });
+  }
+}, { rootMargin: "300px" });
+
+function show(el, url) {
+  if (!url) return;
+  const im = new Image();
+  im.onload = () => { el.classList.add("has"); el.style.background = ""; el.innerHTML = ""; el.appendChild(im); };
+  im.alt = ""; im.loading = "lazy"; im.src = url;
+}
+
+function home() {
+  document.title = "Books · Ella Capellini";
+  let html = `<a class="top" href="../">← Ella Capellini</a><h1>Books</h1>
+  <p class="lead">${DATA.length} playlists, ${DATA.reduce((a,p)=>a+p.books.length,0)} books. Each playlist is a mood more than a subject.</p>`;
+  const card = p => `<a class="pl" href="#${p.id}"><div class="img" data-img="${esc(p.image)}" data-n="${p.id}"></div>
+      <div class="meta"><div class="t">${esc(p.title)}</div><div class="c">${p.books.length} books</div></div></a>`;
+  if (SHOW_SECTIONS) {
+    const groups = [...new Set(DATA.map(p => p.section))];
+    for (const s of groups) html += `<h2 class="sec">${esc(s)}</h2><div class="grid">` + DATA.filter(p => p.section === s).map(card).join("") + "</div>";
+  } else html += `<div class="grid" style="margin-top:2rem">` + DATA.map(card).join("") + "</div>";
+  app.innerHTML = html;
+  app.querySelectorAll(".img[data-img]").forEach(el => setImg(el, el.dataset.img, grad(+el.dataset.n)));
+  window.scrollTo(0, 0);
+}
+
+function playlist(id) {
+  const p = DATA.find(x => x.id === id);
+  if (!p) return home();
+  document.title = p.title + " · Books · Ella Capellini";
+  app.innerHTML = `<a class="top" href="#">← All playlists</a>
+  <div class="hero"><div class="img" id="himg"></div><div><div class="c" style="color:var(--muted)">${esc(p.section)}</div>
+  <h1>${esc(p.title)}</h1><p>${esc(p.description)}</p></div></div>
+  <div class="books">${p.books.map(b => `<div class="bk"><div class="cov" data-k="${esc(bkey(p.id,b))}" data-b="${esc(JSON.stringify(b))}" style="background:${grad(p.id + b.title.length)}">${esc(b.title)}</div>
+  <div class="bt">${esc(b.title)}</div>${b.author ? `<div class="ba">${esc(b.author)}</div>` : ""}</div>`).join("")}</div>`;
+  setImg(document.getElementById("himg"), p.image, grad(p.id));
+  app.querySelectorAll(".cov").forEach(el => io.observe(el));
+  window.scrollTo(0, 0);
+}
+
+function route() {
+  const id = parseInt(location.hash.slice(1), 10);
+  id ? playlist(id) : home();
+}
+
+(async () => {
+  try { DATA = await (await fetch("playlists.json")).json(); }
+  catch (e) { app.textContent = "Could not load playlists.json"; return; }
+  try { PREBUILT = await (await fetch("covers.json")).json(); } catch (e) {}
+  window.addEventListener("hashchange", route);
+  route();
+})();
+</script>
+</body>
+</html>
