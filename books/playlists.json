@@ -1009,11 +1009,11 @@
   ]
  },
  {
-  "id": 10,
+  "id": 12,
   "section": "Ideas and art",
   "title": "Corrupting the Youth",
   "description": "They put Socrates on trial for asking too many questions, and it backfired: we've never stopped asking them. Plato, Aristotle and the Presocratics are here, along with the people who still argue with them, and the logicians who turned their arguments into rules. All men are mortal, Socrates is a man, therefore…",
-  "image": "img/10.jpg",
+  "image": "img/12.jpg",
   "books": [
    {
     "title": "Apology",
@@ -1162,11 +1162,11 @@
   ]
  },
  {
-  "id": 11,
+  "id": 13,
   "section": "Ideas and art",
   "title": "Philosophizing With a Hammer",
   "description": "I read all of Nietzsche and then, since that obviously wasn't enough, everyone who read him closely: Colli, Heidegger, Nehamas. Kant is here too, in a history that treats his philosophy as a kind of religion with its own spiritual exercises. Cioran is the friend who's even gloomier and somehow funnier.",
-  "image": "img/11.jpg",
+  "image": "img/13.jpg",
   "books": [
    {
     "title": "Thus Spoke Zarathustra",
@@ -1271,11 +1271,11 @@
   ]
  },
  {
-  "id": 12,
+  "id": 14,
   "section": "Ideas and art",
   "title": "Dinner with George Steiner",
   "description": "I have more Steiner than any one person probably needs, so I invited the Italians who read the same way: Calasso, whose books are one long work in instalments, and Cacciari, with his labyrinths. Together they cover language, tragedy, gods and Europe, and always leave the feeling that reading is a serious, almost sacred act.",
-  "image": "img/12.jpg",
+  "image": "img/14.jpg",
   "books": [
    {
     "title": "Real Presences",
@@ -1376,11 +1376,11 @@
   ]
  },
  {
-  "id": 13,
+  "id": 15,
   "section": "Ideas and art",
   "title": "Memento Mori, Softly",
   "description": "Books about dying that somehow leave me wanting to live more carefully. There are doctors, philosophers, Seneca writing to a grieving mother, and a whole town of epitaphs in Spoon River. A few surgeons and body-snatchers keep it all honest.",
-  "image": "img/13.jpg",
+  "image": "img/15.jpg",
   "books": [
    {
     "title": "Staring at the Sun",
@@ -1481,11 +1481,11 @@
   ]
  },
  {
-  "id": 14,
+  "id": 16,
   "section": "Ideas and art",
   "title": "Question Authority, Then Cite It",
   "description": "Anarchists, pamphleteers, Chomsky on everything, and a 93-year-old veteran of the French Resistance telling us to get angry. There are books on war and power, and Jared Diamond at the end asking whether leaders matter at all.",
-  "image": "img/14.jpg",
+  "image": "img/16.jpg",
   "books": [
    {
     "title": "On Anarchism",
@@ -1594,11 +1594,11 @@
   ]
  },
  {
-  "id": 15,
+  "id": 17,
   "section": "Ideas and art",
   "title": "Museum Shoes On",
   "description": "For slow afternoons in rooms full of paintings, with Philippe Daverio as the guide I wish I'd had in person. John Berger reminds me that seeing comes before words, and T.J. Clark stares at the same two Poussins for months. Curiosity counts as a virtue in here.",
-  "image": "img/15.jpg",
+  "image": "img/17.jpg",
   "books": [
    {
     "title": "Ways of Seeing",
@@ -1675,11 +1675,11 @@
   ]
  },
  {
-  "id": 16,
+  "id": 18,
   "section": "Mind, language and the living world",
   "title": "Three Pounds of Weather",
   "description": "I study the brain for a living, and it still feels like a small storm nobody can quite forecast. Here are Oliver Sacks's patients, strange loops, numbers that live in our neurons, and why a song can undo you in four bars.",
-  "image": "img/16.jpg",
+  "image": "img/18.jpg",
   "books": [
    {
     "title": "The Man Who Mistook His Wife for a Hat",
@@ -1832,11 +1832,11 @@
   ]
  },
  {
-  "id": 17,
+  "id": 19,
   "section": "Mind, language and the living world",
   "title": "Noises That Mean Things",
   "description": "We make sounds with our mouths and somehow other people end up with thoughts in their heads. It's basically what my research is about, and it still amazes me. Then we learned to press those sounds into clay and carve them into stone, and to keep a few languages alive long after their speakers died. Latin is the famous one.",
-  "image": "img/17.jpg",
+  "image": "img/19.jpg",
   "books": [
    {
     "title": "The Origins of Meaning",
@@ -2009,11 +2009,11 @@
   ]
  },
  {
-  "id": 18,
+  "id": 20,
   "section": "Mind, language and the living world",
   "title": "Spooky Action at a Distance",
   "description": "Physics and maths at their most beautiful, and possibly most wrong. Labatut's novels sit in here because they show what happens to the people who look too hard.",
-  "image": "img/18.jpg",
+  "image": "img/20.jpg",
   "books": [
    {
     "title": "Helgoland",
@@ -2094,11 +2094,11 @@
   ]
  },
  {
-  "id": 19,
+  "id": 21,
   "section": "Mind, language and the living world",
   "title": "Bees, Trees & Other People",
   "description": "Honeybees that dance directions, forests that might be thinking, a grumpy octopus in an aquarium, hyenas in Harar, and a nutmeg that empires killed for. Every book here makes the circle of “people” a little bigger, and reminds me that most beautiful things grow slowly.",
-  "image": "img/19.jpg",
+  "image": "img/21.jpg",
   "books": [
    {
     "title": "Following the Wild Bees",
@@ -2235,11 +2235,11 @@
   ]
  },
  {
-  "id": 20,
+  "id": 22,
   "section": "Mind, language and the living world",
   "title": "Out of Office, Into the Woods",
   "description": "Walks, trails, deserts, mountains and silk roads. These are people who left to see what happens when you keep going, and there's one excellent book on how to get lost on purpose.",
-  "image": "img/20.jpg",
+  "image": "img/22.jpg",
   "books": [
    {
     "title": "A Field Guide to Getting Lost",
@@ -2344,11 +2344,11 @@
   ]
  },
  {
-  "id": 21,
+  "id": 23,
   "section": "Fiction and poetry",
   "title": "Yearning: An Ancient Tradition",
   "description": "Sappho called love “sweet-bitter” more than 2,600 years ago, and we've been proving her right ever since. Love letters, longing, and a few hearts broken beautifully.",
-  "image": "img/21.jpg",
+  "image": "img/23.jpg",
   "books": [
    {
     "title": "The Song of Songs and Its Tradition in Renaissance Love Lyric",
@@ -2445,11 +2445,11 @@
   ]
  },
  {
-  "id": 22,
+  "id": 24,
   "section": "Fiction and poetry",
   "title": "One Must Imagine Sisyphus Reading",
   "description": "Novels for when the world doesn't make sense and you'd like company in that. They're absurd, existential, haunted by memory and by war, and each one is strangely comforting.",
-  "image": "img/22.jpg",
+  "image": "img/24.jpg",
   "books": [
    {
     "title": "The Stranger",
@@ -2602,11 +2602,11 @@
   ]
  },
  {
-  "id": 23,
+  "id": 25,
   "section": "Fiction and poetry",
   "title": "Put the Kettle On",
   "description": "It's going to be a while. There are Russian novels that hold a whole country, English towns where everyone knows everyone's income to the pound, French young men with large ambitions, and Proust taking seven volumes to remember his childhood.",
-  "image": "img/23.jpg",
+  "image": "img/25.jpg",
   "books": [
    {
     "title": "Anna Karenina",
@@ -2739,11 +2739,11 @@
   ]
  },
  {
-  "id": 24,
+  "id": 26,
   "section": "Fiction and poetry",
   "title": "Il Canone, con Affetto",
   "description": "The Italian shelf. Dante walks through the afterlife and Leopardi stares at the infinite from behind a hedge. Then come Pavese's hills, Ginzburg's family sayings and Pasolini's Rome. Homework I'd happily do all over again, and very much home.",
-  "image": "img/24.jpg",
+  "image": "img/26.jpg",
   "books": [
    {
     "title": "La Divina Commedia",
@@ -2868,112 +2868,11 @@
   ]
  },
  {
-  "id": 25,
-  "section": "Fiction and poetry",
-  "title": "Chosen One, Reluctantly",
-  "description": "Hobbits who would much rather stay home, a boy living under the stairs, magicians in Regency England, a house made of endless halls. Old quests and new ones, cosy and bloody, and at least one dragon.",
-  "image": "img/25.jpg",
-  "books": [
-   {
-    "title": "The Hobbit",
-    "author": "Tolkien"
-   },
-   {
-    "title": "The Fellowship of the Ring",
-    "author": "Tolkien"
-   },
-   {
-    "title": "The Silmarillion",
-    "author": "Tolkien"
-   },
-   {
-    "title": "The Children of Húrin",
-    "author": "Tolkien"
-   },
-   {
-    "title": "The Once and Future King",
-    "author": "T.H. White"
-   },
-   {
-    "title": "The Voyage of the Dawn Treader",
-    "author": "C.S. Lewis"
-   },
-   {
-    "title": "Harry Potter and the Philosopher's Stone",
-    "author": "Clarke"
-   },
-   {
-    "title": "Jonathan Strange & Mr Norrell",
-    "author": "Clarke"
-   },
-   {
-    "title": "Piranesi",
-    "author": "Clarke"
-   },
-   {
-    "title": "The Poppy War",
-    "author": "Kuang"
-   },
-   {
-    "title": "A Darker Shade of Magic",
-    "author": "Schwab"
-   },
-   {
-    "title": "The Way of Kings",
-    "author": "Sanderson"
-   },
-   {
-    "title": "The Licanius Trilogy",
-    "author": "Islington"
-   },
-   {
-    "title": "One Dark Window",
-    "author": "Gillig"
-   },
-   {
-    "title": "Two Twisted Crowns",
-    "author": "Gillig"
-   },
-   {
-    "title": "A Court of Thorns and Roses",
-    "author": "Maas"
-   },
-   {
-    "title": "The Book of Doors",
-    "author": "Gareth Brown"
-   },
-   {
-    "title": "A Psalm for the Wild-Built",
-    "author": "Chambers"
-   },
-   {
-    "title": "Light from Uncommon Stars",
-    "author": "Aoki"
-   },
-   {
-    "title": "The Midnight Library",
-    "author": "Haig"
-   },
-   {
-    "title": "The Will of the Many",
-    "author": "Islington"
-   },
-   {
-    "title": "Babel",
-    "author": "Kuang"
-   },
-   {
-    "title": "The Library of the Unwritten",
-    "author": "Hackwith"
-   }
-  ]
- },
- {
-  "id": 26,
+  "id": 27,
   "section": "Fiction and poetry",
   "title": "Read by Candlelight, Obviously",
   "description": "Ghosts, doubles, haunted houses and a portrait in the attic. Gothic, eerie and slightly feverish, best read when the rain is doing something dramatic.",
-  "image": "img/26.jpg",
+  "image": "img/27.jpg",
   "books": [
    {
     "title": "The Picture of Dorian Gray",
@@ -3054,11 +2953,11 @@
   ]
  },
  {
-  "id": 27,
+  "id": 28,
   "section": "Fiction and poetry",
   "title": "Footnotes and Felonies",
   "description": "Clever students, Greek lessons and very bad decisions, then Poirot, Holmes and Marlowe arriving to sort it all out. The dark academia shelf and the mystery shelf turn out to be the same shelf, with The Secret History at the top where it belongs.",
-  "image": "img/27.jpg",
+  "image": "img/28.jpg",
   "books": [
    {
     "title": "The Secret History",
@@ -3187,11 +3086,11 @@
   ]
  },
  {
-  "id": 28,
+  "id": 29,
   "section": "Fiction and poetry",
   "title": "Exit, Pursued by a Bear",
   "description": "Shakespeare, and everyone who couldn't leave him alone: Auden lecturing, Greenblatt playing detective, young Wilhelm Meister running off to join the theatre, and some drama students who take Julius Caesar far too seriously.",
-  "image": "img/28.jpg",
+  "image": "img/29.jpg",
   "books": [
    {
     "title": "Hamlet",
@@ -3268,11 +3167,11 @@
   ]
  },
  {
-  "id": 29,
+  "id": 10,
   "section": "The ancient world",
   "title": "Between Two Rivers",
   "description": "Mesopotamia means “the land between the rivers,” and between them people invented cities, writing, kings and libraries made of clay. Gilgamesh and Ashurbanipal are here, plus Babylon, Assyria and the people who spend their lives reading the tablets.",
-  "image": "img/29.jpg",
+  "image": "img/10.jpg",
   "books": [
    {
     "title": "The Epic of Gilgamesh",
@@ -3321,6 +3220,264 @@
    {
     "title": "Gods and Mortals in Early Greek and Near Eastern Mythology",
     "author": "Kelly"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "section": "Fiction and poetry",
+  "title": "Philologist in Middle-earth",
+  "description": "Tolkien invented the languages first and only then needed somewhere for their speakers to live. Here are the stories, from the Shire to the Elder Days, and the people who dug into how he made them: his letters, his friends, his war, his Old English.",
+  "image": "img/30.jpg",
+  "books": [
+   {
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "The Fellowship of the Ring",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "The Two Towers",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "The Return of the King",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "The Silmarillion",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "Unfinished Tales",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "The Children of Húrin",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "Beren and Lúthien",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "The Fall of Gondolin",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "The Fall of Arthur",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "The Legend of Sigurd and Gudrún",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "Beowulf: A Translation and Commentary",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "The Adventures of Tom Bombadil",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "Farmer Giles of Ham",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "Smith of Wootton Major",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "Roverandom",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "Tales from the Perilous Realm",
+    "author": "J.R.R. Tolkien"
+   },
+   {
+    "title": "The Letters of J.R.R. Tolkien",
+    "author": "Humphrey Carpenter"
+   },
+   {
+    "title": "J.R.R. Tolkien: A Biography",
+    "author": "Humphrey Carpenter"
+   },
+   {
+    "title": "The Inklings",
+    "author": "Humphrey Carpenter"
+   },
+   {
+    "title": "The Road to Middle-earth",
+    "author": "Tom Shippey"
+   },
+   {
+    "title": "J.R.R. Tolkien: Author of the Century",
+    "author": "Tom Shippey"
+   },
+   {
+    "title": "Tolkien and the Great War",
+    "author": "John Garth"
+   },
+   {
+    "title": "The Lord of the Rings: A Reader's Companion",
+    "author": "Wayne G. Hammond"
+   },
+   {
+    "title": "Tolkien: Maker of Middle-earth",
+    "author": "Catherine McIlwaine"
+   },
+   {
+    "title": "The Atlas of Middle-earth",
+    "author": "Karen Wynn Fonstad"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "section": "The ancient world",
+  "title": "Not Enough Worlds",
+  "description": "He crossed the Hellespont at twenty-one, was at the Indus eight years later, and by one famous story wept because there was nothing left to conquer. Here are the novelists who fell for him, the biographers who can't agree on him, the historians who count his grain, and the ancient sources that disagree about everything. It ends with the mess he left behind: generals, ghosts and the last pharaohs.",
+  "image": "img/11.jpg",
+  "books": [
+   {
+    "title": "Fire from Heaven",
+    "author": "Mary Renault"
+   },
+   {
+    "title": "The Persian Boy",
+    "author": "Mary Renault"
+   },
+   {
+    "title": "Funeral Games",
+    "author": "Mary Renault"
+   },
+   {
+    "title": "The Nature of Alexander",
+    "author": "Mary Renault"
+   },
+   {
+    "title": "Alexander: Child of a Dream",
+    "author": "Valerio Massimo Manfredi"
+   },
+   {
+    "title": "Alexander: The Sands of Ammon",
+    "author": "Valerio Massimo Manfredi"
+   },
+   {
+    "title": "Alexander: The Ends of the Earth",
+    "author": "Valerio Massimo Manfredi"
+   },
+   {
+    "title": "La tomba di Alessandro",
+    "author": "Valerio Massimo Manfredi"
+   },
+   {
+    "title": "Dancing with the Lion: Becoming",
+    "author": "Jeanne Reames"
+   },
+   {
+    "title": "Dancing with the Lion: Rise",
+    "author": "Jeanne Reames"
+   },
+   {
+    "title": "The Virtues of War",
+    "author": "Steven Pressfield"
+   },
+   {
+    "title": "Alessandro Magno",
+    "author": "Pietro Citati"
+   },
+   {
+    "title": "Philip and Alexander",
+    "author": ""
+   },
+   {
+    "title": "Alexander the Great",
+    "author": "Robin Lane Fox"
+   },
+   {
+    "title": "The Search for Alexander",
+    "author": "Robin Lane Fox"
+   },
+   {
+    "title": "Alexander of Macedon, 356-323 B.C.: A Historical Biography",
+    "author": "Peter Green"
+   },
+   {
+    "title": "Alexander the Great: His Life and His Mysterious Death",
+    "author": "Anthony Everitt"
+   },
+   {
+    "title": "Alexander: God, King, Man",
+    "author": "Edmund Richardson"
+   },
+   {
+    "title": "Alexander the Great: Man and God",
+    "author": "Ian Worthington"
+   },
+   {
+    "title": "Conquest and Empire: The Reign of Alexander the Great",
+    "author": "A.B. Bosworth"
+   },
+   {
+    "title": "Alexander the Great: A Life in Legend",
+    "author": "Richard Stoneman"
+   },
+   {
+    "title": "Alexander: A History of the Origin and Growth of the Art of War, Vol. I",
+    "author": "Theodore Ayrault Dodge"
+   },
+   {
+    "title": "Alexander: A History of the Origin and Growth of the Art of War, Vol. II",
+    "author": "Theodore Ayrault Dodge"
+   },
+   {
+    "title": "Alexander the Great and the Logistics of the Macedonian Army",
+    "author": "Donald W. Engels"
+   },
+   {
+    "title": "The Campaigns of Alexander",
+    "author": "Arrian"
+   },
+   {
+    "title": "Alexander the Great: The Anabasis and the Indica",
+    "author": "Arrian"
+   },
+   {
+    "title": "The Age of Alexander: Nine Greek Lives",
+    "author": "Plutarch"
+   },
+   {
+    "title": "The History of Alexander",
+    "author": "Quintus Curtius Rufus"
+   },
+   {
+    "title": "Alexander the Great: Selections from Arrian, Diodorus, Plutarch, and Quintus Curtius",
+    "author": "James Romm"
+   },
+   {
+    "title": "The Greek Alexander Romance",
+    "author": "Richard Stoneman"
+   },
+   {
+    "title": "Ghost on the Throne",
+    "author": "James Romm"
+   },
+   {
+    "title": "Demetrius: Sacker of Cities",
+    "author": "James Romm"
+   },
+   {
+    "title": "From Alexander to Actium",
+    "author": "Peter Green"
+   },
+   {
+    "title": "Gli ultimi faraoni: l'antico Egitto da Alessandro Magno a Cleopatra",
+    "author": ""
    }
   ]
  }
