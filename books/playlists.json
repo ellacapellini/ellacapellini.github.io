@@ -3,12 +3,12 @@
   "id": 1,
   "section": "The ancient world",
   "title": "In Those Far-Off Nights",
-  "description": "“In those days, in those far-off days; in those nights, in those far-off nights.” That's how the Sumerian Gilgamesh poems begin. Some of the oldest stories we have are already looking back at something older. These are the old texts themselves, plus the heroes, gods and many-headed monsters that have lived in them ever since.",
+  "description": "“In those days, in those far-off days; in those nights, in those far-off nights.” That's how a Sumerian Gilgamesh poem begins, and it's already homesick for something older. These are the old texts themselves, plus the gods, heroes and many-headed monsters who have been living in them ever since, and the scholars who follow them out to the edges of the map.",
   "image": "img/01.jpg",
   "books": [
    {
     "title": "The Epic of Gilgamesh",
-    "author": "Hesiod"
+    "author": "Anonymous"
    },
    {
     "title": "Theogony / Works and Days",
@@ -60,11 +60,11 @@
    },
    {
     "title": "Tracking Classical Monsters in Popular Culture",
-    "author": " Liz Gloyn"
+    "author": "Liz Gloyn"
    },
    {
     "title": "The Edges of the Earth in Ancient Thought",
-    "author": " Liz Gloyn"
+    "author": "James S. Romm"
    }
   ]
  },
@@ -72,53 +72,9 @@
   "id": 2,
   "section": "The ancient world",
   "title": "Saved by the Fire",
-  "description": "When Nineveh fell in 612 BC, the burning palace baked Ashurbanipal's clay library hard, and the tablets waited under the ash for us. This is everything east of Greece and older than it: Babylon and Assyria, Persia's great kings, Egypt, the Phoenicians, and the Bronze Age world that collapsed around 1177 BC. Irving Finkel is the guide, naturally.",
+  "description": "Clay only lasts if it gets baked, and the palaces that burned around 1177 BC did the baking for us. That's why we can still read what the Mycenaeans were counting. This is the rest of the ancient Mediterranean and its neighbours: the Bronze Age collapse, Persia's great kings, Egypt, the Phoenicians and Carthage, and the sea that tied them all together. Mesopotamia has its own playlist, because it needed one.",
   "image": "img/02.jpg",
   "books": [
-   {
-    "title": "I Am Ashurbanipal",
-    "author": "Finkel"
-   },
-   {
-    "title": "The Library of Ancient Wisdom",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "Assyria: The Rise and Fall of the World's First Empire",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "Babylon: The Mother of All Cities",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "Babylonian Chronographic Texts from the Hellenistic Period",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "The Ark Before Noah",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "The First Ghosts",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "Cuneiform",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "The Writing in the Stone",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "La Tavoletta dei Destini",
-    "author": "Roberto Calasso"
-   },
-   {
-    "title": "Gods and Mortals in Early Greek and Near Eastern Mythology",
-    "author": "Adrian Kelly"
-   },
    {
     "title": "The East Face of Helicon",
     "author": "M.L. West"
@@ -177,7 +133,7 @@
    },
    {
     "title": "Memory and the Mediterranean",
-    "author": "FernandBraudel"
+    "author": "Fernand Braudel"
    }
   ]
  },
@@ -185,7 +141,7 @@
   "id": 3,
   "section": "The ancient world",
   "title": "Imperishable Fame",
-  "description": "Homer sings of kléos áphthiton and the Rigveda of śrávas ákṣitam: the same “fame that never withers,” in two languages that hadn't touched in thousands of years. This list is about the people who spoke that lost first language and the horse riders who carried it, then the cold northern branch of the family, from the Edda to walrus-ivory kings found on a Scottish island.",
+  "description": "Homer sings of kléos áphthiton and the Rigveda of śrávas ákṣitam: the same fame that never withers, in two languages that hadn't touched in thousands of years. This list follows that phrase back to the people who first spoke it, then outward along every branch of the family: steppe horsemen, Tarim mummies, Celtic cattle raids, Persian epics, Norse poems. Ancient DNA finally gets a vote.",
   "image": "img/03.jpg",
   "books": [
    {
@@ -199,6 +155,26 @@
    {
     "title": "Indo-European Poetry and Myth",
     "author": "M.L. West"
+   },
+   {
+    "title": "In Search of the Indo-Europeans",
+    "author": "J.P. Mallory"
+   },
+   {
+    "title": "The Tarim Mummies",
+    "author": "J. P. Mallory and Victor H. Mair"
+   },
+   {
+    "title": "Who We Are and How We Got Here",
+    "author": "David Reich"
+   },
+   {
+    "title": "The Táin",
+    "author": "Thomas Kinsella"
+   },
+   {
+    "title": "Shahnameh",
+    "author": "Ferdowsi"
    },
    {
     "title": "The Scythian Empire",
@@ -238,12 +214,16 @@
   "id": 4,
   "section": "The ancient world",
   "title": "Wine-Dark Rabbit Hole",
-  "description": "A young American takes recording equipment to the Balkans to record singers who can't read, and ends up explaining Homer. That's how it started for me, and then I couldn't stop. And because the Iliad's first word is mênin, rage, the books about what war does to people are here too.",
+  "description": "A young American takes recording equipment to the Balkans to record singers who can't read, and ends up explaining Homer. That's how it started for me, and I still haven't found the bottom. Parry, Lord, Nagy, West and a long line of people arguing about who Homer even was. And because the Iliad's first word is mênin, rage, the books about what war does to people are here too.",
   "image": "img/04.jpg",
   "books": [
    {
     "title": "The Making of Homeric Verse",
     "author": "Milman Parry"
+   },
+   {
+    "title": "The Singer of Tales",
+    "author": "Albert Lord"
    },
    {
     "title": "Hearing Homer's Song",
@@ -260,6 +240,10 @@
    {
     "title": "Pindar's Homer",
     "author": "Gregory Nagy"
+   },
+   {
+    "title": "Homer and the Origin of the Greek Alphabet",
+    "author": "Barry Powell"
    },
    {
     "title": "Poetry as Performance",
@@ -279,7 +263,7 @@
    },
    {
     "title": "Homer and His Iliad",
-    "author": "Lane Fox"
+    "author": "Robin Lane Fox"
    },
    {
     "title": "Homer on Life and Death",
@@ -290,16 +274,12 @@
     "author": "Jasper Griffin"
    },
    {
-    "title": "Homero",
-    "author": "Jasper Griffin"
-   },
-   {
     "title": "Homeric Soundings",
     "author": "Oliver Taplin"
    },
    {
     "title": "Homer: Critical Essays",
-    "author": "Robert Steiner"
+    "author": "George Steiner and Robert Fagles"
    },
    {
     "title": "Homer",
@@ -307,7 +287,7 @@
    },
    {
     "title": "The Cambridge Companion to Homer",
-    "author": "Gilbert Murray"
+    "author": "Robert Fowler"
    },
    {
     "title": "The Rise of the Greek Epic",
@@ -343,16 +323,16 @@
   "id": 5,
   "section": "The ancient world",
   "title": "Everybody Dies in Thebes",
-  "description": "Curses, gods, family dinners gone very wrong. Greek tragedy, plus everyone who has spent 2,500 years asking why we keep going back to watch it. Two Aristophanes comedies at the end so we can all go home.",
+  "description": "Curses, oracles, family dinners gone very wrong. Greek tragedy, plus everyone who has spent 2,500 years trying to explain why we keep buying tickets: Steiner is very serious about it, Nussbaum asks what it does to our idea of goodness. Two Aristophanes comedies at the end so we can all go home.",
   "image": "img/05.jpg",
   "books": [
    {
     "title": "The Three Theban Plays",
-    "author": "Aeschylus"
+    "author": "Sophocles"
    },
    {
     "title": "Sophocles II",
-    "author": "Aeschylus"
+    "author": "Sophocles"
    },
    {
     "title": "Seven Against Thebes",
@@ -392,11 +372,11 @@
    },
    {
     "title": "Antigones",
-    "author": "Robert Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "The Death of Tragedy",
-    "author": "Robert Steiner"
+    "author": "George Steiner"
    },
    {
     "title": "Tragedy, the Greeks, and Us",
@@ -405,10 +385,6 @@
    {
     "title": "The Fragility of Goodness",
     "author": "Martha Nussbaum"
-   },
-   {
-    "title": "The Birth of Tragedy",
-    "author": "Friedrich Nietzsche"
    },
    {
     "title": "Hamlet and Orestes",
@@ -432,7 +408,7 @@
   "id": 6,
   "section": "The ancient world",
   "title": "Hoplites, Triremes & Terrible Decisions",
-  "description": "Greek history from the city-states to Alexander, with Herodotus and Thucydides arguing in the front row and Alexander weeping for more worlds at the end. Someone wrote down every disastrous expedition in here, and a few of these books ask why they bothered.",
+  "description": "Greek history from the first city-states to Chaeronea, where Philip of Macedon closes the party (Alexander has his own playlist). Herodotus and Thucydides arguing in the front row, Xenophon marching ten thousand mercenaries home, Pericles, Sparta and a lot of triremes. Someone wrote down every disastrous expedition in here, and the last few books ask how anyone writes this stuff down in the first place.",
   "image": "img/06.jpg",
   "books": [
    {
@@ -453,7 +429,7 @@
    },
    {
     "title": "The Long March",
-    "author": "Lane Fox"
+    "author": "Robin Lane Fox"
    },
    {
     "title": "The Rise and Fall of Athens",
@@ -516,68 +492,12 @@
     "author": "Yvonne Korshak"
    },
    {
-    "title": "Philip & Alexander",
-    "author": "Adrian Goldsworthy"
-   },
-   {
-    "title": "Alexander: God, King, Man",
-    "author": "Edmund Richardson"
-   },
-   {
-    "title": "Fire from Heaven",
-    "author": "Mary Renault"
-   },
-   {
-    "title": "The Persian Boy",
-    "author": "Mary Renault"
-   },
-   {
-    "title": "The Nature of Alexander",
-    "author": "Mary Renault"
-   },
-   {
-    "title": "Aléxandros: Il filgio del sogno",
-    "author": "Valerio Massimo Manfredi"
-   },
-   {
-    "title": "The Campaigns of Alexander",
-    "author": "Arrian"
-   },
-   {
-    "title": "Alexander the Great",
-    "author": "Arrian"
-   },
-   {
-    "title": "Ghost on the Throne",
-    "author": "James Romm"
-   },
-   {
-    "title": "Demetrius",
-    "author": "James Romm"
-   },
-   {
-    "title": "Alexander the Great",
-    "author": "Lane Fox"
-   },
-   {
-    "title": "The Search for Alexander",
-    "author": "Lane Fox"
-   },
-   {
-    "title": "Alexander, Vols. I and II",
-    "author": "Theodore Ayrault Dodge"
-   },
-   {
-    "title": "Alexander the Great and the Logistics of the Macedonian Army",
-    "author": "Donald W. Engels"
-   },
-   {
     "title": "The Historian's Craft",
     "author": "Marc Bloch"
    },
    {
     "title": "Writing Ancient History",
-    "author": "NevilleMorley"
+    "author": "Neville Morley"
    },
    {
     "title": "On Writing History from Herodotus to Herodian",
@@ -593,7 +513,7 @@
   "id": 7,
   "section": "The ancient world",
   "title": "All Roads, Eventually",
-  "description": "A village of shepherds becomes the whole known world and then has to work out what to do with it. Here are senators and emperors, and Virgil writing Rome a Homer of its own. Ovid gets himself exiled and Seneca consoles everyone. Lucretius's poem vanished for a thousand years and changed everything when it came back.",
+  "description": "A village of shepherds becomes the whole known world and then has to work out what to do with it. Senators, emperors and Caesar writing about himself in the third person, plus Virgil giving Rome a Homer of its own. Ovid gets himself exiled, Seneca tells you how to live, and Lucretius's poem vanishes for a thousand years and changes everything when it comes back.",
   "image": "img/07.jpg",
   "books": [
    {
@@ -634,7 +554,7 @@
    },
    {
     "title": "Agrippa",
-    "author": " Robert Harris"
+    "author": "Robert Harris"
    },
    {
     "title": "The Emperor in the Roman World",
@@ -674,11 +594,11 @@
    },
    {
     "title": "An Introduction to Virgil's Aeneid",
-    "author": " W. A. Camps"
+    "author": "W. A. Camps"
    },
    {
     "title": "Homeric Effects in Vergil's Narrative",
-    "author": "AlessandroBarchiesi"
+    "author": "Alessandro Barchiesi"
    },
    {
     "title": "L'arte di amare",
@@ -686,15 +606,11 @@
    },
    {
     "title": "Ovid's Poetics of Illusion",
-    "author": "Seneca"
+    "author": "Philip Hardie"
    },
    {
     "title": "The Cambridge Companion to Ovid",
-    "author": "Seneca"
-   },
-   {
-    "title": "Le consolazioni",
-    "author": "Seneca"
+    "author": "Philip Hardie"
    },
    {
     "title": "De Vita Beata",
@@ -734,7 +650,7 @@
   "id": 8,
   "section": "The ancient world",
   "title": "When the Gods Still Talked",
-  "description": "Sacrifice, mystery cults, nymphs who drive you mad, and Julian Jaynes's wild idea that people once actually heard their gods. Then comes the long, strange moment when the old gods went quiet and Christianity moved in. Gibbon blames it for Rome's fall, and Tom Holland says we never really left it.",
+  "description": "Sacrifice, mystery cults, nymphs who drive you mad, and Julian Jaynes's wild idea that people once actually heard their gods. Then the long, strange moment when the old gods went quiet and Christianity moved in: Gibbon blames it for Rome's fall, and Tom Holland says we never really left it. It ends by following the Greek books east to Byzantium and Baghdad.",
   "image": "img/08.jpg",
   "books": [
    {
@@ -827,7 +743,7 @@
    },
    {
     "title": "Pagans and Christians",
-    "author": "Lane Fox"
+    "author": "Robin Lane Fox"
    },
    {
     "title": "Ancient Christianities",
@@ -867,11 +783,11 @@
    },
    {
     "title": "Sailing from Byzantium: How a Lost Empire Shaped the World",
-    "author": "John R. Wells"
+    "author": "Colin Wells"
    },
    {
     "title": "The House of Wisdom",
-    "author": "Jameel S. Al-Khalili"
+    "author": "Jim Al-Khalili"
    }
   ]
  },
@@ -879,12 +795,12 @@
   "id": 9,
   "section": "The ancient world",
   "title": "Still Not Over the Greeks",
-  "description": "Books about why the classics matter, how they nearly got lost, and how they keep turning up again. Then there are the moderns who went to Greece and never quite came back: Henry Miller, Hölderlin, and that island in The Magus. Basically my excuse for never shutting up about the ancient world.",
+  "description": "Books about why the classics matter, how they nearly got lost, and how they keep turning up again, plus a few Italians asking what the Greeks and Romans are actually good for. Then the moderns who went to Greece and never quite came back: Henry Miller, Hölderlin, the island in The Magus. Basically my excuse for never shutting up about the ancient world.",
   "image": "img/09.jpg",
   "books": [
    {
     "title": "The Classical World",
-    "author": "Lane Fox"
+    "author": "Robin Lane Fox"
    },
    {
     "title": "Classics: Why It Matters",
@@ -948,7 +864,7 @@
    },
    {
     "title": "The Children of Athena",
-    "author": "Cahrles Freeman"
+    "author": "Charles Freeman"
    },
    {
     "title": "The Greeks and the New",
@@ -972,7 +888,7 @@
    },
    {
     "title": "Travelling Heroes",
-    "author": "Lane Fox"
+    "author": "Robin Lane Fox"
    },
    {
     "title": "The Colossus of Maroussi",
@@ -1001,10 +917,281 @@
   ]
  },
  {
+  "id": 10,
+  "section": "The ancient world",
+  "title": "Between Two Rivers",
+  "description": "Mesopotamia means “the land between the rivers,” and between them people invented cities, writing, kings and libraries made of clay. Gilgamesh lives in the first playlist, so this one is everything around him. When Nineveh fell in 612 BC the fire baked Ashurbanipal's library hard, and the tablets waited under the ash for us. Babylon, Assyria, and Irving Finkel, who has read more of those tablets than almost anyone alive and makes it sound like gossip.",
+  "image": "img/10.jpg",
+  "books": [
+   {
+    "title": "I Am Ashurbanipal",
+    "author": "Irving Finkel"
+   },
+   {
+    "title": "The Library of Ancient Wisdom",
+    "author": "Irving Finkel"
+   },
+   {
+    "title": "Assyria: The Rise and Fall of the World's First Empire",
+    "author": "Irving Finkel"
+   },
+   {
+    "title": "Babylon: The Mother of All Cities",
+    "author": "Irving Finkel"
+   },
+   {
+    "title": "Babylonian Chronographic Texts from the Hellenistic Period",
+    "author": "Irving Finkel"
+   },
+   {
+    "title": "The Ark Before Noah",
+    "author": "Irving Finkel"
+   },
+   {
+    "title": "The First Ghosts",
+    "author": "Irving Finkel"
+   },
+   {
+    "title": "Cuneiform",
+    "author": "Irving Finkel"
+   },
+   {
+    "title": "The Writing in the Stone",
+    "author": "Irving Finkel"
+   },
+   {
+    "title": "La Tavoletta dei Destini",
+    "author": "Roberto Calasso"
+   },
+   {
+    "title": "Gods and Mortals in Early Greek and Near Eastern Mythology",
+    "author": "Adrian Kelly"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "section": "The ancient world",
+  "title": "Not Enough Worlds",
+  "description": "He crossed the Hellespont at twenty-one, was at the Indus eight years later, and by one famous story wept because there was nothing left to conquer. Here are the novelists who fell for him (I'm not far behind), the biographers who can't agree on him, the historians who count his grain, and the ancient sources that disagree about everything. It ends with the mess he left behind: generals, ghosts and the last pharaohs.",
+  "image": "img/11.jpg",
+  "books": [
+   {
+    "title": "Fire from Heaven",
+    "author": "Mary Renault"
+   },
+   {
+    "title": "The Persian Boy",
+    "author": "Mary Renault"
+   },
+   {
+    "title": "Funeral Games",
+    "author": "Mary Renault"
+   },
+   {
+    "title": "The Nature of Alexander",
+    "author": "Mary Renault"
+   },
+   {
+    "title": "Alexander: Child of a Dream",
+    "author": "Valerio Massimo Manfredi"
+   },
+   {
+    "title": "Alexander: The Sands of Ammon",
+    "author": "Valerio Massimo Manfredi"
+   },
+   {
+    "title": "Alexander: The Ends of the Earth",
+    "author": "Valerio Massimo Manfredi"
+   },
+   {
+    "title": "La tomba di Alessandro",
+    "author": "Valerio Massimo Manfredi"
+   },
+   {
+    "title": "Dancing with the Lion: Becoming",
+    "author": "Jeanne Reames"
+   },
+   {
+    "title": "Dancing with the Lion: Rise",
+    "author": "Jeanne Reames"
+   },
+   {
+    "title": "The Virtues of War",
+    "author": "Steven Pressfield"
+   },
+   {
+    "title": "Alessandro Magno",
+    "author": "Pietro Citati"
+   },
+   {
+    "title": "Philip and Alexander",
+    "author": "Adrian Goldsworthy"
+   },
+   {
+    "title": "Alexander the Great",
+    "author": "Robin Lane Fox"
+   },
+   {
+    "title": "The Search for Alexander",
+    "author": "Robin Lane Fox"
+   },
+   {
+    "title": "Alexander of Macedon, 356-323 B.C.: A Historical Biography",
+    "author": "Peter Green"
+   },
+   {
+    "title": "Alexander the Great: His Life and His Mysterious Death",
+    "author": "Anthony Everitt"
+   },
+   {
+    "title": "Alexander: God, King, Man",
+    "author": "Edmund Richardson"
+   },
+   {
+    "title": "Alexander the Great: Man and God",
+    "author": "Ian Worthington"
+   },
+   {
+    "title": "Conquest and Empire: The Reign of Alexander the Great",
+    "author": "A.B. Bosworth"
+   },
+   {
+    "title": "Alexander the Great: A Life in Legend",
+    "author": "Richard Stoneman"
+   },
+   {
+    "title": "Alexander: A History of the Origin and Growth of the Art of War, Vol. I",
+    "author": "Theodore Ayrault Dodge"
+   },
+   {
+    "title": "Alexander: A History of the Origin and Growth of the Art of War, Vol. II",
+    "author": "Theodore Ayrault Dodge"
+   },
+   {
+    "title": "Alexander the Great and the Logistics of the Macedonian Army",
+    "author": "Donald W. Engels"
+   },
+   {
+    "title": "The Campaigns of Alexander",
+    "author": "Arrian"
+   },
+   {
+    "title": "Alexander the Great: The Anabasis and the Indica",
+    "author": "Arrian"
+   },
+   {
+    "title": "The Age of Alexander: Nine Greek Lives",
+    "author": "Plutarch"
+   },
+   {
+    "title": "The History of Alexander",
+    "author": "Quintus Curtius Rufus"
+   },
+   {
+    "title": "Alexander the Great: Selections from Arrian, Diodorus, Plutarch, and Quintus Curtius",
+    "author": "James Romm"
+   },
+   {
+    "title": "The Greek Alexander Romance",
+    "author": "Richard Stoneman"
+   },
+   {
+    "title": "Ghost on the Throne",
+    "author": "James Romm"
+   },
+   {
+    "title": "Demetrius: Sacker of Cities",
+    "author": "James Romm"
+   },
+   {
+    "title": "From Alexander to Actium",
+    "author": "Peter Green"
+   },
+   {
+    "title": "Gli ultimi faraoni: l'antico Egitto da Alessandro Magno a Cleopatra",
+    "author": "Toby Wilkinson"
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "section": "The ancient world",
+  "title": "Monks, Sagas & Other Plagues",
+  "description": "Rome falls, or maybe just fades, and for a thousand years a great many people keep writing. Monks copy the books, Norse poets compose feuds that last for generations, Chaucer's pilgrims clatter toward Canterbury and never stop talking, and Abelard and Heloise write the saddest letters in Latin. Then come the Black Death, a Pyrenean village full of heretics, and a miller in Friuli with very odd ideas about cheese and worms. The Dark Ages, with the lights on.",
+  "image": "img/34.jpg",
+  "books": [
+   {
+    "title": "Beowulf (trans. Seamus Heaney)",
+    "author": "Anonymous"
+   },
+   {
+    "title": "Njal's Saga",
+    "author": "Anonymous"
+   },
+   {
+    "title": "The Saga of the Volsungs",
+    "author": "Anonymous"
+   },
+   {
+    "title": "The Song of Roland",
+    "author": "Anonymous"
+   },
+   {
+    "title": "The Canterbury Tales",
+    "author": "Geoffrey Chaucer"
+   },
+   {
+    "title": "The Letters of Abelard and Heloise",
+    "author": "Abelard and Heloise"
+   },
+   {
+    "title": "Kristin Lavransdatter",
+    "author": "Sigrid Undset"
+   },
+   {
+    "title": "The World of Late Antiquity",
+    "author": "Peter Brown"
+   },
+   {
+    "title": "The Inheritance of Rome",
+    "author": "Chris Wickham"
+   },
+   {
+    "title": "Barbari",
+    "author": "Alessandro Barbero"
+   },
+   {
+    "title": "Dante",
+    "author": "Alessandro Barbero"
+   },
+   {
+    "title": "The Waning of the Middle Ages",
+    "author": "Johan Huizinga"
+   },
+   {
+    "title": "A Distant Mirror",
+    "author": "Barbara W. Tuchman"
+   },
+   {
+    "title": "Medieval People",
+    "author": "Eileen Power"
+   },
+   {
+    "title": "The Cheese and the Worms",
+    "author": "Carlo Ginzburg"
+   },
+   {
+    "title": "Montaillou",
+    "author": "Emmanuel Le Roy Ladurie"
+   }
+  ]
+ },
+ {
   "id": 12,
   "section": "Ideas and art",
   "title": "Corrupting the Youth",
-  "description": "They put Socrates on trial for asking too many questions, and it backfired: we've never stopped asking them. Plato, Aristotle and the Presocratics are here, along with the people who still argue with them, and the logicians who turned their arguments into rules. All men are mortal, Socrates is a man, therefore…",
+  "description": "They put Socrates on trial for asking too many questions, and it backfired: we've never stopped asking them. Plato and Aristotle, the Presocratics who started it, a few Stoics and Epicureans for when the questions get uncomfortable, and the logicians who turned all of it into rules. All men are mortal, Socrates is a man, therefore…",
   "image": "img/12.jpg",
   "books": [
    {
@@ -1117,11 +1304,11 @@
    },
    {
     "title": "The Laws of Thought",
-    "author": "Griffiths Hodges"
+    "author": "Wilfrid Hodges"
    },
    {
     "title": "Logic",
-    "author": "Griffiths Hodges"
+    "author": "Wilfrid Hodges"
    },
    {
     "title": "The Logic Manual",
@@ -1161,7 +1348,7 @@
   "id": 13,
   "section": "Ideas and art",
   "title": "Philosophizing With a Hammer",
-  "description": "I read all of Nietzsche and then, since that obviously wasn't enough, everyone who read him closely: Colli, Heidegger, Nehamas. Kant is here too, in a history that treats his philosophy as a kind of religion with its own spiritual exercises. Cioran is the friend who's even gloomier and somehow funnier.",
+  "description": "I read all of Nietzsche and then, since that obviously wasn't enough, everyone who read him closely: Colli, Heidegger, Nehamas. Kant sneaks in through a history that treats his philosophy as a kind of religion with its own spiritual exercises. Cioran is the friend who's even gloomier and somehow funnier.",
   "image": "img/13.jpg",
   "books": [
    {
@@ -1262,7 +1449,7 @@
    },
    {
     "title": "Imperdonabili",
-    "author": "Veneziani"
+    "author": "Marcello Veneziani"
    }
   ]
  },
@@ -1270,7 +1457,7 @@
   "id": 14,
   "section": "Ideas and art",
   "title": "Dinner with George Steiner",
-  "description": "I have more Steiner than any one person probably needs, so I invited the Italians who read the same way: Calasso, whose books are one long work in instalments, and Cacciari, with his labyrinths. Together they cover language, tragedy, gods and Europe, and always leave the feeling that reading is a serious, almost sacred act.",
+  "description": "I have more Steiner than any one person probably needs, so I invited the Italians who read the same way: Calasso, whose books are really one long work in instalments, and Cacciari, with his labyrinths. Language, gods, Europe and the stubborn feeling that reading is a serious, almost sacred act. Andrea Moro is there to remind us it all starts in the brain.",
   "image": "img/14.jpg",
   "books": [
    {
@@ -1283,10 +1470,6 @@
    },
    {
     "title": "Language and Silence",
-    "author": "George Steiner"
-   },
-   {
-    "title": "The Death of Tragedy",
     "author": "George Steiner"
    },
    {
@@ -1375,7 +1558,7 @@
   "id": 15,
   "section": "Ideas and art",
   "title": "Memento Mori, Softly",
-  "description": "Books about dying that somehow leave me wanting to live more carefully. There are doctors, philosophers, Seneca writing to a grieving mother, and a whole town of epitaphs in Spoon River. A few surgeons and body-snatchers keep it all honest.",
+  "description": "Books about dying that somehow leave me wanting to live more carefully. Doctors, philosophers, a few memoirs of people who were there, Seneca writing to a grieving mother, and a whole town of epitaphs in Spoon River. A couple of surgeons and body-snatchers keep it honest.",
   "image": "img/15.jpg",
   "books": [
    {
@@ -1384,7 +1567,7 @@
    },
    {
     "title": "How We Die",
-    "author": "Shwerwin B. Nuland"
+    "author": "Sherwin B. Nuland"
    },
    {
     "title": "Being Mortal",
@@ -1396,7 +1579,7 @@
    },
    {
     "title": "The Emperor of All Maladies",
-    "author": "SiddharthaMukherjee"
+    "author": "Siddhartha Mukherjee"
    },
    {
     "title": "The Butchering Art",
@@ -1408,7 +1591,7 @@
    },
    {
     "title": "The Normal and the Pathological",
-    "author": "Carolyn R. Canguilhem"
+    "author": "Georges Canguilhem"
    },
    {
     "title": "The Death of Ivan Ilych",
@@ -1452,14 +1635,10 @@
    },
    {
     "title": "Man's Search for Meaning",
-    "author": "Viktor Frankl"
+    "author": "Viktor E. Frankl"
    },
    {
     "title": "La fine è il mio inizio",
-    "author": "Tiziano Terzani"
-   },
-   {
-    "title": "L'ultimo giro di giostra",
     "author": "Tiziano Terzani"
    },
    {
@@ -1468,15 +1647,15 @@
    },
    {
     "title": "When We Are No More",
-    "author": "Smith Rumsey"
+    "author": "Abby Smith Rumsey"
    },
    {
     "title": "Spoon River Anthology",
     "author": "Edgar Lee Masters"
    },
    {
-    "title": "Sepolcri",
-    "author": "Ugo Foscolo"
+    "title": "Le consolazioni",
+    "author": "Seneca"
    }
   ]
  },
@@ -1484,48 +1663,40 @@
   "id": 16,
   "section": "Ideas and art",
   "title": "Question Authority, Then Cite It",
-  "description": "Anarchists, pamphleteers, Chomsky on everything, and a 93-year-old veteran of the French Resistance telling us to get angry. There are books on war and power, and Jared Diamond at the end asking whether leaders matter at all.",
+  "description": "Anarchists, pamphleteers, Chomsky on everything, Thoreau spending a night in jail over a tax, and a 93-year-old veteran of the French Resistance telling us to get angry. A few books on war and power, and Jared Diamond at the end asking whether leaders matter at all.",
   "image": "img/16.jpg",
   "books": [
    {
     "title": "On Anarchism",
-    "author": "Noah Chomsky"
+    "author": "Noam Chomsky"
    },
    {
     "title": "What Uncle Sam Really Wants",
-    "author": "Noah Chomsky"
+    "author": "Noam Chomsky"
    },
    {
     "title": "Because We Say So",
-    "author": "Noah Chomsky"
+    "author": "Noam Chomsky"
    },
    {
     "title": "Global Discontents",
-    "author": "Noah Chomsky"
+    "author": "Noam Chomsky"
    },
    {
     "title": "Consequences of Capitalism",
-    "author": "Noah Chomsky"
+    "author": "Noam Chomsky and Marv Waterstone"
    },
    {
     "title": "The Responsibility of Intellectuals",
-    "author": "Noah Chomsky"
+    "author": "Noam Chomsky"
    },
    {
     "title": "The Chomsky–Foucault Debate",
-    "author": "Noah Chomsky"
+    "author": "Noam Chomsky and Michel Foucault"
    },
    {
     "title": "No Logo",
     "author": "Naomi Klein"
-   },
-   {
-    "title": "Incontri ravvicinati tra le due culture",
-    "author": "Piergiorgio Odifreddi"
-   },
-   {
-    "title": "C'è del marcio in Occidente",
-    "author": "Piergiorgio Odifreddi"
    },
    {
     "title": "The Shock Doctrine",
@@ -1536,16 +1707,16 @@
     "author": "Naomi Klein"
    },
    {
-    "title": "Indignez- vous !",
+    "title": "Indignez-vous !",
     "author": "Stéphane Hessel"
    },
    {
     "title": "Anarchism",
-    "author": "Ruth Ellen Kinna"
+    "author": "Ruth Kinna"
    },
    {
     "title": "The Government of No One",
-    "author": "Ruth Ellen Kinna"
+    "author": "Ruth Kinna"
    },
    {
     "title": "The Politics of Obedience",
@@ -1605,7 +1776,7 @@
   "id": 17,
   "section": "Ideas and art",
   "title": "Museum Shoes On",
-  "description": "For slow afternoons in rooms full of paintings, with Philippe Daverio as the guide I wish I'd had in person. John Berger reminds me that seeing comes before words, and T.J. Clark stares at the same two Poussins for months. Curiosity counts as a virtue in here.",
+  "description": "For slow afternoons in rooms full of paintings, with Philippe Daverio as the guide I wish I'd had in person. John Berger reminds me that seeing comes before words, and T.J. Clark stares at the same two Poussins for months. Two books on the Parthenon too, because I can't help myself. Curiosity counts as a virtue in here.",
   "image": "img/17.jpg",
   "books": [
    {
@@ -1614,59 +1785,59 @@
    },
    {
     "title": "The Sight of Death",
-    "author": "T.J. Clark"
+    "author": "T. J. Clark"
    },
    {
     "title": "The World According to Colour",
-    "author": "Phillipe Daverio"
+    "author": "James Fox"
    },
    {
     "title": "Il vizio della curiosità",
-    "author": "Phillipe Daverio"
+    "author": "Philippe Daverio"
    },
    {
     "title": "Il museo immaginato",
-    "author": "Phillipe Daverio"
+    "author": "Philippe Daverio"
    },
    {
     "title": "Guardar lontano veder vicino",
-    "author": "Phillipe Daverio"
+    "author": "Philippe Daverio"
    },
    {
     "title": "Il secolo spezzato delle avanguardie",
-    "author": "Phillipe Daverio"
+    "author": "Philippe Daverio"
    },
    {
     "title": "Pensare l'arte",
-    "author": "Phillipe Daverio"
+    "author": "Philippe Daverio"
    },
    {
     "title": "Il gioco della pittura",
-    "author": "Phillipe Daverio"
+    "author": "Philippe Daverio"
    },
    {
     "title": "Le stanze dell'armonia",
-    "author": "Phillipe Daverio"
+    "author": "Philippe Daverio"
    },
    {
     "title": "La mia Europa a piccoli passi",
-    "author": "Phillipe Daverio"
+    "author": "Philippe Daverio"
    },
    {
     "title": "Quattro conversazioni sull'Europa",
-    "author": "Phillipe Daverio"
+    "author": "Philippe Daverio"
    },
    {
     "title": "Elogio delle donne",
-    "author": "Phillipe Daverio"
+    "author": "Philippe Daverio"
    },
    {
     "title": "Che cos'è la bellezza",
-    "author": "Phillipe Daverio"
+    "author": "Philippe Daverio"
    },
    {
     "title": "The Garden of Earthly Delights",
-    "author": "Robert Dodds"
+    "author": "Dodds"
    },
    {
     "title": "The Subject in Art",
@@ -1678,7 +1849,80 @@
    },
    {
     "title": "The Parthenon Enigma",
-    "author": "Joan Connelly"
+    "author": "Joan Breton Connelly"
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "section": "Ideas and art",
+  "title": "Ad Fontes, Then Argue",
+  "description": "Petrarch says he climbed a mountain just for the view, then went hunting in a Verona library and found Cicero's lost letters, and suddenly Europe wanted its ancestors back. Ad fontes: back to the sources, and then argue about them. Machiavelli writes The Prince after being tortured, Montaigne locks himself in a tower with his books, Erasmus jokes his way through the Church, More invents an island, Rabelais invents giants, Vasari invents art history. Burckhardt is there too, since he made the idea of “the Renaissance” stick.",
+  "image": "img/38.jpg",
+  "books": [
+   {
+    "title": "Secretum",
+    "author": "Francesco Petrarca"
+   },
+   {
+    "title": "Letters on Familiar Matters",
+    "author": "Francesco Petrarca"
+   },
+   {
+    "title": "Oration on the Dignity of Man",
+    "author": "Giovanni Pico della Mirandola"
+   },
+   {
+    "title": "The Prince",
+    "author": "Niccolò Machiavelli"
+   },
+   {
+    "title": "Discourses on Livy",
+    "author": "Niccolò Machiavelli"
+   },
+   {
+    "title": "The Book of the Courtier",
+    "author": "Baldassare Castiglione"
+   },
+   {
+    "title": "In Praise of Folly",
+    "author": "Desiderius Erasmus"
+   },
+   {
+    "title": "Utopia",
+    "author": "Thomas More"
+   },
+   {
+    "title": "The Complete Essays",
+    "author": "Michel de Montaigne"
+   },
+   {
+    "title": "Gargantua and Pantagruel",
+    "author": "François Rabelais"
+   },
+   {
+    "title": "The Autobiography of Benvenuto Cellini",
+    "author": "Benvenuto Cellini"
+   },
+   {
+    "title": "Lives of the Artists",
+    "author": "Giorgio Vasari"
+   },
+   {
+    "title": "Notebooks",
+    "author": "Leonardo da Vinci"
+   },
+   {
+    "title": "Storia d'Italia",
+    "author": "Francesco Guicciardini"
+   },
+   {
+    "title": "The Civilization of the Renaissance in Italy",
+    "author": "Jacob Burckhardt"
+   },
+   {
+    "title": "Reading Lucretius in the Renaissance",
+    "author": "Ada Palmer"
    }
   ]
  },
@@ -1686,7 +1930,7 @@
   "id": 18,
   "section": "Mind, language and the living world",
   "title": "Three Pounds of Weather",
-  "description": "I study the brain for a living, and it still feels like a small storm nobody can quite forecast. Here are Oliver Sacks's patients, strange loops, numbers that live in our neurons, and why a song can undo you in four bars.",
+  "description": "I study the brain for a living, and it still feels like a small storm nobody can quite forecast. Oliver Sacks's patients, strange loops, numbers that live in our neurons, and why a song can undo you in four bars. The music shelf is here too: how sound turns into feeling, and how the Greeks tuned their lyres.",
   "image": "img/18.jpg",
   "books": [
    {
@@ -1731,27 +1975,31 @@
    },
    {
     "title": "Gödel, Escher, Bach",
-    "author": "Douglas Hofstadter"
+    "author": "Douglas R. Hofstadter"
    },
    {
     "title": "The Mind's I",
-    "author": "Douglas Hofstadter"
+    "author": "Douglas R. Hofstadter and Daniel C. Dennett"
    },
    {
     "title": "I Am a Strange Loop",
-    "author": "Douglas Hofstadter"
+    "author": "Douglas R. Hofstadter"
+   },
+   {
+    "title": "La natura diacronica della coscienza",
+    "author": "Julian Jaynes"
    },
    {
     "title": "A Universe of Consciousness",
-    "author": "Giulio T. Edelman"
+    "author": "Gerald M. Edelman and Giulio Tononi"
    },
    {
     "title": "Neural Darwinism",
-    "author": "Giulio T. Edelman"
+    "author": "Gerald M. Edelman"
    },
    {
     "title": "Second Nature",
-    "author": "Giulio T. Edelman"
+    "author": "Gerald M. Edelman"
    },
    {
     "title": "The Number Sense",
@@ -1770,12 +2018,20 @@
     "author": "Romain Brette"
    },
    {
+    "title": "Neurodivergent by Nature",
+    "author": "Douwe Draaisma"
+   },
+   {
+    "title": "Disturbances of the Mind",
+    "author": "Douwe Draaisma"
+   },
+   {
     "title": "The Master and His Emissary",
     "author": "Iain McGilchrist"
    },
    {
     "title": "Neuroscience and Philosophy",
-    "author": "F. De Brigard"
+    "author": "Felipe De Brigard"
    },
    {
     "title": "Mindsight",
@@ -1787,19 +2043,19 @@
    },
    {
     "title": "Memories, Dreams, Reflections",
-    "author": "Karl Jung"
+    "author": "C. G. Jung"
    },
    {
     "title": "This Is Your Brain on Music",
-    "author": " Daniel J. Levitin"
+    "author": "Daniel J. Levitin"
    },
    {
     "title": "The Science of Musical Sound",
-    "author": "William R. Bennett"
+    "author": "William Ralph Bennett Jr."
    },
    {
     "title": "Music That Works",
-    "author": "Jeffrey Haas"
+    "author": "Roland Haas and Vera Brandes"
    },
    {
     "title": "Music in Everyday Life",
@@ -1819,7 +2075,7 @@
    },
    {
     "title": "Ancient Greek Music",
-    "author": "M.L. West"
+    "author": "M. L. West"
    },
    {
     "title": "Music, Text, and Culture in Ancient Greece",
@@ -1831,7 +2087,7 @@
   "id": 19,
   "section": "Mind, language and the living world",
   "title": "Noises That Mean Things",
-  "description": "We make sounds with our mouths and somehow other people end up with thoughts in their heads. It's basically what my research is about, and it still amazes me. Then we learned to press those sounds into clay and carve them into stone, and to keep a few languages alive long after their speakers died. Latin is the famous one.",
+  "description": "We make sounds with our mouths and somehow other people end up with thoughts in their heads. It's basically what my research is about, and it still amazes me. Chomsky, Pinker and the long argument over whether we're born for it, then how we learned to press those sounds into clay and carve them into stone, and to keep a few languages alive long after their speakers died. Latin is the famous one.",
   "image": "img/19.jpg",
   "books": [
    {
@@ -1848,19 +2104,19 @@
    },
    {
     "title": "I Saw the Dog",
-    "author": "Alexandra Aikhenvald"
+    "author": "Alexandra Y. Aikhenvald"
    },
    {
     "title": "On Language",
-    "author": "Noah Chomsky"
+    "author": "Noam Chomsky"
    },
    {
     "title": "On Nature and Language",
-    "author": "Noah Chomsky"
+    "author": "Noam Chomsky"
    },
    {
     "title": "The Science of Language",
-    "author": "Noah Chomsky"
+    "author": "Noam Chomsky"
    },
    {
     "title": "Language, Thought, and Reality",
@@ -1868,11 +2124,11 @@
    },
    {
     "title": "Treatise on the Origin of Language",
-    "author": "Johann G. Herder"
+    "author": "Johann Gottfried Herder"
    },
    {
     "title": "Metaphors We Live By",
-    "author": "George Lakoff"
+    "author": "George Lakoff and Mark Johnson"
    },
    {
     "title": "The Talking Ape",
@@ -1880,11 +2136,11 @@
    },
    {
     "title": "How the Brain Got Language",
-    "author": "Michael A.Arbib"
+    "author": "Michael A. Arbib"
    },
    {
     "title": "On the Genesis of Thought and Language",
-    "author": "Alexey N. Koshelev"
+    "author": "Alexey Koshelev"
    },
    {
     "title": "The Atoms of Language",
@@ -1912,7 +2168,7 @@
    },
    {
     "title": "Speech and Language Processing",
-    "author": "Jurafsky & Martin"
+    "author": "Daniel Jurafsky and James H. Martin"
    },
    {
     "title": "Natural Language Understanding",
@@ -1920,87 +2176,87 @@
    },
    {
     "title": "When Languages Die",
-    "author": "Harrison"
+    "author": "K. David Harrison"
    },
    {
     "title": "Poetic Diction",
-    "author": "Barfield"
+    "author": "Owen Barfield"
    },
    {
     "title": "The Decipherment of Linear B",
-    "author": "Chadwick"
+    "author": "John Chadwick"
    },
    {
     "title": "The Writing of the Gods",
-    "author": "Dolnick"
+    "author": "Edward Dolnick"
    },
    {
     "title": "The Writing Systems of the World",
-    "author": "Coulmas"
+    "author": "Florian Coulmas"
    },
    {
     "title": "Orality and Literacy",
-    "author": "Ong"
+    "author": "Walter J. Ong"
    },
    {
     "title": "The Written World",
-    "author": "Puchner"
+    "author": "Martin Puchner"
    },
    {
     "title": "The Written World",
-    "author": "Säljö"
+    "author": "Roger Säljö"
    },
    {
     "title": "The Legacies of Literacy",
-    "author": "Graff"
+    "author": "Harvey J. Graff"
    },
    {
     "title": "Archaeology of Babel",
-    "author": "Ahmed"
+    "author": "Siraj Ahmed"
    },
    {
     "title": "The Language of the Papyri",
-    "author": "Evans"
+    "author": "Trevor V. Evans and Dirk Obbink"
    },
    {
     "title": "Greek: A History of the Language and Its Speakers",
-    "author": "Horrocks"
+    "author": "Geoffrey Horrocks"
    },
    {
     "title": "Introduction to Greek Metre",
-    "author": "M.L. West"
+    "author": "M. L. West"
    },
    {
     "title": "How Dead Languages Work",
-    "author": "Leonhardt"
+    "author": "Coulter H. George"
    },
    {
     "title": "Latin: Story of a World Language",
-    "author": "Leonhardt"
+    "author": "Jürgen Leonhardt"
    },
    {
     "title": "Latin: Or, The Empire of the Sign",
-    "author": "Waquet"
+    "author": "Françoise Waquet"
    },
    {
     "title": "Latin Language and Latin Culture",
-    "author": "Farrell"
+    "author": "Joseph Farrell"
    },
    {
     "title": "A Companion to the Latin Language",
-    "author": "Clackson"
+    "author": "James Clackson"
    },
    {
     "title": "Bilingualism and the Latin Language",
-    "author": "Adams"
+    "author": "J. N. Adams"
    },
    {
     "title": "Bilingualism in Ancient Society",
-    "author": "Adams"
+    "author": "J. N. Adams"
    },
    {
     "title": "The Naming of the Shrew",
-    "author": "Wright"
+    "author": "John Wright"
    }
   ]
  },
@@ -2008,245 +2264,205 @@
   "id": 20,
   "section": "Mind, language and the living world",
   "title": "Spooky Action at a Distance",
-  "description": "Physics and maths at their most beautiful, and possibly most wrong. Labatut's novels sit in here because they show what happens to the people who look too hard.",
+  "description": "Physics and maths at their most beautiful, and possibly most wrong: Rovelli, Gödel, Schrödinger, a little chaos. Labatut's novels sit in here because they show what happens to the people who look too hard.",
   "image": "img/20.jpg",
   "books": [
    {
     "title": "Helgoland",
-    "author": "Rovelli"
+    "author": "Carlo Rovelli"
    },
    {
     "title": "A Brief History of Time",
-    "author": "Hawking"
+    "author": "Stephen Hawking"
    },
    {
     "title": "Lost in Math",
-    "author": "Hossenfelder"
+    "author": "Sabine Hossenfelder"
    },
    {
     "title": "The God Equation",
-    "author": "Kaku"
+    "author": "Michio Kaku"
    },
    {
     "title": "Quantum Mechanics",
-    "author": "Al-Khalili"
+    "author": "Jim Al-Khalili"
    },
    {
     "title": "Entanglement",
-    "author": "Aczel"
+    "author": "Amir D. Aczel"
    },
    {
     "title": "Fermat's Last Theorem",
-    "author": "Aczel"
+    "author": "Amir D. Aczel"
    },
    {
     "title": "Gödel's Proof",
-    "author": "Nagel"
+    "author": "Ernest Nagel and James R. Newman"
    },
    {
     "title": "Chaos",
-    "author": "Gleick"
+    "author": "James Gleick"
    },
    {
     "title": "Life on the Edge",
-    "author": "McFadden"
+    "author": "Jim Al-Khalili and Johnjoe McFadden"
    },
    {
     "title": "What Is Life?",
-    "author": "Schrödinger"
+    "author": "Erwin Schrödinger"
    },
    {
     "title": "The Art of More",
-    "author": "Brooks"
+    "author": "Michael Brooks"
    },
    {
     "title": "Free Radicals",
-    "author": "Brooks"
+    "author": "Michael Brooks"
    },
    {
     "title": "The Unimaginable Mathematics of Borges' Library of Babel",
-    "author": "Bloch"
+    "author": "William Goldbloom Bloch"
    },
    {
     "title": "Eternity by the Stars",
-    "author": "Blanqui"
+    "author": "Louis Auguste Blanqui"
    },
    {
     "title": "When We Cease to Understand the World",
-    "author": "Labatut"
-   },
-   {
-    "title": "L'ordine del tempo",
-    "author": "Carlo Rovelli"
-   },
-   {
-    "title": "Sette brevi lezioni di fisica",
-    "author": "Carlo Rovelli"
-   },
-   {
-    "title": "Che cos'è la scienza: La rivoluzione di Anassimandro",
-    "author": "Carlo Rovelli"
-   },
-   {
-    "title": "Sull'egualianza di tutte le cose",
-    "author": "Carlo Rovelli"
-   },
-   {
-    "title": "La cattiva coscienza dei fisici",
-    "author": "Carlo Rovelli"
-   },
-   {
-    "title": "Buchi bianchi",
-    "author": "Carlo Rovelli"
-   },
-   {
-    "title": "A piccole dosi: Control a crisi di astinenza dalla matematica",
-    "author": "Piergiorgio Odifreddi"
-   },
-   {
-    "title": "Il computer di Dio",
-    "author": "Piergiorgio Odifreddi"
-   },
-   {
-    "title": "Il museo dei numeri",
-    "author": "Piergiorgio Odifreddi"
+    "author": "Benjamín Labatut"
    },
    {
     "title": "The Maniac",
-    "author": "Labatut"
+    "author": "Benjamín Labatut"
    },
    {
     "title": "La piedra de la locura",
-    "author": "Labatut"
+    "author": "Benjamín Labatut"
    },
    {
     "title": "Measuring the World",
-    "author": "Kehlmann"
+    "author": "Daniel Kehlmann"
    }
   ]
  },
  {
   "id": 21,
   "section": "Mind, language and the living world",
-  "title": "Bees, Trees & Other People",
-  "description": "Honeybees that dance directions, forests that might be thinking, a grumpy octopus in an aquarium, hyenas in Harar, and a nutmeg that empires killed for. Every book here makes the circle of “people” a little bigger, and reminds me that most beautiful things grow slowly.",
+  "title": "Distant Cousins",
+  "description": "Honeybees that dance directions, forests that might be thinking, a grumpy octopus in an aquarium, hyenas in Harar, and a nutmeg that empires killed for. Underneath it all runs the family tree: Dawkins walking back toward the first cell, mitochondria, genes that remember. Every book here makes the circle of “people” a little bigger, and reminds me that most beautiful things grow slowly, gardens included.",
   "image": "img/21.jpg",
   "books": [
    {
     "title": "Following the Wild Bees",
-    "author": "Seeley"
+    "author": "Thomas D. Seeley"
    },
    {
     "title": "The Dancing Bees",
-    "author": "Munz"
+    "author": "Tania Munz"
    },
    {
     "title": "The Mind of a Bee",
-    "author": "Chittka"
+    "author": "Lars Chittka"
    },
    {
     "title": "In Praise of Bees",
-    "author": "Birchall"
+    "author": "Elizabeth Birchall"
    },
    {
     "title": "King Solomon's Ring",
-    "author": "Lorenz"
+    "author": "Konrad Lorenz"
    },
    {
     "title": "On Aggression",
-    "author": "Lorenz"
+    "author": "Konrad Lorenz"
    },
    {
     "title": "Remarkably Bright Creatures",
-    "author": "Van Pelt"
+    "author": "Shelby Van Pelt"
    },
    {
     "title": "Voyage of the Turtle",
-    "author": "Safina"
+    "author": "Carl Safina"
    },
    {
     "title": "Spineless",
-    "author": "Berwald"
+    "author": "Juli Berwald"
    },
    {
     "title": "Among the Bone Eaters",
-    "author": "Baynes-Rock"
+    "author": "Marcus Baynes-Rock"
    },
    {
     "title": "Ways of Being",
-    "author": "Bridle"
+    "author": "James Bridle"
    },
    {
     "title": "The Edge of the Sea",
-    "author": "Carson"
+    "author": "Rachel Carson"
    },
    {
     "title": "The Ancestor's Tale",
-    "author": "Dawkins"
+    "author": "Richard Dawkins"
    },
    {
     "title": "The Seven Daughters of Eve",
-    "author": "Sykes"
+    "author": "Bryan Sykes"
    },
    {
     "title": "The Language of Genes",
-    "author": "Jones"
+    "author": "Steve Jones"
    },
    {
     "title": "Power, Sex, Suicide",
-    "author": "Lane"
+    "author": "Nick Lane"
    },
    {
     "title": "The Music of Life",
-    "author": "Noble"
+    "author": "Denis Noble"
    },
    {
     "title": "How Forests Think",
-    "author": "Kohn"
+    "author": "Eduardo Kohn"
    },
    {
     "title": "Animate Earth",
-    "author": "Harding"
+    "author": "Stephan Harding"
    },
    {
     "title": "Gaia Alchemy",
-    "author": "Harding"
+    "author": "Stephan Harding"
    },
    {
     "title": "A Sand County Almanac",
-    "author": "Leopold"
-   },
-   {
-    "title": "Walden",
-    "author": "Thoreau"
+    "author": "Aldo Leopold"
    },
    {
     "title": "When God Is Gone, Everything Is Holy",
-    "author": "Kehnel"
+    "author": "Chet Raymo"
    },
    {
     "title": "The Green Ages",
-    "author": "Kehnel"
+    "author": "Annette Kehnel"
    },
    {
     "title": "When the Earth Was Green",
-    "author": "Black"
+    "author": "Riley Black"
    },
    {
     "title": "The Gardens of Arne Maynard",
-    "author": "Page"
+    "author": "Arne Maynard"
    },
    {
     "title": "The Education of a Gardener",
-    "author": "Page"
+    "author": "Russell Page"
    },
    {
     "title": "Better Gardening",
-    "author": "Lane Fox"
+    "author": "Robin Lane Fox"
    },
    {
     "title": "The History and Natural History of Spices",
-    "author": "Ghosh"
+    "author": "Ian Anderson"
    },
    {
     "title": "Botany of Empire",
@@ -2254,15 +2470,15 @@
    },
    {
     "title": "The Nutmeg's Curse",
-    "author": "Ghosh"
+    "author": "Amitav Ghosh"
    },
    {
     "title": "The Island of Missing Trees",
-    "author": "Shafak"
+    "author": "Elif Shafak"
    },
    {
     "title": "The Wind in the Willows",
-    "author": "Grahame"
+    "author": "Kenneth Grahame"
    }
   ]
  },
@@ -2270,56 +2486,56 @@
   "id": 22,
   "section": "Mind, language and the living world",
   "title": "Out of Office, Into the Woods",
-  "description": "Walks, trails, deserts, mountains and silk roads. These are people who left to see what happens when you keep going, and there's one excellent book on how to get lost on purpose.",
+  "description": "Walks, trails, deserts, mountains and silk roads. These are people who left to see what happens when you keep going, from Marco Polo to a woman crossing Australia with four camels, plus one excellent book on how to get lost on purpose.",
   "image": "img/22.jpg",
   "books": [
    {
     "title": "A Field Guide to Getting Lost",
-    "author": "Solnit"
+    "author": "Rebecca Solnit"
    },
    {
     "title": "Wild",
-    "author": "Strayed"
+    "author": "Cheryl Strayed"
    },
    {
     "title": "Tracks",
-    "author": "Davidson"
+    "author": "Robyn Davidson"
    },
    {
     "title": "On Trails",
-    "author": "Moor"
+    "author": "Robert Moor"
    },
    {
     "title": "My First Summer in the Sierra",
-    "author": "Muir"
+    "author": "John Muir"
    },
    {
     "title": "Guide to the Lakes",
-    "author": "Wordsworth"
+    "author": "William Wordsworth"
    },
    {
     "title": "Reveries of the Solitary Walker",
-    "author": "Rousseau"
+    "author": "Jean-Jacques Rousseau"
    },
    {
     "title": "The Dharma Bums",
-    "author": "Kerouac"
+    "author": "Jack Kerouac"
    },
    {
     "title": "Lonesome Traveler",
-    "author": "Kerouac"
+    "author": "Jack Kerouac"
    },
    {
     "title": "The Songlines",
-    "author": "Chatwin"
+    "author": "Bruce Chatwin"
    },
    {
     "title": "In Patagonia",
-    "author": "Chatwin"
+    "author": "Bruce Chatwin"
    },
    {
     "title": "The Viceroy of Ouidah",
-    "author": "Chatwin"
+    "author": "Bruce Chatwin"
    },
    {
     "title": "The Meaning of Travel",
@@ -2327,31 +2543,31 @@
    },
    {
     "title": "The Book of Trespass",
-    "author": "Hayes"
+    "author": "Nick Hayes"
    },
    {
     "title": "Of Bridges",
-    "author": "Harrison"
+    "author": "Thomas Harrison"
    },
    {
     "title": "Qui il sentiero si perde",
-    "author": "Marty"
+    "author": "Antoinette Peské and Pierre Marty"
    },
    {
     "title": "La leggenda dei monti naviganti",
-    "author": "Rumiz"
+    "author": "Paolo Rumiz"
    },
    {
     "title": "Elogio della fuga",
-    "author": "Laborit"
+    "author": "Henri Laborit"
    },
    {
     "title": "Un indovino mi disse",
-    "author": "Terzani"
+    "author": "Tiziano Terzani"
    },
    {
     "title": "In Asia",
-    "author": "Terzani"
+    "author": "Tiziano Terzani"
    },
    {
     "title": "Promenades dans Rome",
@@ -2359,11 +2575,11 @@
    },
    {
     "title": "The Silk Roads",
-    "author": "Frankopan"
+    "author": "Peter Frankopan"
    },
    {
     "title": "The Golden Road",
-    "author": "Marco Polo"
+    "author": "William Dalrymple"
    },
    {
     "title": "The Travels",
@@ -2371,7 +2587,84 @@
    },
    {
     "title": "The Conquest of New Spain",
-    "author": "Díaz del Castillo"
+    "author": "Bernal Díaz del Castillo"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "section": "Mind, language and the living world",
+  "title": "The Long Prologue",
+  "description": "Writing is about 5,000 years old. We've been Homo sapiens for something like 300,000, so roughly 98 percent of our story happened before anyone could write it down. This is how we know anyway: Darwin on the Beagle, genomes pulled from old bone, cave paintings and the minds that made them, fire and cooked food, farming and whether it was ever a good idea, and the anthropologists who went looking for how else people can live. The prologue to every other playlist here.",
+  "image": "img/33.jpg",
+  "books": [
+   {
+    "title": "On the Origin of Species",
+    "author": "Charles Darwin"
+   },
+   {
+    "title": "The Voyage of the Beagle",
+    "author": "Charles Darwin"
+   },
+   {
+    "title": "Wonderful Life",
+    "author": "Stephen Jay Gould"
+   },
+   {
+    "title": "Your Inner Fish",
+    "author": "Neil Shubin"
+   },
+   {
+    "title": "The Selfish Gene",
+    "author": "Richard Dawkins"
+   },
+   {
+    "title": "The Symbolic Species",
+    "author": "Terrence W. Deacon"
+   },
+   {
+    "title": "Lucy: The Beginnings of Humankind",
+    "author": "Donald Johanson and Maitland Edey"
+   },
+   {
+    "title": "Neanderthal Man",
+    "author": "Svante Pääbo"
+   },
+   {
+    "title": "Catching Fire",
+    "author": "Richard Wrangham"
+   },
+   {
+    "title": "The Mind in the Cave",
+    "author": "David Lewis-Williams"
+   },
+   {
+    "title": "Man Makes Himself",
+    "author": "V. Gordon Childe"
+   },
+   {
+    "title": "Against the Grain",
+    "author": "James C. Scott"
+   },
+   {
+    "title": "The Dawn of Everything",
+    "author": "David Graeber and David Wengrow"
+   },
+   {
+    "title": "1491",
+    "author": "Charles C. Mann"
+   },
+   {
+    "title": "Guns, Germs, and Steel",
+    "author": "Jared Diamond"
+   },
+   {
+    "title": "Tristes Tropiques",
+    "author": "Claude Lévi-Strauss"
+   },
+   {
+    "title": "The Golden Bough",
+    "author": "James George Frazer"
    }
   ]
  },
@@ -2379,84 +2672,84 @@
   "id": 23,
   "section": "Fiction and poetry",
   "title": "Yearning: An Ancient Tradition",
-  "description": "Sappho called love “sweet-bitter” more than 2,600 years ago, and we've been proving her right ever since. Love letters, longing, and a few hearts broken beautifully.",
+  "description": "Sappho called love “sweet-bitter” more than 2,600 years ago, and we've been proving her right ever since. Petrarch turned unrequited love into a lifelong project and everyone after him took notes. Love letters, longing, and a few hearts broken beautifully.",
   "image": "img/23.jpg",
   "books": [
    {
+    "title": "If Not, Winter: Fragments of Sappho",
+    "author": "Sappho (trans. Anne Carson)"
+   },
+   {
     "title": "The Song of Songs and Its Tradition in Renaissance Love Lyric",
-    "author": "Petrarca"
+    "author": "Francesco Petrarca"
    },
    {
     "title": "Canzoniere",
-    "author": "Petrarca"
+    "author": "Francesco Petrarca"
    },
    {
     "title": "L'Adone",
-    "author": "Marino"
+    "author": "Giambattista Marino"
    },
    {
     "title": "The Sorrows of Young Werther",
-    "author": "Goethe"
+    "author": "Johann Wolfgang von Goethe"
    },
    {
     "title": "Le ultime lettere di Jacopo Ortis",
-    "author": "Foscolo"
+    "author": "Ugo Foscolo"
    },
    {
     "title": "Romeo and Juliet",
-    "author": "Radiguet"
+    "author": "William Shakespeare"
    },
    {
     "title": "Wuthering Heights",
-    "author": "Radiguet"
+    "author": "Emily Brontë"
    },
    {
     "title": "Pride and Prejudice",
-    "author": "Radiguet"
+    "author": "Jane Austen"
    },
    {
     "title": "Madame Bovary",
-    "author": "Radiguet"
-   },
-   {
-    "title": "Anna Karenina",
-    "author": "Radiguet"
+    "author": "Gustave Flaubert"
    },
    {
     "title": "White Nights",
-    "author": "Radiguet"
+    "author": "Fyodor Dostoevsky"
    },
    {
     "title": "La Signora delle Camelie",
-    "author": "Radiguet"
+    "author": "Alexandre Dumas fils"
    },
    {
     "title": "The Devil in the Flesh",
-    "author": "Radiguet"
+    "author": "Raymond Radiguet"
    },
    {
     "title": "The Great Gatsby",
-    "author": "Woolf"
+    "author": "F. Scott Fitzgerald"
    },
    {
     "title": "Love in the Time of Cholera",
-    "author": "Woolf"
+    "author": "Gabriel García Márquez"
    },
    {
     "title": "The Unbearable Lightness of Being",
-    "author": "Woolf"
+    "author": "Milan Kundera"
    },
    {
     "title": "Giovanni's Room",
-    "author": "Woolf"
+    "author": "James Baldwin"
    },
    {
     "title": "The Passion",
-    "author": "Woolf"
+    "author": "Jeanette Winterson"
    },
    {
     "title": "Orlando",
-    "author": "Woolf"
+    "author": "Virginia Woolf"
    },
    {
     "title": "The Argonauts",
@@ -2464,15 +2757,15 @@
    },
    {
     "title": "Writers & Lovers",
-    "author": "Grossman"
+    "author": "Lily King"
    },
    {
     "title": "The Light Between Oceans",
-    "author": "Grossman"
+    "author": "M. L. Stedman"
    },
    {
     "title": "More Than I Love My Life",
-    "author": "Grossman"
+    "author": "David Grossman"
    }
   ]
  },
@@ -2480,84 +2773,84 @@
   "id": 24,
   "section": "Fiction and poetry",
   "title": "One Must Imagine Sisyphus Reading",
-  "description": "Novels for when the world doesn't make sense and you'd like company in that. They're absurd, existential, haunted by memory and by war, and each one is strangely comforting.",
+  "description": "Novels for when the world doesn't make sense and you'd like company in that. Absurd, existential, haunted by memory and by war: Camus and Kafka at the front, Sebald walking through the rubble of memory, Ishiguro breaking your heart very politely. Each one is strangely comforting.",
   "image": "img/24.jpg",
   "books": [
    {
     "title": "The Stranger",
-    "author": "Camus"
+    "author": "Albert Camus"
    },
    {
     "title": "The Plague",
-    "author": "Camus"
+    "author": "Albert Camus"
    },
    {
     "title": "The Fall",
-    "author": "Camus"
+    "author": "Albert Camus"
    },
    {
     "title": "The Myth of Sisyphus",
-    "author": "Camus"
+    "author": "Albert Camus"
    },
    {
     "title": "The Metamorphosis",
-    "author": "Kafka"
+    "author": "Franz Kafka"
    },
    {
     "title": "The Trial",
-    "author": "Kafka"
+    "author": "Franz Kafka"
    },
    {
     "title": "Letter to His Father",
-    "author": "Kafka"
+    "author": "Franz Kafka"
    },
    {
     "title": "Zeno's Conscience",
-    "author": "Svevo"
+    "author": "Italo Svevo"
    },
    {
     "title": "Il fu Mattia Pascal",
-    "author": "Pirandello"
+    "author": "Luigi Pirandello"
    },
    {
     "title": "Uno, nessuno e centomila",
-    "author": "Pirandello"
+    "author": "Luigi Pirandello"
    },
    {
     "title": "Blindness",
-    "author": "Saramago"
+    "author": "José Saramago"
    },
    {
     "title": "The Gospel According to Jesus Christ",
-    "author": "Saramago"
+    "author": "José Saramago"
    },
    {
     "title": "The Magic Mountain",
-    "author": "Mann"
+    "author": "Thomas Mann"
    },
    {
     "title": "Siddhartha",
-    "author": "Hesse"
+    "author": "Hermann Hesse"
    },
    {
     "title": "Narcissus and Goldmund",
-    "author": "Hesse"
+    "author": "Hermann Hesse"
    },
    {
     "title": "The Joke",
-    "author": "Kundera"
+    "author": "Milan Kundera"
    },
    {
     "title": "The Book of Laughter and Forgetting",
-    "author": "Kundera"
+    "author": "Milan Kundera"
    },
    {
     "title": "The Book of Disquiet",
-    "author": "Pessoa"
+    "author": "Fernando Pessoa"
    },
    {
     "title": "Near to the Wild Heart",
-    "author": "Lispector"
+    "author": "Clarice Lispector"
    },
    {
     "title": "Candide",
@@ -2565,23 +2858,23 @@
    },
    {
     "title": "Faust",
-    "author": "Goethe"
+    "author": "Johann Wolfgang von Goethe"
    },
    {
     "title": "The Bell Jar",
-    "author": "Plath"
+    "author": "Sylvia Plath"
    },
    {
     "title": "Never Let Me Go",
-    "author": "Ishiguro"
+    "author": "Kazuo Ishiguro"
    },
    {
     "title": "Klara and the Sun",
-    "author": "Ishiguro"
+    "author": "Kazuo Ishiguro"
    },
    {
     "title": "The Remains of the Day",
-    "author": "Ishiguro"
+    "author": "Kazuo Ishiguro"
    },
    {
     "title": "Stoner",
@@ -2589,35 +2882,35 @@
    },
    {
     "title": "Austerlitz",
-    "author": "Sebald"
+    "author": "W. G. Sebald"
    },
    {
     "title": "The Rings of Saturn",
-    "author": "Sebald"
+    "author": "W. G. Sebald"
    },
    {
     "title": "After Nature",
-    "author": "Sebald"
+    "author": "W. G. Sebald"
    },
    {
     "title": "On the Natural History of Destruction",
-    "author": "Sebald"
+    "author": "W. G. Sebald"
    },
    {
     "title": "The Remembered Soldier",
-    "author": "Mailer"
+    "author": "Anjet Daanje"
    },
    {
     "title": "The Naked and the Dead",
-    "author": "Mailer"
+    "author": "Norman Mailer"
    },
    {
     "title": "All the Light We Cannot See",
-    "author": "Doerr"
+    "author": "Anthony Doerr"
    },
    {
     "title": "The Narrow Road to the Deep North",
-    "author": "Flanagan"
+    "author": "Richard Flanagan"
    },
    {
     "title": "Human Acts",
@@ -2625,11 +2918,19 @@
    },
    {
     "title": "Memory Theatre",
-    "author": "Critchley"
+    "author": "Simon Critchley"
    },
    {
     "title": "Shame",
-    "author": "Ernaux"
+    "author": "Annie Ernaux"
+   },
+   {
+    "title": "If This Is a Man",
+    "author": "Primo Levi"
+   },
+   {
+    "title": "The Periodic Table",
+    "author": "Primo Levi"
    }
   ]
  },
@@ -2637,116 +2938,112 @@
   "id": 25,
   "section": "Fiction and poetry",
   "title": "Put the Kettle On",
-  "description": "It's going to be a while. There are Russian novels that hold a whole country, English towns where everyone knows everyone's income to the pound, French young men with large ambitions, and Proust taking seven volumes to remember his childhood.",
+  "description": "It's going to be a while. There are Russian novels that hold a whole country, English towns where everyone knows everyone's income to the pound, French young men with large ambitions, and Proust taking seven volumes to remember his childhood. One short book at the end, for when you only have an afternoon.",
   "image": "img/25.jpg",
   "books": [
    {
     "title": "Anna Karenina",
-    "author": "Tolstoy"
+    "author": "Leo Tolstoy"
    },
    {
     "title": "War and Peace",
-    "author": "Tolstoy"
+    "author": "Leo Tolstoy"
    },
    {
     "title": "Resurrection",
-    "author": "Tolstoy"
-   },
-   {
-    "title": "The Death of Ivan Ilych",
-    "author": "Tolstoy"
+    "author": "Leo Tolstoy"
    },
    {
     "title": "The Brothers Karamazov",
-    "author": "Dostoevsky"
+    "author": "Fyodor Dostoevsky"
    },
    {
     "title": "Crime and Punishment",
-    "author": "Dostoevsky"
+    "author": "Fyodor Dostoevsky"
    },
    {
     "title": "The Idiot",
-    "author": "Dostoevsky"
+    "author": "Fyodor Dostoevsky"
    },
    {
     "title": "Demons",
-    "author": "Dostoevsky"
+    "author": "Fyodor Dostoevsky"
    },
    {
     "title": "Notes from Underground",
-    "author": "Dostoevsky"
+    "author": "Fyodor Dostoevsky"
    },
    {
     "title": "A Gentle Creature",
-    "author": "Dostoevsky"
+    "author": "Fyodor Dostoevsky"
    },
    {
     "title": "Diary of a Madman",
-    "author": "Gogol"
+    "author": "Nikolai Gogol"
    },
    {
     "title": "Uncle Vanya",
-    "author": "Chekhov"
+    "author": "Anton Chekhov"
    },
    {
     "title": "Sketches from a Hunter's Album",
-    "author": "Turgenev"
+    "author": "Ivan Turgenev"
    },
    {
     "title": "Il popolo è immortale",
-    "author": "Grossman"
+    "author": "Vasily Grossman"
    },
    {
     "title": "A Gentleman in Moscow",
-    "author": "Towles"
+    "author": "Amor Towles"
    },
    {
     "title": "Emma",
-    "author": "Austen"
+    "author": "Jane Austen"
    },
    {
     "title": "Mansfield Park",
-    "author": "Austen"
+    "author": "Jane Austen"
    },
    {
     "title": "Jane Austen's Bookshelf",
-    "author": "Romney"
+    "author": "Rebecca Romney"
    },
    {
     "title": "David Copperfield",
-    "author": "Dickens"
+    "author": "Charles Dickens"
    },
    {
     "title": "Little Dorrit",
-    "author": "Dickens"
+    "author": "Charles Dickens"
    },
    {
     "title": "A Tale of Two Cities",
-    "author": "Dickens"
+    "author": "Charles Dickens"
    },
    {
     "title": "North and South",
-    "author": "Gaskell"
+    "author": "Elizabeth Gaskell"
    },
    {
     "title": "Daniel Deronda",
-    "author": "Eliot"
+    "author": "George Eliot"
    },
    {
     "title": "The Mayor of Casterbridge",
-    "author": "Hardy"
+    "author": "Thomas Hardy"
    },
    {
     "title": "The Way We Live Now",
-    "author": "Trollope"
+    "author": "Anthony Trollope"
    },
    {
     "title": "The House of Mirth",
-    "author": "Wharton"
+    "author": "Edith Wharton"
    },
    {
     "title": "Ethan Frome",
-    "author": "Wharton"
+    "author": "Edith Wharton"
    },
    {
     "title": "The Red and the Black",
@@ -2758,15 +3055,15 @@
    },
    {
     "title": "In Search of Lost Time",
-    "author": "Proust"
+    "author": "Marcel Proust"
    },
    {
     "title": "A Dance to the Music of Time",
-    "author": "Powell"
+    "author": "Anthony Powell"
    },
    {
     "title": "A Month in the Country",
-    "author": "Carr"
+    "author": "J. L. Carr"
    }
   ]
  },
@@ -2774,120 +3071,128 @@
   "id": 26,
   "section": "Fiction and poetry",
   "title": "Il Canone, con Affetto",
-  "description": "The Italian shelf. Dante walks through the afterlife and Leopardi stares at the infinite from behind a hedge. Then come Pavese's hills, Ginzburg's family sayings and Pasolini's Rome. Homework I'd happily do all over again, and very much home.",
+  "description": "The Italian shelf. Dante walks through the afterlife and Leopardi stares at the infinite from behind a hedge. Then come Manzoni (everyone gets made to read him, some of us end up loving him), Pavese's hills, Ginzburg's family sayings and Pasolini's Rome. Homework I'd happily do all over again, and very much home.",
   "image": "img/26.jpg",
   "books": [
    {
     "title": "La Divina Commedia",
-    "author": "Dante"
+    "author": "Dante Alighieri"
    },
    {
     "title": "The Decameron",
-    "author": "Boccaccio"
-   },
-   {
-    "title": "Orlando Furioso",
-    "author": "Ariosto"
-   },
-   {
-    "title": "La Gerusalemme Liberata",
-    "author": "Tasso"
+    "author": "Giovanni Boccaccio"
    },
    {
     "title": "La Mandragola",
-    "author": "Machiavelli"
+    "author": "Niccolò Machiavelli"
    },
    {
     "title": "La locandiera",
-    "author": "Goldoni"
+    "author": "Carlo Goldoni"
    },
    {
-    "title": "The Servant of Two Masters",
-    "author": "Goldoni"
+    "title": "Il servitore di due padroni",
+    "author": "Carlo Goldoni"
    },
    {
     "title": "Saul",
-    "author": "Alfieri"
+    "author": "Vittorio Alfieri"
+   },
+   {
+    "title": "I Promessi Sposi",
+    "author": "Alessandro Manzoni"
+   },
+   {
+    "title": "I Malavoglia",
+    "author": "Giovanni Verga"
+   },
+   {
+    "title": "Il Gattopardo",
+    "author": "Lampedusa"
+   },
+   {
+    "title": "Le città invisibili",
+    "author": "Italo Calvino"
    },
    {
     "title": "Sepolcri, Odi, Sonetti",
-    "author": "Foscolo"
+    "author": "Ugo Foscolo"
    },
    {
     "title": "I Canti e le Operette morali",
-    "author": "Leopardi"
+    "author": "Giacomo Leopardi"
    },
    {
     "title": "Zibaldone",
-    "author": "Leopardi"
+    "author": "Giacomo Leopardi"
    },
    {
     "title": "Piccolo mondo antico",
-    "author": "Fogazzaro"
+    "author": "Antonio Fogazzaro"
    },
    {
     "title": "Sei personaggi in cerca d'autore",
-    "author": "Pirandello"
+    "author": "Luigi Pirandello"
    },
    {
     "title": "La luna e i falò",
-    "author": "Pavese"
+    "author": "Cesare Pavese"
    },
    {
     "title": "La casa in collina",
-    "author": "Pavese"
+    "author": "Cesare Pavese"
    },
    {
     "title": "Il diavolo sulle colline",
-    "author": "Pavese"
+    "author": "Cesare Pavese"
    },
    {
     "title": "Lessico famigliare",
-    "author": "Ginzburg"
+    "author": "Natalia Ginzburg"
    },
    {
     "title": "History",
-    "author": "Morante"
+    "author": "Elsa Morante"
    },
    {
     "title": "Ragazzi di vita",
-    "author": "Pasolini"
+    "author": "Pier Paolo Pasolini"
    },
    {
     "title": "Una vita violenta",
-    "author": "Pasolini"
+    "author": "Pier Paolo Pasolini"
    },
    {
     "title": "La religione del mio tempo",
-    "author": "Pasolini"
+    "author": "Pier Paolo Pasolini"
    },
    {
     "title": "Gli indifferenti",
-    "author": "Moravia"
+    "author": "Alberto Moravia"
    },
    {
     "title": "La ciociara",
-    "author": "Moravia"
+    "author": "Alberto Moravia"
    },
    {
     "title": "Roman Tales",
-    "author": "Moravia"
+    "author": "Alberto Moravia"
    },
    {
     "title": "Marcovaldo",
-    "author": "Calvino"
+    "author": "Italo Calvino"
    },
    {
     "title": "If on a Winter's Night a Traveler",
-    "author": "Calvino"
+    "author": "Italo Calvino"
    },
    {
-    "title": "Un uomo",
+    "title": "A Man",
     "author": "Oriana Fallaci"
    },
    {
     "title": "Un altro giro di giostra",
-    "author": "Terzani"
+    "author": "Tiziano Terzani"
    },
    {
     "title": "Il cielo che si muove",
@@ -2895,7 +3200,7 @@
    },
    {
     "title": "L'arte di essere fragili",
-    "author": "D'Avenia"
+    "author": "Alessandro D'Avenia"
    }
   ]
  },
@@ -2903,84 +3208,100 @@
   "id": 27,
   "section": "Fiction and poetry",
   "title": "Read by Candlelight, Obviously",
-  "description": "Ghosts, doubles, haunted houses and a portrait in the attic. Gothic, eerie and slightly feverish, best read when the rain is doing something dramatic.",
+  "description": "Ghosts, doubles, haunted houses and a portrait in the attic, with a few newer hauntings and one book that's basically a maze. Gothic, eerie and slightly feverish, best read when the rain is doing something dramatic.",
   "image": "img/27.jpg",
   "books": [
    {
+    "title": "Frankenstein",
+    "author": "Mary Shelley"
+   },
+   {
+    "title": "Dracula",
+    "author": "Bram Stoker"
+   },
+   {
+    "title": "Rebecca",
+    "author": "Daphne du Maurier"
+   },
+   {
     "title": "The Picture of Dorian Gray",
-    "author": "Wilde"
+    "author": "Oscar Wilde"
    },
    {
     "title": "The Canterville Ghost",
-    "author": "Wilde"
+    "author": "Oscar Wilde"
    },
    {
     "title": "Dr. Jekyll and Mr. Hyde",
-    "author": "Stevenson"
+    "author": "Robert Louis Stevenson"
    },
    {
     "title": "The Great God Pan and Other Horror Stories",
-    "author": "Machen"
+    "author": "Arthur Machen"
    },
    {
     "title": "The Turn of the Screw",
-    "author": "James"
+    "author": "Henry James"
    },
    {
     "title": "The Woman in Black",
-    "author": "Hill"
+    "author": "Susan Hill"
+   },
+   {
+    "title": "The Haunting of Hill House",
+    "author": "Shirley Jackson"
    },
    {
     "title": "We Have Always Lived in the Castle",
-    "author": "Jackson"
+    "author": "Shirley Jackson"
    },
    {
     "title": "The Woman in White",
-    "author": "Collins"
+    "author": "Wilkie Collins"
    },
    {
     "title": "Complete Ghost Stories",
-    "author": "Dickens"
+    "author": "Charles Dickens"
    },
    {
     "title": "The Phantom of the Opera",
-    "author": "Leroux"
+    "author": "Gaston Leroux"
    },
    {
     "title": "House of Leaves",
-    "author": "Danielewski"
+    "author": "Mark Z. Danielewski"
    },
    {
     "title": "Weyward",
-    "author": "Hart"
+    "author": "Emilia Hart"
    },
    {
     "title": "Plain Bad Heroines",
-    "author": "Danforth"
+    "author": "Emily M. Danforth"
    },
    {
     "title": "The Magic Toyshop",
-    "author": "Carter"
+    "author": "Angela Carter"
    },
    {
     "title": "To Walk the Night",
-    "author": "Sloane"
+    "author": "William Sloane"
    },
    {
     "title": "The Marble Faun",
-    "author": "Hawthorne"
+    "author": "Nathaniel Hawthorne"
    },
    {
     "title": "Unclay",
-    "author": "Powys"
+    "author": "T. F. Powys"
    },
    {
     "title": "The Glutton",
-    "author": "Blakemore"
+    "author": "A. K. Blakemore"
    },
    {
     "title": "The Shadow of the Wind",
-    "author": "Ruiz Zafón"
+    "author": "Carlos Ruiz Zafón"
    }
   ]
  },
@@ -2993,39 +3314,39 @@
   "books": [
    {
     "title": "The Secret History",
-    "author": "Tartt"
+    "author": "Donna Tartt"
    },
    {
     "title": "If We Were Villains",
-    "author": "Rio"
+    "author": "M. L. Rio"
    },
    {
     "title": "Ninth House",
-    "author": "Bardugo"
+    "author": "Leigh Bardugo"
    },
    {
     "title": "Babel",
-    "author": "Kuang"
+    "author": "R. F. Kuang"
    },
    {
     "title": "An Academy for Liars",
-    "author": "Henderson"
+    "author": "Alexis Henderson"
    },
    {
     "title": "Truly Devious",
-    "author": "Johnson"
+    "author": "Maureen Johnson"
    },
    {
     "title": "The Will of the Many",
-    "author": "Islington"
+    "author": "James Islington"
    },
    {
     "title": "The Library of the Unwritten",
-    "author": "Hackwith"
+    "author": "A. J. Hackwith"
    },
    {
     "title": "Compulsion",
-    "author": "Levin"
+    "author": "Meyer Levin"
    },
    {
     "title": "Greek Lessons",
@@ -3033,47 +3354,47 @@
    },
    {
     "title": "The Mysterious Affair at Styles",
-    "author": "Christie"
+    "author": "Agatha Christie"
    },
    {
     "title": "And Then There Were None",
-    "author": "Christie"
+    "author": "Agatha Christie"
    },
    {
     "title": "The Man in the Brown Suit",
-    "author": "Christie"
+    "author": "Agatha Christie"
    },
    {
     "title": "Marple",
-    "author": "Christie"
+    "author": "Agatha Christie"
    },
    {
     "title": "Black Coffee",
-    "author": "Christie"
+    "author": "Agatha Christie"
    },
    {
     "title": "Spider's Web",
-    "author": "Christie"
+    "author": "Agatha Christie"
    },
    {
     "title": "The Unexpected Guest",
-    "author": "Christie"
+    "author": "Agatha Christie"
    },
    {
     "title": "A Study in Scarlet",
-    "author": "Conan Doyle"
+    "author": "Arthur Conan Doyle"
    },
    {
     "title": "The Complete Sherlock Holmes",
-    "author": "Conan Doyle"
+    "author": "Arthur Conan Doyle"
    },
    {
     "title": "The Big Sleep",
-    "author": "Chandler"
+    "author": "Raymond Chandler"
    },
    {
     "title": "The Girl with the Dragon Tattoo",
-    "author": "Larsson"
+    "author": "Stieg Larsson"
    },
    {
     "title": "Angels & Demons",
@@ -3097,23 +3418,23 @@
    },
    {
     "title": "An Instance of the Fingerpost",
-    "author": "Pears"
+    "author": "Iain Pears"
    },
    {
     "title": "What the River Knows",
-    "author": "Ibanez"
+    "author": "Isabel Ibañez"
    },
    {
     "title": "The Man Who Watched the Trains Go By",
-    "author": "Simenon"
+    "author": "Georges Simenon"
    },
    {
     "title": "L'Avversario",
-    "author": "Carrère"
+    "author": "Emmanuel Carrère"
    },
    {
     "title": "A Most Wanted Man",
-    "author": "le Carré"
+    "author": "John le Carré"
    }
   ]
  },
@@ -3121,7 +3442,7 @@
   "id": 29,
   "section": "Fiction and poetry",
   "title": "Exit, Pursued by a Bear",
-  "description": "Shakespeare, and everyone who couldn't leave him alone: Auden lecturing, Greenblatt playing detective, young Wilhelm Meister running off to join the theatre, and some drama students who take Julius Caesar far too seriously.",
+  "description": "Shakespeare, and everyone who couldn't leave him alone: Auden lecturing, Greenblatt playing detective, Cacciari on Hamlet, young Wilhelm Meister running off to join the theatre. Plus a few later plays that owe him something, from Wilde to Miller to Mishima.",
   "image": "img/29.jpg",
   "books": [
    {
@@ -3137,7 +3458,23 @@
     "author": "William Shakespeare"
    },
    {
+    "title": "Macbeth",
+    "author": "William Shakespeare"
+   },
+   {
+    "title": "Richard III",
+    "author": "William Shakespeare"
+   },
+   {
+    "title": "Henry V",
+    "author": "William Shakespeare"
+   },
+   {
     "title": "A Midsummer Night's Dream",
+    "author": "William Shakespeare"
+   },
+   {
+    "title": "Twelfth Night",
     "author": "William Shakespeare"
    },
    {
@@ -3158,15 +3495,15 @@
    },
    {
     "title": "Thinking Through Shakespeare",
-    "author": "William Auden"
+    "author": "David Womersley"
    },
    {
     "title": "Lectures on Shakespeare",
-    "author": "Auden"
+    "author": "W. H. Auden"
    },
    {
     "title": "Will in the World",
-    "author": "Greenblatt"
+    "author": "Stephen Greenblatt"
    },
    {
     "title": "Hamletica",
@@ -3174,15 +3511,15 @@
    },
    {
     "title": "La vocazione teatrale di Wilhelm Meister",
-    "author": "Goethe"
+    "author": "Johann Wolfgang von Goethe"
    },
    {
     "title": "The Tempest retelling",
-    "author": "Coville"
+    "author": "Bruce Coville"
    },
    {
     "title": "Sir Philip Sidney: The Major Works",
-    "author": "Oscar Wilde"
+    "author": "Sir Philip Sidney"
    },
    {
     "title": "The Importance of Being Earnest",
@@ -3190,68 +3527,11 @@
    },
    {
     "title": "The Crucible",
-    "author": "Miller"
+    "author": "Arthur Miller"
    },
    {
     "title": "Madame de Sade",
-    "author": "Mishima"
-   }
-  ]
- },
- {
-  "id": 10,
-  "section": "The ancient world",
-  "title": "Between Two Rivers",
-  "description": "Mesopotamia means “the land between the rivers,” and between them people invented cities, writing, kings and libraries made of clay. Gilgamesh and Ashurbanipal are here, plus Babylon, Assyria and the people who spend their lives reading the tablets.",
-  "image": "img/10.jpg",
-  "books": [
-   {
-    "title": "The Epic of Gilgamesh",
-    "author": ""
-   },
-   {
-    "title": "I Am Ashurbanipal",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "The Library of Ancient Wisdom",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "Assyria: The Rise and Fall of the World's First Empire",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "Babylon: The Mother of All Cities",
-    "author": "Lloyd Llewellyn-Jones"
-   },
-   {
-    "title": "Babylonian Chronographic Texts from the Hellenistic Period",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "The Ark Before Noah",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "The First Ghosts",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "Cuneiform",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "The Writing in the Stone",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "La Tavoletta dei Destini",
-    "author": "Roberto Calasso"
-   },
-   {
-    "title": "Gods and Mortals in Early Greek and Near Eastern Mythology",
-    "author": "Kelly"
+    "author": "Yukio Mishima"
    }
   ]
  },
@@ -3369,147 +3649,460 @@
   ]
  },
  {
-  "id": 11,
-  "section": "The ancient world",
-  "title": "Not Enough Worlds",
-  "description": "He crossed the Hellespont at twenty-one, was at the Indus eight years later, and by one famous story wept because there was nothing left to conquer. Here are the novelists who fell for him, the biographers who can't agree on him, the historians who count his grain, and the ancient sources that disagree about everything. It ends with the mess he left behind: generals, ghosts and the last pharaohs.",
-  "image": "img/11.jpg",
+  "id": 31,
+  "section": "Fiction and poetry",
+  "title": "Revenge, Served in Velvet",
+  "description": "Dumas built The Count of Monte Cristo from a real shoemaker's revenge he found in the Paris police archives, and his swashbuckling heroes may owe a good deal to his own father, a general born to an enslaved woman in Saint-Domingue (The Black Count tells that story). This is the whole genre he started: prisoners, duels at dawn, masked kings, sequels nobody could stop reading, and everyone who ever borrowed his formula. Take the Count's side. Keep The Man in the Iron Mask for last.",
+  "image": "img/31.jpg",
   "books": [
    {
-    "title": "Fire from Heaven",
-    "author": "Mary Renault"
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas"
    },
    {
-    "title": "The Persian Boy",
-    "author": "Mary Renault"
+    "title": "The Three Musketeers",
+    "author": "Alexandre Dumas"
    },
    {
-    "title": "Funeral Games",
-    "author": "Mary Renault"
+    "title": "Twenty Years After",
+    "author": "Alexandre Dumas"
    },
    {
-    "title": "The Nature of Alexander",
-    "author": "Mary Renault"
+    "title": "Queen Margot",
+    "author": "Alexandre Dumas"
    },
    {
-    "title": "Alexander: Child of a Dream",
-    "author": "Valerio Massimo Manfredi"
+    "title": "The Black Tulip",
+    "author": "Alexandre Dumas"
    },
    {
-    "title": "Alexander: The Sands of Ammon",
-    "author": "Valerio Massimo Manfredi"
+    "title": "The Man in the Iron Mask",
+    "author": "Alexandre Dumas"
    },
    {
-    "title": "Alexander: The Ends of the Earth",
-    "author": "Valerio Massimo Manfredi"
+    "title": "The Black Count",
+    "author": "Tom Reiss"
    },
    {
-    "title": "La tomba di Alessandro",
-    "author": "Valerio Massimo Manfredi"
+    "title": "Les Misérables",
+    "author": "Victor Hugo"
    },
    {
-    "title": "Dancing with the Lion: Becoming",
-    "author": "Jeanne Reames"
+    "title": "The Hunchback of Notre-Dame",
+    "author": "Victor Hugo"
    },
    {
-    "title": "Dancing with the Lion: Rise",
-    "author": "Jeanne Reames"
+    "title": "Ivanhoe",
+    "author": "Walter Scott"
    },
    {
-    "title": "The Virtues of War",
+    "title": "Treasure Island",
+    "author": "Robert Louis Stevenson"
+   },
+   {
+    "title": "The Scarlet Pimpernel",
+    "author": "Baroness Orczy"
+   },
+   {
+    "title": "Scaramouche",
+    "author": "Rafael Sabatini"
+   },
+   {
+    "title": "Captain Blood",
+    "author": "Rafael Sabatini"
+   },
+   {
+    "title": "The Prisoner of Zenda",
+    "author": "Anthony Hope"
+   },
+   {
+    "title": "Cyrano de Bergerac",
+    "author": "Edmond Rostand"
+   },
+   {
+    "title": "The Princess Bride",
+    "author": "William Goldman"
+   },
+   {
+    "title": "Le tigri di Mompracem",
+    "author": "Emilio Salgari"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "section": "Fiction and poetry",
+  "title": "Ghostwriters of Antiquity",
+  "description": "The dead can't write back, so novelists do it for them. Hadrian composing one long letter to Marcus Aurelius, Cicero's secretary Tiro (the original ghostwriter) telling the story of the man he served, Circe, Briseis and Penelope finally getting their say, and Lavinia given a voice in an epic where she hardly speaks. Everyone here spent years with the ancient sources and then went one step further. Best read with the historian on the other shelf, to check what they made up.",
+  "image": "img/32.jpg",
+  "books": [
+   {
+    "title": "Memoirs of Hadrian",
+    "author": "Marguerite Yourcenar"
+   },
+   {
+    "title": "The Eagle of the Ninth",
+    "author": "Rosemary Sutcliff"
+   },
+   {
+    "title": "The Egyptian",
+    "author": "Mika Waltari"
+   },
+   {
+    "title": "Julian",
+    "author": "Gore Vidal"
+   },
+   {
+    "title": "Creation",
+    "author": "Gore Vidal"
+   },
+   {
+    "title": "Augustus",
+    "author": "John Williams"
+   },
+   {
+    "title": "Imperium",
+    "author": "Robert Harris"
+   },
+   {
+    "title": "Lustrum",
+    "author": "Robert Harris"
+   },
+   {
+    "title": "Dictator",
+    "author": "Robert Harris"
+   },
+   {
+    "title": "Circe",
+    "author": "Madeline Miller"
+   },
+   {
+    "title": "The Song of Achilles",
+    "author": "Madeline Miller"
+   },
+   {
+    "title": "The Silence of the Girls",
+    "author": "Pat Barker"
+   },
+   {
+    "title": "A Thousand Ships",
+    "author": "Natalie Haynes"
+   },
+   {
+    "title": "The Penelopiad",
+    "author": "Margaret Atwood"
+   },
+   {
+    "title": "Lavinia",
+    "author": "Ursula K. Le Guin"
+   },
+   {
+    "title": "Gates of Fire",
     "author": "Steven Pressfield"
    },
    {
-    "title": "Alessandro Magno",
-    "author": "Pietro Citati"
+    "title": "The King Must Die",
+    "author": "Mary Renault"
    },
    {
-    "title": "Philip and Alexander",
-    "author": ""
+    "title": "The Bull from the Sea",
+    "author": "Mary Renault"
    },
    {
-    "title": "Alexander the Great",
-    "author": "Robin Lane Fox"
+    "title": "Count Belisarius",
+    "author": "Robert Graves"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "section": "Fiction and poetry",
+  "title": "Late Fees in the Library of Babel",
+  "description": "Borges imagined a library holding every possible book, in endless hexagonal rooms, and then a whole generation of writers kept wandering through it. Here are the labyrinths, the reviews of books that don't exist, an encyclopedia of imaginary lives, monks murdered over a lost book of Aristotle, and the readers who love libraries more than daylight. Borges ran a national library and went blind among its shelves, which feels about right. Everything is overdue.",
+  "image": "img/35.jpg",
+  "books": [
+   {
+    "title": "Ficciones",
+    "author": "Jorge Luis Borges"
    },
    {
-    "title": "The Search for Alexander",
-    "author": "Robin Lane Fox"
+    "title": "Labyrinths",
+    "author": "Jorge Luis Borges"
    },
    {
-    "title": "Alexander of Macedon, 356-323 B.C.: A Historical Biography",
-    "author": "Peter Green"
+    "title": "The Aleph",
+    "author": "Jorge Luis Borges"
    },
    {
-    "title": "Alexander the Great: His Life and His Mysterious Death",
-    "author": "Anthony Everitt"
+    "title": "The Book of Sand",
+    "author": "Jorge Luis Borges"
    },
    {
-    "title": "Alexander: God, King, Man",
-    "author": "Edmund Richardson"
+    "title": "The Book of Imaginary Beings",
+    "author": "Jorge Luis Borges and Margarita Guerrero"
    },
    {
-    "title": "Alexander the Great: Man and God",
-    "author": "Ian Worthington"
+    "title": "Hopscotch",
+    "author": "Julio Cortázar"
    },
    {
-    "title": "Conquest and Empire: The Reign of Alexander the Great",
-    "author": "A.B. Bosworth"
+    "title": "The Name of the Rose",
+    "author": "Umberto Eco"
    },
    {
-    "title": "Alexander the Great: A Life in Legend",
-    "author": "Richard Stoneman"
+    "title": "Foucault's Pendulum",
+    "author": "Umberto Eco"
    },
    {
-    "title": "Alexander: A History of the Origin and Growth of the Art of War, Vol. I",
-    "author": "Theodore Ayrault Dodge"
+    "title": "Life: A User's Manual",
+    "author": "Georges Perec"
    },
    {
-    "title": "Alexander: A History of the Origin and Growth of the Art of War, Vol. II",
-    "author": "Theodore Ayrault Dodge"
+    "title": "Pale Fire",
+    "author": "Vladimir Nabokov"
    },
    {
-    "title": "Alexander the Great and the Logistics of the Macedonian Army",
-    "author": "Donald W. Engels"
+    "title": "Piranesi",
+    "author": "Susanna Clarke"
    },
    {
-    "title": "The Campaigns of Alexander",
-    "author": "Arrian"
+    "title": "The Encyclopedia of the Dead",
+    "author": "Danilo Kiš"
    },
    {
-    "title": "Alexander the Great: The Anabasis and the Indica",
-    "author": "Arrian"
+    "title": "The Street of Crocodiles",
+    "author": "Bruno Schulz"
    },
    {
-    "title": "The Age of Alexander: Nine Greek Lives",
-    "author": "Plutarch"
+    "title": "A Perfect Vacuum",
+    "author": "Stanisław Lem"
    },
    {
-    "title": "The History of Alexander",
-    "author": "Quintus Curtius Rufus"
+    "title": "The Library at Night",
+    "author": "Alberto Manguel"
    },
    {
-    "title": "Alexander the Great: Selections from Arrian, Diodorus, Plutarch, and Quintus Curtius",
-    "author": "James Romm"
+    "title": "A History of Reading",
+    "author": "Alberto Manguel"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "section": "Fiction and poetry",
+  "title": "Every Word Pays Rent",
+  "description": "A poem can't afford to waste a word, and the good ones don't. Cavafy sends you off to Ithaca and hopes the road is long, Szymborska is funny about death, Celan writes from inside the wreckage of the Holocaust, Ungaretti lights up a whole morning in a handful of syllables, and Montale makes a lemon tree sound like a philosophy. Greek, Italian, German, Polish, Russian, French and Spanish, all in one room. Read slowly, out loud, and in the original whenever you can.",
+  "image": "img/36.jpg",
+  "books": [
+   {
+    "title": "The Collected Poems",
+    "author": "C. P. Cavafy"
    },
    {
-    "title": "The Greek Alexander Romance",
-    "author": "Richard Stoneman"
+    "title": "Collected Poems",
+    "author": "George Seferis"
    },
    {
-    "title": "Ghost on the Throne",
-    "author": "James Romm"
+    "title": "Map: Collected and Last Poems",
+    "author": "Wisława Szymborska"
    },
    {
-    "title": "Demetrius: Sacker of Cities",
-    "author": "James Romm"
+    "title": "Duino Elegies",
+    "author": "Rainer Maria Rilke"
    },
    {
-    "title": "From Alexander to Actium",
-    "author": "Peter Green"
+    "title": "Letters to a Young Poet",
+    "author": "Rainer Maria Rilke"
    },
    {
-    "title": "The Last Dynasty: Ancient Egypt from Alexander the Great to Cleopatra",
-    "author": "Toby Wilkinson"
+    "title": "Poems of Paul Celan",
+    "author": "Paul Celan"
+   },
+   {
+    "title": "Ossi di seppia",
+    "author": "Eugenio Montale"
+   },
+   {
+    "title": "L'Allegria",
+    "author": "Giuseppe Ungaretti"
+   },
+   {
+    "title": "Ed è subito sera",
+    "author": "Salvatore Quasimodo"
+   },
+   {
+    "title": "La Terra Santa",
+    "author": "Alda Merini"
+   },
+   {
+    "title": "Leaves of Grass",
+    "author": "Walt Whitman"
+   },
+   {
+    "title": "The Complete Poems",
+    "author": "Emily Dickinson"
+   },
+   {
+    "title": "The Waste Land",
+    "author": "T. S. Eliot"
+   },
+   {
+    "title": "Requiem",
+    "author": "Anna Akhmatova"
+   },
+   {
+    "title": "Stone",
+    "author": "Osip Mandelstam"
+   },
+   {
+    "title": "Twenty Love Poems and a Song of Despair",
+    "author": "Pablo Neruda"
+   },
+   {
+    "title": "Poet in New York",
+    "author": "Federico García Lorca"
+   },
+   {
+    "title": "Les Fleurs du mal",
+    "author": "Charles Baudelaire"
+   },
+   {
+    "title": "A Season in Hell",
+    "author": "Arthur Rimbaud"
+   },
+   {
+    "title": "Opened Ground",
+    "author": "Seamus Heaney"
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "section": "Fiction and poetry",
+  "title": "Windmills & Hippogriffs",
+  "description": "In the Song of Roland, Orlando dies a hero at Roncesvalles. In Ariosto he goes mad for love, and Astolfo has to set off on a hippogriff, end up on the moon, and bring Orlando's wits back in a bottle. Cervantes then sent out a man who had read far too many of these books and lost his own wits to them, which is how we got Don Quixote. This is the whole enchanted shelf: knights errant, magic forests, crusaders and talking horses, and the writers who loved them enough to laugh. Calvino retells Ariosto and invents a knight who is just empty armour.",
+  "image": "img/37.jpg",
+  "books": [
+   {
+    "title": "Orlando Furioso",
+    "author": "Ludovico Ariosto"
+   },
+   {
+    "title": "Orlando furioso di Ludovico Ariosto raccontato da Italo Calvino",
+    "author": "Italo Calvino"
+   },
+   {
+    "title": "Orlando Innamorato",
+    "author": "Matteo Maria Boiardo"
+   },
+   {
+    "title": "La Gerusalemme Liberata",
+    "author": "Torquato Tasso"
+   },
+   {
+    "title": "Don Quixote",
+    "author": "Miguel de Cervantes"
+   },
+   {
+    "title": "Lazarillo de Tormes",
+    "author": "Anonymous"
+   },
+   {
+    "title": "The Lusiads",
+    "author": "Luís de Camões"
+   },
+   {
+    "title": "Tirant lo Blanc",
+    "author": "Joanot Martorell"
+   },
+   {
+    "title": "The Faerie Queene",
+    "author": "Edmund Spenser"
+   },
+   {
+    "title": "Il cavaliere inesistente",
+    "author": "Italo Calvino"
+   },
+   {
+    "title": "I nostri antenati",
+    "author": "Italo Calvino"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "section": "Fiction and poetry",
+  "title": "Fan Fiction at the Round Table",
+  "description": "Nobody knows whether Arthur existed, which turned out to be the best thing that could have happened to him. Geoffrey of Monmouth gave him his first full biography around 1136, Chrétien added Lancelot and the Grail, Malory pulled it all together while in prison, Tennyson made it Victorian, T.H. White made it funny, and everyone since has been writing fan fiction. A couple of historians ask what a fifth-century warlord had to do with any of it. (Tolkien's own Fall of Arthur lives in the Tolkien playlist.)",
+  "image": "img/39.jpg",
+  "books": [
+   {
+    "title": "The History of the Kings of Britain",
+    "author": "Geoffrey of Monmouth"
+   },
+   {
+    "title": "The Mabinogion",
+    "author": "Anonymous"
+   },
+   {
+    "title": "Arthurian Romances",
+    "author": "Chrétien de Troyes"
+   },
+   {
+    "title": "Parzival",
+    "author": "Wolfram von Eschenbach"
+   },
+   {
+    "title": "Tristan",
+    "author": "Gottfried von Strassburg"
+   },
+   {
+    "title": "The Quest of the Holy Grail",
+    "author": "Anonymous"
+   },
+   {
+    "title": "Sir Gawain and the Green Knight",
+    "author": "Anonymous"
+   },
+   {
+    "title": "Le Morte d'Arthur",
+    "author": "Thomas Malory"
+   },
+   {
+    "title": "Idylls of the King",
+    "author": "Alfred, Lord Tennyson"
+   },
+   {
+    "title": "A Connecticut Yankee in King Arthur's Court",
+    "author": "Mark Twain"
+   },
+   {
+    "title": "The Once and Future King",
+    "author": "T. H. White"
+   },
+   {
+    "title": "The Crystal Cave",
+    "author": "Mary Stewart"
+   },
+   {
+    "title": "The Mists of Avalon",
+    "author": "Marion Zimmer Bradley"
+   },
+   {
+    "title": "The Winter King",
+    "author": "Bernard Cornwell"
+   },
+   {
+    "title": "The Discovery of King Arthur",
+    "author": "Geoffrey Ashe"
+   },
+   {
+    "title": "King Arthur: The Making of the Legend",
+    "author": "Nicholas J. Higham"
+   },
+   {
+    "title": "The Holy Grail: Imagination and Belief",
+    "author": "Richard Barber"
    }
   ]
  }
