@@ -3,7 +3,7 @@
   "id": 1,
   "section": "The ancient world",
   "title": "In Those Far-Off Nights",
-  "description": "“In those days, in those far-off days; in those nights, in those far-off nights.” That's how a Sumerian Gilgamesh poem begins, and it's already homesick for something older. These are the old texts themselves, plus the gods, heroes and many-headed monsters who have been living in them ever since, and the scholars who follow them out to the edges of the map.",
+  "description": "“In those days, in those far-off days; in those nights, in those far-off nights.” That's how a Sumerian poem about Gilgamesh begins, and I find it so romantic: one of the oldest stories we have, and it's already looking back, already homesick for a time even older. This playlist is the very first stories, in the voices of the people who first told them. Babylon's god splits a sea monster in two to make the sky, the Rigveda sings to fire and dawn, and Sinuhe runs away from Egypt and spends his whole life longing to go home. Then come Hesiod, Homer, Zoroaster, the Edda and the Mahabharata. There are no commentaries and no scholars, only the stories, the way they were sung around the fire.",
   "image": "img/01.jpg",
   "books": [
    {
@@ -21,10 +21,6 @@
    {
     "title": "The Odyssey",
     "author": "Homer"
-   },
-   {
-    "title": "The Orphic Poems",
-    "author": "M.L. West"
    },
    {
     "title": "Greek Lyric Poetry",
@@ -47,24 +43,40 @@
     "author": "Eratosthenes"
    },
    {
-    "title": "The Hero with a Thousand Faces",
-    "author": "Joseph Campbell"
+    "title": "The Táin",
+    "author": "Anonymous (trans. Thomas Kinsella)"
    },
    {
-    "title": "The Myth of the Eternal Return",
-    "author": "Mircea Eliade"
+    "title": "Shahnameh",
+    "author": "Ferdowsi"
    },
    {
-    "title": "Demoni, mostri e prodigi",
-    "author": "Giorgio Ieranò"
+    "title": "The Hymns of Zoroaster",
+    "author": "Zoroaster"
    },
    {
-    "title": "Tracking Classical Monsters in Popular Culture",
-    "author": "Liz Gloyn"
+    "title": "The Poetic Edda",
+    "author": "Anonymous"
    },
    {
-    "title": "The Edges of the Earth in Ancient Thought",
-    "author": "James S. Romm"
+    "title": "Enuma Elish",
+    "author": "Anonymous"
+   },
+   {
+    "title": "The Rigveda",
+    "author": "Anonymous"
+   },
+   {
+    "title": "The Tale of Sinuhe",
+    "author": "Anonymous"
+   },
+   {
+    "title": "The Mahabharata",
+    "author": "Vyasa (attributed)"
+   },
+   {
+    "title": "Popol Vuh",
+    "author": "Anonymous"
    }
   ]
  },
@@ -72,16 +84,85 @@
   "id": 2,
   "section": "The ancient world",
   "title": "Saved by the Fire",
-  "description": "Clay only lasts if it gets baked, and the palaces that burned around 1177 BC did the baking for us. That's why we can still read what the Mycenaeans were counting. This is the rest of the ancient Mediterranean and its neighbours: the Bronze Age collapse, Persia's great kings, Egypt, the Phoenicians and Carthage, and the sea that tied them all together. Mesopotamia has its own playlist, because it needed one.",
+  "description": "Clay doesn't last unless it burns, and I love that the fires meant to destroy these civilisations are the reason we can still read them. When Nineveh fell in 612 BC, the flames baked Ashurbanipal's library hard. When the palace at Pylos burned, they preserved the Mycenaeans' little lists of sheep and olive oil. This playlist is for everyone who wrote on clay: Sumer, Babylon, Assyria, and the Bronze Age kings who wrote letters to each other in cuneiform until their whole world collapsed around 1177 BC. Irving Finkel is here too, of course. He reads these tablets like they're yesterday's gossip.",
   "image": "img/02.jpg",
   "books": [
+   {
+    "title": "I Am Ashurbanipal",
+    "author": "Gareth Brereton (ed.)"
+   },
+   {
+    "title": "The Library of Ancient Wisdom",
+    "author": "Selena Wisnom"
+   },
+   {
+    "title": "Assyria: The Rise and Fall of the World's First Empire",
+    "author": "Eckart Frahm"
+   },
+   {
+    "title": "Babylon: The Mother of All Cities",
+    "author": "Lloyd Llewellyn-Jones"
+   },
+   {
+    "title": "Babylonian Chronographic Texts from the Hellenistic Period",
+    "author": "Irving Finkel and R. J. van der Spek"
+   },
+   {
+    "title": "The Ark Before Noah",
+    "author": "Irving Finkel"
+   },
+   {
+    "title": "The First Ghosts",
+    "author": "Irving Finkel"
+   },
+   {
+    "title": "Cuneiform",
+    "author": "Irving Finkel"
+   },
+   {
+    "title": "The Writing in the Stone",
+    "author": "Irving Finkel"
+   },
+   {
+    "title": "La Tavoletta dei Destini",
+    "author": "Roberto Calasso"
+   },
+   {
+    "title": "Gods and Mortals in Early Greek and Near Eastern Mythology",
+    "author": "Adrian Kelly"
+   },
    {
     "title": "The East Face of Helicon",
     "author": "M.L. West"
    },
    {
+    "title": "1177 B.C.",
+    "author": "Eric H. Cline"
+   },
+   {
+    "title": "The Mycenaeans",
+    "author": "Louise Schofield"
+   },
+   {
+    "title": "The Mycenaean World",
+    "author": "John Chadwick"
+   },
+   {
+    "title": "The Bull of Minos",
+    "author": "Leonard Cottrell"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "section": "The ancient world",
+  "title": "Barbarians, According to the Greeks",
+  "description": "To the Greeks, anyone who didn't speak Greek sounded like “bar-bar”, so they were all barbaroi. But those “barbarians” had pharaohs, royal roads, purple dye, and the alphabet the Greeks ended up borrowing! This is their side of the story: Persia's great kings, Egypt's three thousand years, the Phoenicians sailing out past Gibraltar, and Carthage, which came so close to beating Rome. (No, the Romans never salted the earth afterwards. Someone made that up much, much later.)",
+  "image": "img/10.jpg",
+  "books": [
+   {
     "title": "Persians: The Age of the Great Kings",
-    "author": "Tom Holland"
+    "author": "Lloyd Llewellyn-Jones"
    },
    {
     "title": "Persian Fire",
@@ -98,22 +179,6 @@
    {
     "title": "The Rise and Fall of Ancient Egypt",
     "author": "Toby Wilkinson"
-   },
-   {
-    "title": "1177 B.C.",
-    "author": "Eric H. Cline"
-   },
-   {
-    "title": "The Mycenaeans",
-    "author": "Rodney Castleden"
-   },
-   {
-    "title": "The Mycenaean World",
-    "author": "John Chadwick"
-   },
-   {
-    "title": "The Bull of Minos",
-    "author": "Leonard Cottrell"
    },
    {
     "title": "A Short History of the Phoenicians",
@@ -141,7 +206,7 @@
   "id": 3,
   "section": "The ancient world",
   "title": "Imperishable Fame",
-  "description": "Homer sings of kléos áphthiton and the Rigveda of śrávas ákṣitam: the same fame that never withers, in two languages that hadn't touched in thousands of years. This list follows that phrase back to the people who first spoke it, then outward along every branch of the family: steppe horsemen, Tarim mummies, Celtic cattle raids, Persian epics, Norse poems. Ancient DNA finally gets a vote.",
+  "description": "This one gives me chills every time. Homer sings of kléos áphthiton, the Rigveda of śrávas ákṣitam, and they mean the same thing: “fame that never withers.” The phrase survives in two languages that hadn't touched each other for thousands of years. It's the echo of a poem nobody ever wrote down, sung by people we will never meet. These books follow that echo back to the steppe, to the horses, the wheels and the first words, and then out along every branch of the family. Ancient DNA has finally joined the conversation.",
   "image": "img/03.jpg",
   "books": [
    {
@@ -169,32 +234,12 @@
     "author": "David Reich"
    },
    {
-    "title": "The Táin",
-    "author": "Thomas Kinsella"
-   },
-   {
-    "title": "Shahnameh",
-    "author": "Ferdowsi"
-   },
-   {
     "title": "The Scythian Empire",
     "author": "Christopher I. Beckwith"
    },
    {
     "title": "Culture dimenticate: Venticinque sentieri smarriti dell'umanità",
     "author": "Harald Haarmann"
-   },
-   {
-    "title": "The Book of Lost Languages",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "The Hymns of Zoroaster",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "The Poetic Edda",
-    "author": "Irving Finkel"
    },
    {
     "title": "The Lewis Chessmen",
@@ -214,7 +259,7 @@
   "id": 4,
   "section": "The ancient world",
   "title": "Wine-Dark Rabbit Hole",
-  "description": "A young American takes recording equipment to the Balkans to record singers who can't read, and ends up explaining Homer. That's how it started for me, and I still haven't found the bottom. Parry, Lord, Nagy, West and a long line of people arguing about who Homer even was. And because the Iliad's first word is mênin, rage, the books about what war does to people are here too.",
+  "description": "It all started with Milman Parry, a young American who went to the Balkans in the 1930s with recording equipment to listen to singers who couldn't read or write, and ended up explaining how Homer worked. I fell down this rabbit hole and honestly never climbed out. Who was Homer? Was there even one Homer? How do you sing fifteen thousand lines from memory? And because the very first word of the Iliad is mênin, rage, the books about what war does to people live here too.",
   "image": "img/04.jpg",
   "books": [
    {
@@ -323,7 +368,7 @@
   "id": 5,
   "section": "The ancient world",
   "title": "Everybody Dies in Thebes",
-  "description": "Curses, oracles, family dinners gone very wrong. Greek tragedy, plus everyone who has spent 2,500 years trying to explain why we keep buying tickets: Steiner is very serious about it, Nussbaum asks what it does to our idea of goodness. Two Aristophanes comedies at the end so we can all go home.",
+  "description": "Curses, oracles, mothers and sons, and family dinners gone very, very wrong. Greek tragedy still undoes me like nothing else. Here it is, with everyone who has spent 2,500 years trying to understand why we keep going back to watch people suffer on stage, and why it feels so much like being understood. Aristophanes closes the night, so we can all go home laughing.",
   "image": "img/05.jpg",
   "books": [
    {
@@ -408,7 +453,7 @@
   "id": 6,
   "section": "The ancient world",
   "title": "Hoplites, Triremes & Terrible Decisions",
-  "description": "Greek history from the first city-states to Chaeronea, where Philip of Macedon closes the party (Alexander has his own playlist). Herodotus and Thucydides arguing in the front row, Xenophon marching ten thousand mercenaries home, Pericles, Sparta and a lot of triremes. Someone wrote down every disastrous expedition in here, and the last few books ask how anyone writes this stuff down in the first place.",
+  "description": "Greek history from the first city-states to the day Philip of Macedon won at Chaeronea, with Herodotus and Thucydides arguing in the front row. I love how human it all is. Xenophon tries to march ten thousand mercenaries home, Athens votes for the Sicilian expedition, and Sparta is being Sparta. At the end, a few books ask the question I can never stop asking: how do we actually know any of this, and why did someone decide to write it down?",
   "image": "img/06.jpg",
   "books": [
    {
@@ -513,7 +558,7 @@
   "id": 7,
   "section": "The ancient world",
   "title": "All Roads, Eventually",
-  "description": "A village of shepherds becomes the whole known world and then has to work out what to do with it. Senators, emperors and Caesar writing about himself in the third person, plus Virgil giving Rome a Homer of its own. Ovid gets himself exiled, Seneca tells you how to live, and Lucretius's poem vanishes for a thousand years and changes everything when it comes back.",
+  "description": "A little village of shepherds on seven hills somehow becomes the whole known world, and then has to figure out what to do with it. Senators and emperors fill this shelf. Caesar writes about himself in the third person, Virgil gives Rome a Homer of its own, Ovid gets himself exiled to the Black Sea, and Seneca tries to teach everyone how to live. And there's Lucretius, whose poem disappeared for a thousand years and changed everything when someone found it again in a monastery.",
   "image": "img/07.jpg",
   "books": [
    {
@@ -650,7 +695,7 @@
   "id": 8,
   "section": "The ancient world",
   "title": "When the Gods Still Talked",
-  "description": "Sacrifice, mystery cults, nymphs who drive you mad, and Julian Jaynes's wild idea that people once actually heard their gods. Then the long, strange moment when the old gods went quiet and Christianity moved in: Gibbon blames it for Rome's fall, and Tom Holland says we never really left it. It ends by following the Greek books east to Byzantium and Baghdad.",
+  "description": "There was a time when people still heard their gods. They danced for Dionysus, were initiated into mysteries they swore never to reveal, and went mad because of the nymphs. Julian Jaynes even thought the voices might have been real, in the most literal way, and I find that idea strange and wonderful. This is that world: the heroes and monsters who lived just past the edge of the map, and the scholars who went looking for the patterns underneath it all.",
   "image": "img/08.jpg",
   "books": [
    {
@@ -699,11 +744,11 @@
    },
    {
     "title": "Apollineo e dionisiaco",
-    "author": "Giancarlo Colli"
+    "author": "Giorgio Colli"
    },
    {
     "title": "La sapienza greca",
-    "author": "Giancarlo Colli"
+    "author": "Giorgio Colli"
    },
    {
     "title": "Portrait of a Priestess",
@@ -738,56 +783,28 @@
     "author": "Julian Jaynes"
    },
    {
-    "title": "Pagan and Christian in an Age of Anxiety",
-    "author": "E.R. Dodds"
+    "title": "The Orphic Poems",
+    "author": "M.L. West"
    },
    {
-    "title": "Pagans and Christians",
-    "author": "Robin Lane Fox"
+    "title": "The Hero with a Thousand Faces",
+    "author": "Joseph Campbell"
    },
    {
-    "title": "Ancient Christianities",
-    "author": "Alice Roberts"
+    "title": "The Myth of the Eternal Return",
+    "author": "Mircea Eliade"
    },
    {
-    "title": "Domination",
-    "author": "Alice Roberts"
+    "title": "Demoni, mostri e prodigi",
+    "author": "Giorgio Ieranò"
    },
    {
-    "title": "Dominion",
-    "author": "Tom Holland"
+    "title": "Tracking Classical Monsters in Popular Culture",
+    "author": "Liz Gloyn"
    },
    {
-    "title": "In the Shadow of the Sword",
-    "author": "Tom Holland"
-   },
-   {
-    "title": "Millennium",
-    "author": "Tom Holland"
-   },
-   {
-    "title": "The History of the Decline and Fall of the Roman Empire",
-    "author": "Edward Gibbon"
-   },
-   {
-    "title": "The Rise and Fall of Adam and Eve",
-    "author": "Stephen Greenblatt"
-   },
-   {
-    "title": "Lower Than the Angels",
-    "author": "Diarmaid MacCulloch"
-   },
-   {
-    "title": "The Consolation of Philosophy",
-    "author": "Boethius"
-   },
-   {
-    "title": "Sailing from Byzantium: How a Lost Empire Shaped the World",
-    "author": "Colin Wells"
-   },
-   {
-    "title": "The House of Wisdom",
-    "author": "Jim Al-Khalili"
+    "title": "The Edges of the Earth in Ancient Thought",
+    "author": "James S. Romm"
    }
   ]
  },
@@ -795,7 +812,7 @@
   "id": 9,
   "section": "The ancient world",
   "title": "Still Not Over the Greeks",
-  "description": "Books about why the classics matter, how they nearly got lost, and how they keep turning up again, plus a few Italians asking what the Greeks and Romans are actually good for. Then the moderns who went to Greece and never quite came back: Henry Miller, Hölderlin, the island in The Magus. Basically my excuse for never shutting up about the ancient world.",
+  "description": "My excuse for never shutting up about the ancient world. These are books about why the classics still matter, how close we came to losing them, and how they keep coming back whatever happens. Then there are the people who went to Greece and never really came home: Henry Miller falling in love with the light, Hölderlin's Hyperion, and that strange island in The Magus.",
   "image": "img/09.jpg",
   "books": [
    {
@@ -917,63 +934,10 @@
   ]
  },
  {
-  "id": 10,
-  "section": "The ancient world",
-  "title": "Between Two Rivers",
-  "description": "Mesopotamia means “the land between the rivers,” and between them people invented cities, writing, kings and libraries made of clay. Gilgamesh lives in the first playlist, so this one is everything around him. When Nineveh fell in 612 BC the fire baked Ashurbanipal's library hard, and the tablets waited under the ash for us. Babylon, Assyria, and Irving Finkel, who has read more of those tablets than almost anyone alive and makes it sound like gossip.",
-  "image": "img/10.jpg",
-  "books": [
-   {
-    "title": "I Am Ashurbanipal",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "The Library of Ancient Wisdom",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "Assyria: The Rise and Fall of the World's First Empire",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "Babylon: The Mother of All Cities",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "Babylonian Chronographic Texts from the Hellenistic Period",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "The Ark Before Noah",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "The First Ghosts",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "Cuneiform",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "The Writing in the Stone",
-    "author": "Irving Finkel"
-   },
-   {
-    "title": "La Tavoletta dei Destini",
-    "author": "Roberto Calasso"
-   },
-   {
-    "title": "Gods and Mortals in Early Greek and Near Eastern Mythology",
-    "author": "Adrian Kelly"
-   }
-  ]
- },
- {
   "id": 11,
   "section": "The ancient world",
   "title": "Not Enough Worlds",
-  "description": "He crossed the Hellespont at twenty-one, was at the Indus eight years later, and by one famous story wept because there was nothing left to conquer. Here are the novelists who fell for him (I'm not far behind), the biographers who can't agree on him, the historians who count his grain, and the ancient sources that disagree about everything. It ends with the mess he left behind: generals, ghosts and the last pharaohs.",
+  "description": "He crossed into Asia at twenty-one and reached the Indus eight years later, and the legend says he cried because there were no more worlds left to conquer. Alexander is my eternal obsession, and this playlist is all of him. There are the novels that fell in love with him (me too, I won't lie), the biographers who still can't agree about him, the ancient sources who disagree about everything, and the messy, fascinating world he left behind.",
   "image": "img/11.jpg",
   "books": [
    {
@@ -1118,9 +1082,61 @@
   "id": 34,
   "section": "The ancient world",
   "title": "Monks, Sagas & Other Plagues",
-  "description": "Rome falls, or maybe just fades, and for a thousand years a great many people keep writing. Monks copy the books, Norse poets compose feuds that last for generations, Chaucer's pilgrims clatter toward Canterbury and never stop talking, and Abelard and Heloise write the saddest letters in Latin. Then come the Black Death, a Pyrenean village full of heretics, and a miller in Friuli with very odd ideas about cheese and worms. The Dark Ages, with the lights on.",
+  "description": "Rome doesn't fall in a day. It slowly fades, and a new god moves in. Gibbon blames the Christians, Tom Holland says we never really left. Then, for a thousand years, people keep reading and writing in the dark. Monks copy books, Greek learning travels to Baghdad, Norse sagas tell of feuds that last for generations, Chaucer's pilgrims chat all the way to Canterbury, and Abelard and Heloise write the saddest love letters ever written in Latin. Then come the Black Death, a village of heretics, and a miller with very strange ideas about cheese and worms. The Dark Ages, with all the lights on.",
   "image": "img/34.jpg",
   "books": [
+   {
+    "title": "Pagan and Christian in an Age of Anxiety",
+    "author": "E.R. Dodds"
+   },
+   {
+    "title": "Pagans and Christians",
+    "author": "Robin Lane Fox"
+   },
+   {
+    "title": "Ancient Christianities",
+    "author": "Paula Fredriksen"
+   },
+   {
+    "title": "Domination",
+    "author": "Alice Roberts"
+   },
+   {
+    "title": "Dominion",
+    "author": "Tom Holland"
+   },
+   {
+    "title": "In the Shadow of the Sword",
+    "author": "Tom Holland"
+   },
+   {
+    "title": "Millennium",
+    "author": "Tom Holland"
+   },
+   {
+    "title": "The History of the Decline and Fall of the Roman Empire",
+    "author": "Edward Gibbon"
+   },
+   {
+    "title": "The Rise and Fall of Adam and Eve",
+    "author": "Stephen Greenblatt"
+   },
+   {
+    "title": "Lower Than the Angels",
+    "author": "Diarmaid MacCulloch"
+   },
+   {
+    "title": "The Consolation of Philosophy",
+    "author": "Boethius"
+   },
+   {
+    "title": "Sailing from Byzantium: How a Lost Empire Shaped the World",
+    "author": "Colin Wells"
+   },
+   {
+    "title": "The House of Wisdom",
+    "author": "Jim Al-Khalili"
+   },
    {
     "title": "Beowulf (trans. Seamus Heaney)",
     "author": "Anonymous"
@@ -1191,7 +1207,7 @@
   "id": 12,
   "section": "Ideas and art",
   "title": "Corrupting the Youth",
-  "description": "They put Socrates on trial for asking too many questions, and it backfired: we've never stopped asking them. Plato and Aristotle, the Presocratics who started it, a few Stoics and Epicureans for when the questions get uncomfortable, and the logicians who turned all of it into rules. All men are mortal, Socrates is a man, therefore…",
+  "description": "They put Socrates on trial for asking too many questions, and look how well that worked: we never stopped. This is where it all began for me. Plato and Aristotle, the Presocratics, the Stoics and the Epicureans, and then the logicians who turned all those questions into rules. All men are mortal, Socrates is a man, therefore…",
   "image": "img/12.jpg",
   "books": [
    {
@@ -1303,10 +1319,6 @@
     "author": "Gilbert Murray"
    },
    {
-    "title": "The Laws of Thought",
-    "author": "Wilfrid Hodges"
-   },
-   {
     "title": "Logic",
     "author": "Wilfrid Hodges"
    },
@@ -1332,7 +1344,7 @@
    },
    {
     "title": "Philosophy through Its Past",
-    "author": "Luc Ferry"
+    "author": "Ted Honderich (ed.)"
    },
    {
     "title": "A Brief History of Thought",
@@ -1348,9 +1360,45 @@
   "id": 13,
   "section": "Ideas and art",
   "title": "Philosophizing With a Hammer",
-  "description": "I read all of Nietzsche and then, since that obviously wasn't enough, everyone who read him closely: Colli, Heidegger, Nehamas. Kant sneaks in through a history that treats his philosophy as a kind of religion with its own spiritual exercises. Cioran is the friend who's even gloomier and somehow funnier.",
+  "description": "From Kant onwards, German philosophy got dark, brilliant and a little dangerous, and I loved every page of it. Kant builds his cathedral, Hegel sets history in motion, and Schopenhauer tells us the world is will and mostly suffering. Kierkegaard trembles in Copenhagen. Then comes Nietzsche, who found Schopenhauer in a Leipzig bookshop at twenty-one and was never the same again. After him come the people who read him closest, Heidegger, Colli and Nehamas, and Cioran, the friend who's even gloomier and somehow funnier.",
   "image": "img/13.jpg",
   "books": [
+   {
+    "title": "Critique of Pure Reason",
+    "author": "Immanuel Kant"
+   },
+   {
+    "title": "Phenomenology of Spirit",
+    "author": "G. W. F. Hegel"
+   },
+   {
+    "title": "The World as Will and Representation",
+    "author": "Arthur Schopenhauer"
+   },
+   {
+    "title": "Essays and Aphorisms",
+    "author": "Arthur Schopenhauer"
+   },
+   {
+    "title": "The Art of Being Right",
+    "author": "Arthur Schopenhauer"
+   },
+   {
+    "title": "On the Suffering of the World",
+    "author": "Arthur Schopenhauer"
+   },
+   {
+    "title": "Fear and Trembling",
+    "author": "Søren Kierkegaard"
+   },
+   {
+    "title": "Either/Or",
+    "author": "Søren Kierkegaard"
+   },
+   {
+    "title": "The Sickness unto Death",
+    "author": "Søren Kierkegaard"
+   },
    {
     "title": "Thus Spoke Zarathustra",
     "author": "Friedrich Nietzsche"
@@ -1457,7 +1505,7 @@
   "id": 14,
   "section": "Ideas and art",
   "title": "Dinner with George Steiner",
-  "description": "I have more Steiner than any one person probably needs, so I invited the Italians who read the same way: Calasso, whose books are really one long work in instalments, and Cacciari, with his labyrinths. Language, gods, Europe and the stubborn feeling that reading is a serious, almost sacred act. Andrea Moro is there to remind us it all starts in the brain.",
+  "description": "If I could have dinner with anyone, it would be George Steiner, and I'd invite the Italians who read the way he did. Calasso is there, whose books are really one long book written over a lifetime, and so is Cacciari with his labyrinths. Language, gods, Europe, translation, and that stubborn, almost sacred belief that reading changes you. Andrea Moro joins us for dessert, to remind everyone it all happens in the brain.",
   "image": "img/14.jpg",
   "books": [
    {
@@ -1558,7 +1606,7 @@
   "id": 15,
   "section": "Ideas and art",
   "title": "Memento Mori, Softly",
-  "description": "Books about dying that somehow leave me wanting to live more carefully. Doctors, philosophers, a few memoirs of people who were there, Seneca writing to a grieving mother, and a whole town of epitaphs in Spoon River. A couple of surgeons and body-snatchers keep it honest.",
+  "description": "Books about dying that somehow make me want to live more carefully. Here are doctors who stayed with their patients until the end, philosophers who looked straight at it, Seneca writing to a grieving mother, Tolstoy's Ivan Ilych, and a whole town of the dead finally telling the truth in Spoon River. A couple of surgeons and body-snatchers are here too, to keep it honest.",
   "image": "img/15.jpg",
   "books": [
    {
@@ -1663,9 +1711,41 @@
   "id": 16,
   "section": "Ideas and art",
   "title": "Question Authority, Then Cite It",
-  "description": "Anarchists, pamphleteers, Chomsky on everything, Thoreau spending a night in jail over a tax, and a 93-year-old veteran of the French Resistance telling us to get angry. A few books on war and power, and Jared Diamond at the end asking whether leaders matter at all.",
+  "description": "Who decided that someone gets to rule over someone else? This is my angry shelf, in the best possible way. Orwell and Huxley imagine where power ends up, and Arendt watches it happen. Foucault takes prisons apart, Mill defends the right to disagree, and Thoreau spends a night in jail rather than pay a tax. Chomsky weighs in on absolutely everything, and a 93-year-old hero of the French Resistance tells us, very simply, to get indignant. At the end, Jared Diamond wonders whether leaders even matter at all.",
   "image": "img/16.jpg",
   "books": [
+   {
+    "title": "1984",
+    "author": "George Orwell"
+   },
+   {
+    "title": "Animal Farm",
+    "author": "George Orwell"
+   },
+   {
+    "title": "Brave New World",
+    "author": "Aldous Huxley"
+   },
+   {
+    "title": "On Liberty",
+    "author": "John Stuart Mill"
+   },
+   {
+    "title": "Discipline and Punish",
+    "author": "Michel Foucault"
+   },
+   {
+    "title": "The Origins of Totalitarianism",
+    "author": "Hannah Arendt"
+   },
+   {
+    "title": "Eichmann in Jerusalem",
+    "author": "Hannah Arendt"
+   },
+   {
+    "title": "The Holocaust Industry",
+    "author": "Norman G. Finkelstein"
+   },
    {
     "title": "On Anarchism",
     "author": "Noam Chomsky"
@@ -1763,10 +1843,6 @@
     "author": "Douglas P. Fry"
    },
    {
-    "title": "Lepanto",
-    "author": "Alessandro Barbero"
-   },
-   {
     "title": "Profits, Prophets, Coaches and Kings",
     "author": "Jared Diamond"
    }
@@ -1776,7 +1852,7 @@
   "id": 17,
   "section": "Ideas and art",
   "title": "Museum Shoes On",
-  "description": "For slow afternoons in rooms full of paintings, with Philippe Daverio as the guide I wish I'd had in person. John Berger reminds me that seeing comes before words, and T.J. Clark stares at the same two Poussins for months. Two books on the Parthenon too, because I can't help myself. Curiosity counts as a virtue in here.",
+  "description": "For slow afternoons in rooms full of paintings, with Philippe Daverio as the guide I always wished I'd had. John Berger reminds me that seeing comes before words, and T.J. Clark looks at the same two Poussins for months. Colours turn out to have their own histories. And the Parthenon is here twice, because I can't help myself. Curiosity is a virtue in here.",
   "image": "img/17.jpg",
   "books": [
    {
@@ -1856,8 +1932,8 @@
  {
   "id": 38,
   "section": "Ideas and art",
-  "title": "Ad Fontes, Then Argue",
-  "description": "Petrarch says he climbed a mountain just for the view, then went hunting in a Verona library and found Cicero's lost letters, and suddenly Europe wanted its ancestors back. Ad fontes: back to the sources, and then argue about them. Machiavelli writes The Prince after being tortured, Montaigne locks himself in a tower with his books, Erasmus jokes his way through the Church, More invents an island, Rabelais invents giants, Vasari invents art history. Burckhardt is there too, since he made the idea of “the Renaissance” stick.",
+  "title": "Letters to Cicero",
+  "description": "When Petrarch found Cicero's lost letters in a library in Verona, he was so moved that he wrote back to him, as if Cicero were an old friend who had let him down. Machiavelli, in exile, came home every evening, took off his muddy clothes, put on his finest robes, and went to talk with the ancients in his books. I find this so incredibly tender. This is the Renaissance as a love story with the dead: humanists, artists and writers who went back to the sources and came back changing everything.",
   "image": "img/38.jpg",
   "books": [
    {
@@ -1930,7 +2006,7 @@
   "id": 18,
   "section": "Mind, language and the living world",
   "title": "Three Pounds of Weather",
-  "description": "I study the brain for a living, and it still feels like a small storm nobody can quite forecast. Oliver Sacks's patients, strange loops, numbers that live in our neurons, and why a song can undo you in four bars. The music shelf is here too: how sound turns into feeling, and how the Greeks tuned their lyres.",
+  "description": "I study the brain for a living, and it still feels like a little storm nobody can quite forecast. Here are Oliver Sacks's patients, Hofstadter's strange loops, the numbers that live in our neurons, the people trying to write the laws of thought in mathematics, and why a song can undo you in four bars. My work, basically, and also my favourite way to procrastinate from it.",
   "image": "img/18.jpg",
   "books": [
    {
@@ -2018,10 +2094,6 @@
     "author": "Romain Brette"
    },
    {
-    "title": "Neurodivergent by Nature",
-    "author": "Douwe Draaisma"
-   },
-   {
     "title": "Disturbances of the Mind",
     "author": "Douwe Draaisma"
    },
@@ -2080,6 +2152,10 @@
    {
     "title": "Music, Text, and Culture in Ancient Greece",
     "author": "Tom Phillips and Armand D'Angour"
+   },
+   {
+    "title": "The Laws of Thought",
+    "author": "Tom Griffiths"
    }
   ]
  },
@@ -2087,7 +2163,7 @@
   "id": 19,
   "section": "Mind, language and the living world",
   "title": "Noises That Mean Things",
-  "description": "We make sounds with our mouths and somehow other people end up with thoughts in their heads. It's basically what my research is about, and it still amazes me. Chomsky, Pinker and the long argument over whether we're born for it, then how we learned to press those sounds into clay and carve them into stone, and to keep a few languages alive long after their speakers died. Latin is the famous one.",
+  "description": "We make some noises with our mouths, and somehow a thought appears in someone else's head. I study this, and it still amazes me every single day. Here is the big argument over whether we're born for language, then the moment we started pressing those noises into clay and carving them into stone. Then come the stubborn people who cracked scripts nobody had read in thousands of years, and Latin, the language that refused to die.",
   "image": "img/19.jpg",
   "books": [
    {
@@ -2257,6 +2333,10 @@
    {
     "title": "The Naming of the Shrew",
     "author": "John Wright"
+   },
+   {
+    "title": "The Book of Lost Languages",
+    "author": "Daniel Harbour"
    }
   ]
  },
@@ -2264,7 +2344,7 @@
   "id": 20,
   "section": "Mind, language and the living world",
   "title": "Spooky Action at a Distance",
-  "description": "Physics and maths at their most beautiful, and possibly most wrong: Rovelli, Gödel, Schrödinger, a little chaos. Labatut's novels sit in here because they show what happens to the people who look too hard.",
+  "description": "Physics and maths at their most beautiful, and maybe at their most wrong. Rovelli on Helgoland, Gödel proving that some truths can never be proven, Schrödinger asking what life even is. Labatut's novels are here because they show what happens to the people who look too hard, and honestly, I understand them.",
   "image": "img/20.jpg",
   "books": [
    {
@@ -2349,7 +2429,7 @@
   "id": 21,
   "section": "Mind, language and the living world",
   "title": "Distant Cousins",
-  "description": "Honeybees that dance directions, forests that might be thinking, a grumpy octopus in an aquarium, hyenas in Harar, and a nutmeg that empires killed for. Underneath it all runs the family tree: Dawkins walking back toward the first cell, mitochondria, genes that remember. Every book here makes the circle of “people” a little bigger, and reminds me that most beautiful things grow slowly, gardens included.",
+  "description": "Bees that dance to tell each other where the flowers are, forests that might be thinking, an octopus with a very strong personality, hyenas that share a city with the people of Harar. And underneath it all is the big family tree, all the way back to the first cell. Every book here makes the circle of who counts as “someone” a little bigger, and reminds me that the most beautiful things grow slowly. Gardens included.",
   "image": "img/21.jpg",
   "books": [
    {
@@ -2466,7 +2546,7 @@
    },
    {
     "title": "Botany of Empire",
-    "author": "Ghosh"
+    "author": "Banu Subramaniam"
    },
    {
     "title": "The Nutmeg's Curse",
@@ -2479,6 +2559,10 @@
    {
     "title": "The Wind in the Willows",
     "author": "Kenneth Grahame"
+   },
+   {
+    "title": "Neurodivergent by Nature",
+    "author": "Joe Harkness"
    }
   ]
  },
@@ -2486,7 +2570,7 @@
   "id": 22,
   "section": "Mind, language and the living world",
   "title": "Out of Office, Into the Woods",
-  "description": "Walks, trails, deserts, mountains and silk roads. These are people who left to see what happens when you keep going, from Marco Polo to a woman crossing Australia with four camels, plus one excellent book on how to get lost on purpose.",
+  "description": "For when I want to leave everything behind and just walk. These are people who kept going to see what would happen. Marco Polo heads east, a woman crosses the Australian desert with her camels, and Kerouac goes up into the mountains. Terzani travels a whole year without planes because a fortune-teller told him to. And there's one perfect book about getting lost on purpose.",
   "image": "img/22.jpg",
   "books": [
    {
@@ -2595,7 +2679,7 @@
   "id": 33,
   "section": "Mind, language and the living world",
   "title": "The Long Prologue",
-  "description": "Writing is about 5,000 years old. We've been Homo sapiens for something like 300,000, so roughly 98 percent of our story happened before anyone could write it down. This is how we know anyway: Darwin on the Beagle, genomes pulled from old bone, cave paintings and the minds that made them, fire and cooked food, farming and whether it was ever a good idea, and the anthropologists who went looking for how else people can live. The prologue to every other playlist here.",
+  "description": "Writing is about five thousand years old, but we've been Homo sapiens for something like three hundred thousand. Almost our entire story happened before anyone could write it down, and I find that humbling and thrilling at the same time. This is how we know it anyway: Darwin's voyage, genomes from old bones, paintings in caves, fire and cooked food, the first fields of grain, and the anthropologists who went looking for all the other ways people can live. The prologue to every other playlist.",
   "image": "img/33.jpg",
   "books": [
    {
@@ -2672,7 +2756,7 @@
   "id": 23,
   "section": "Fiction and poetry",
   "title": "Yearning: An Ancient Tradition",
-  "description": "Sappho called love “sweet-bitter” more than 2,600 years ago, and we've been proving her right ever since. Petrarch turned unrequited love into a lifelong project and everyone after him took notes. Love letters, longing, and a few hearts broken beautifully.",
+  "description": "Sappho called love glukúpikron, “sweet-bitter”, more than 2,600 years ago, and we've all been proving her right ever since. Petrarch turned loving someone he could never have into the work of a lifetime, and everyone after him took notes. Love letters, longing, and a few hearts broken beautifully, mine included, a little, with every one of them.",
   "image": "img/23.jpg",
   "books": [
    {
@@ -2681,7 +2765,7 @@
    },
    {
     "title": "The Song of Songs and Its Tradition in Renaissance Love Lyric",
-    "author": "Francesco Petrarca"
+    "author": "Camilla Caporicci"
    },
    {
     "title": "Canzoniere",
@@ -2773,7 +2857,7 @@
   "id": 24,
   "section": "Fiction and poetry",
   "title": "One Must Imagine Sisyphus Reading",
-  "description": "Novels for when the world doesn't make sense and you'd like company in that. Absurd, existential, haunted by memory and by war: Camus and Kafka at the front, Sebald walking through the rubble of memory, Ishiguro breaking your heart very politely. Each one is strangely comforting.",
+  "description": "Books for when the world doesn't make sense and I'd like some company in that. Camus pushes the rock, Kafka wakes up as something else, and Pirandello's hero breaks into a hundred thousand people. Sebald walks through memory, Ishiguro breaks my heart very politely, and the war books still haunt me. Somehow, every single one of them is a comfort.",
   "image": "img/24.jpg",
   "books": [
    {
@@ -2938,7 +3022,7 @@
   "id": 25,
   "section": "Fiction and poetry",
   "title": "Put the Kettle On",
-  "description": "It's going to be a while. There are Russian novels that hold a whole country, English towns where everyone knows everyone's income to the pound, French young men with large ambitions, and Proust taking seven volumes to remember his childhood. One short book at the end, for when you only have an afternoon.",
+  "description": "It's going to be a long one, and I love that. There are Russian novels that hold an entire country, English towns where everyone knows everyone else's income to the pound, and ambitious young Frenchmen. Proust takes seven volumes to remember his childhood. For winter evenings, blankets and far too much tea.",
   "image": "img/25.jpg",
   "books": [
    {
@@ -3071,7 +3155,7 @@
   "id": 26,
   "section": "Fiction and poetry",
   "title": "Il Canone, con Affetto",
-  "description": "The Italian shelf. Dante walks through the afterlife and Leopardi stares at the infinite from behind a hedge. Then come Manzoni (everyone gets made to read him, some of us end up loving him), Pavese's hills, Ginzburg's family sayings and Pasolini's Rome. Homework I'd happily do all over again, and very much home.",
+  "description": "Lo scaffale di casa, the shelf that feels like home. Dante walks through the afterlife and Leopardi gazes at the infinite from behind a hedge. Manzoni is here too: everyone is made to read him at school, and some of us end up loving him. Then come Verga's fishermen, Pavese's hills, Ginzburg's family sayings and Pasolini's Rome. Homework I would happily do all over again.",
   "image": "img/26.jpg",
   "books": [
    {
@@ -3208,7 +3292,7 @@
   "id": 27,
   "section": "Fiction and poetry",
   "title": "Read by Candlelight, Obviously",
-  "description": "Ghosts, doubles, haunted houses and a portrait in the attic, with a few newer hauntings and one book that's basically a maze. Gothic, eerie and slightly feverish, best read when the rain is doing something dramatic.",
+  "description": "Ghosts, doubles, haunted houses and a portrait slowly rotting in the attic. Gothic, eerie and a little feverish, to be read while the rain is doing something dramatic outside. Mary Shelley started Frankenstein during a stormy summer by Lake Geneva, so it's only fair.",
   "image": "img/27.jpg",
   "books": [
    {
@@ -3309,7 +3393,7 @@
   "id": 28,
   "section": "Fiction and poetry",
   "title": "Footnotes and Felonies",
-  "description": "Clever students, Greek lessons and very bad decisions, then Poirot, Holmes and Marlowe arriving to sort it all out. The dark academia shelf and the mystery shelf turn out to be the same shelf, with The Secret History at the top where it belongs.",
+  "description": "Clever students, Greek lessons, very bad decisions, and then Poirot, Holmes and Marlowe arriving to sort it all out. The dark academia shelf and the mystery shelf turned out to be the same shelf, with The Secret History right at the top, where it belongs.",
   "image": "img/28.jpg",
   "books": [
    {
@@ -3442,7 +3526,7 @@
   "id": 29,
   "section": "Fiction and poetry",
   "title": "Exit, Pursued by a Bear",
-  "description": "Shakespeare, and everyone who couldn't leave him alone: Auden lecturing, Greenblatt playing detective, Cacciari on Hamlet, young Wilhelm Meister running off to join the theatre. Plus a few later plays that owe him something, from Wilde to Miller to Mishima.",
+  "description": "The most famous stage direction ever written, and the only possible name for my Shakespeare shelf. Here is Shakespeare himself, and everyone who couldn't let him go. Auden lectures, Greenblatt plays detective, Cacciari writes about Hamlet, and young Wilhelm Meister runs away to join the theatre. And a few later plays that owe him everything.",
   "image": "img/29.jpg",
   "books": [
    {
@@ -3539,7 +3623,7 @@
   "id": 30,
   "section": "Fiction and poetry",
   "title": "Philologist in Middle-earth",
-  "description": "Tolkien invented the languages first and only then needed somewhere for their speakers to live. Here are the stories, from the Shire to the Elder Days, and the people who dug into how he made them: his letters, his friends, his war, his Old English.",
+  "description": "Tolkien invented the languages first, and only then needed a world for their speakers to live in. I adore that a whole mythology was born out of one philologist's love for words. Here are all the stories, from the Shire to the Elder Days, his Beowulf, and the people who dug into how he made them: his letters, his friends, his war.",
   "image": "img/30.jpg",
   "books": [
    {
@@ -3652,7 +3736,7 @@
   "id": 31,
   "section": "Fiction and poetry",
   "title": "Revenge, Served in Velvet",
-  "description": "Dumas built The Count of Monte Cristo from a real shoemaker's revenge he found in the Paris police archives, and his swashbuckling heroes may owe a good deal to his own father, a general born to an enslaved woman in Saint-Domingue (The Black Count tells that story). This is the whole genre he started: prisoners, duels at dawn, masked kings, sequels nobody could stop reading, and everyone who ever borrowed his formula. Take the Count's side. Keep The Man in the Iron Mask for last.",
+  "description": "Dumas found the story of a real shoemaker's revenge in the Paris police archives and turned it into The Count of Monte Cristo. His heroes owe a lot to his own father, a general born in Saint-Domingue to an enslaved woman. This is the whole genre Dumas started: prisons, duels at dawn, masked kings, and sequels nobody could put down. It also holds everyone who borrowed his formula after him. I'm always on the Count's side.",
   "image": "img/31.jpg",
   "books": [
    {
@@ -3733,7 +3817,7 @@
   "id": 32,
   "section": "Fiction and poetry",
   "title": "Ghostwriters of Antiquity",
-  "description": "The dead can't write back, so novelists do it for them. Hadrian composing one long letter to Marcus Aurelius, Cicero's secretary Tiro (the original ghostwriter) telling the story of the man he served, Circe, Briseis and Penelope finally getting their say, and Lavinia given a voice in an epic where she hardly speaks. Everyone here spent years with the ancient sources and then went one step further. Best read with the historian on the other shelf, to check what they made up.",
+  "description": "The dead can't write back, so novelists do it for them, and I love them for it. Hadrian writes one long letter to the young Marcus Aurelius, and Cicero's secretary Tiro tells his master's story. Circe, Briseis and Penelope finally get to speak, and Lavinia, who barely says a word in the Aeneid, gets a whole life of her own. Best read next to the historians, to catch where they made things up.",
   "image": "img/32.jpg",
   "books": [
    {
@@ -3818,7 +3902,7 @@
   "id": 35,
   "section": "Fiction and poetry",
   "title": "Late Fees in the Library of Babel",
-  "description": "Borges imagined a library holding every possible book, in endless hexagonal rooms, and then a whole generation of writers kept wandering through it. Here are the labyrinths, the reviews of books that don't exist, an encyclopedia of imaginary lives, monks murdered over a lost book of Aristotle, and the readers who love libraries more than daylight. Borges ran a national library and went blind among its shelves, which feels about right. Everything is overdue.",
+  "description": "Borges imagined a library holding every possible book, room after hexagonal room, and a whole generation of writers went to get lost inside it. Here are labyrinths, reviews of books that don't exist, monks murdered over a lost book of Aristotle, and readers who love libraries more than daylight. Borges ended up directing Argentina's National Library just as he was going blind, which feels exactly right. Everything here is overdue.",
   "image": "img/35.jpg",
   "books": [
    {
@@ -3891,7 +3975,7 @@
   "id": 36,
   "section": "Fiction and poetry",
   "title": "Every Word Pays Rent",
-  "description": "A poem can't afford to waste a word, and the good ones don't. Cavafy sends you off to Ithaca and hopes the road is long, Szymborska is funny about death, Celan writes from inside the wreckage of the Holocaust, Ungaretti lights up a whole morning in a handful of syllables, and Montale makes a lemon tree sound like a philosophy. Greek, Italian, German, Polish, Russian, French and Spanish, all in one room. Read slowly, out loud, and in the original whenever you can.",
+  "description": "A poem can't afford to waste a single word. Cavafy sends you off to Ithaca, hoping the road is long. Szymborska is funny about death, and Celan writes from inside the wreckage. Ungaretti lights up a whole morning in barely three words, and Montale makes a lemon tree feel like a philosophy. Greek, Italian, German, Polish, Russian, French, Spanish and English, all in one room. To be read slowly, out loud, and in the original whenever I can.",
   "image": "img/36.jpg",
   "books": [
    {
@@ -3980,7 +4064,7 @@
   "id": 37,
   "section": "Fiction and poetry",
   "title": "Windmills & Hippogriffs",
-  "description": "In the Song of Roland, Orlando dies a hero at Roncesvalles. In Ariosto he goes mad for love, and Astolfo has to set off on a hippogriff, end up on the moon, and bring Orlando's wits back in a bottle. Cervantes then sent out a man who had read far too many of these books and lost his own wits to them, which is how we got Don Quixote. This is the whole enchanted shelf: knights errant, magic forests, crusaders and talking horses, and the writers who loved them enough to laugh. Calvino retells Ariosto and invents a knight who is just empty armour.",
+  "description": "In Ariosto, Orlando goes mad for love, and Astolfo has to fly off on a hippogriff, and in the end all the way to the moon, to bring his wits back in a bottle. Isn't that the most beautiful idea? Then Cervantes sent out a man who had read too many of these books and lost his own wits to them. This is the whole enchanted shelf: knights errant, magic forests, crusaders, and the writers who loved them enough to laugh at them.",
   "image": "img/37.jpg",
   "books": [
    {
@@ -4033,7 +4117,7 @@
   "id": 39,
   "section": "Fiction and poetry",
   "title": "Fan Fiction at the Round Table",
-  "description": "Nobody knows whether Arthur existed, which turned out to be the best thing that could have happened to him. Geoffrey of Monmouth gave him his first full biography around 1136, Chrétien added Lancelot and the Grail, Malory pulled it all together while in prison, Tennyson made it Victorian, T.H. White made it funny, and everyone since has been writing fan fiction. A couple of historians ask what a fifth-century warlord had to do with any of it. (Tolkien's own Fall of Arthur lives in the Tolkien playlist.)",
+  "description": "Nobody knows whether Arthur ever existed, and that turned out to be the best thing that could have happened to him. Geoffrey of Monmouth gave him a life story around 1136, and Chrétien added Lancelot and the Grail. Malory pulled it all together from prison, Tennyson made Arthur Victorian, and T.H. White made him funny. Everyone since has been writing fan fiction, and a couple of historians ask what a real fifth-century warlord had to do with any of it.",
   "image": "img/39.jpg",
   "books": [
    {
