@@ -182,9 +182,9 @@ function route() {
 }
 
 (async () => {
-  try { DATA = await (await fetch("playlists.json")).json(); }
+  try { DATA = await (await fetch("playlists.json", { cache: "no-cache" })).json(); }
   catch (e) { app.textContent = "Could not load playlists.json"; return; }
-  try { PREBUILT = await (await fetch("covers.json")).json(); } catch (e) {}
+  try { PREBUILT = await (await fetch("covers.json", { cache: "no-cache" })).json(); } catch (e) {}
   window.addEventListener("hashchange", route);
   route();
 })();
